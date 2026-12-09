@@ -1,0 +1,20 @@
+# Core scientific stack
+numpy>=1.26
+pandas>=2.1
+xarray>=2024.6
+scipy>=1.11
+matplotlib>=3.8
+
+# NetCDF I/O (netCDF4 also installs cftime, needed for non-standard model calendars)
+netCDF4>=1.6
+
+# CMIP6 access: Pangeo Zarr stores on Google Cloud Storage (anonymous, read-only)
+zarr>=2.18
+gcsfs>=2024.2
+
+# ERA5 access: Copernicus Climate Data Store API (version >= 0.7.2 required by the new CDS)
+cdsapi>=0.7.2
+
+# Notebooks and tests
+jupyterlab>=4.0
+pytest>=8.0

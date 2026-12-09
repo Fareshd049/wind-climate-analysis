@@ -1,0 +1,27 @@
+# Data: never versioned (large, and re-downloadable with scripts/)
+data/raw/
+data/processed/
+*.nc
+*.zarr/
+
+# Credentials: the CDS key lives in ~/.cdsapirc, never in the repository
+.cdsapirc
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Unrelated local folder
+.dist/
