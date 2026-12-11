@@ -1,0 +1,10 @@
+source,indicator,historical,future,change,change_pct,ci_low,ci_high,p_value
+EC-Earth3,mean speed (m/s),10.9172,10.6549,-0.2623,-2.4023,-0.5037,-0.0208,0.034
+EC-Earth3,power density (W/m2),1279.634,1183.0962,-96.5378,-7.5442,-173.7275,-19.348,0.0156
+EC-Earth3,low-wind days per year,31.1,35.25,4.15,13.3441,-0.126,8.426,0.0568
+MPI-ESM1-2-HR,mean speed (m/s),10.7327,10.8407,0.108,1.0064,-0.2002,0.4162,0.4822
+MPI-ESM1-2-HR,power density (W/m2),1222.58,1270.8962,48.3162,3.952,-55.8637,152.4961,0.3537
+MPI-ESM1-2-HR,low-wind days per year,36.55,36.15,-0.4,-1.0944,-5.163,4.363,0.8659
+IPSL-CM6A-LR,mean speed (m/s),10.099,10.2309,0.1319,1.306,-0.1088,0.3725,0.2697
+IPSL-CM6A-LR,power density (W/m2),982.504,1032.6601,50.1561,5.1049,-26.0948,126.4071,0.1883
+IPSL-CM6A-LR,low-wind days per year,39.65,37.5,-2.15,-5.4224,-6.3114,2.0114,0.302

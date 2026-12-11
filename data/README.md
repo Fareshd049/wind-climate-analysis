@@ -1,15 +1,16 @@
 # Data
 
-No data file is stored in this repository. `data/raw/` and `data/processed/`
+No raw data file is stored in this repository (only small derived results, in `results/`). `data/raw/` and `data/processed/`
 are ignored by Git and re-created by the download scripts. All choices
 (region, periods, models, file names) come from [`src/config.py`](../src/config.py).
 
 | Product | Source | Content | Approx. size |
 |---|---|---|---|
 | CMIP6 monthly `sfcWind` | Pangeo (Google Cloud Zarr) | 3 models × {historical 1995–2014, ssp245 2041–2060}, North Sea + 3° margin | < 5 MB |
+| CMIP6 daily `sfcWind` | ESGF OPeNDAP | same models and periods, cell nearest to Dogger Bank | < 1 MB |
 | ERA5 monthly means | Copernicus CDS | `si10`, `u10`, `v10`, North Sea + margin, 1995–2014 | ~ 20 MB |
 | ERA5 land-sea mask | Copernicus CDS | `lsm`, same area, time-invariant | < 1 MB |
-| ERA5 hourly point | Copernicus CDS | `u10`, `v10`, `u100`, `v100` at Dogger Bank (54.75°N, 2.0°E), 1995–2014 | < 10 MB |
+| ERA5 hourly point | Copernicus CDS, `reanalysis-era5-single-levels-timeseries` | `u10`, `v10`, `u100`, `v100` at Dogger Bank (54.75°N, 2.0°E), 1995–2014 | < 10 MB |
 
 Region: 50–62°N, 5°W–10°E (downloaded with a 3° margin for regridding at the edges).
 
@@ -38,6 +39,17 @@ Naming: `sfcWind` = near-surface (10 m) wind speed in m s⁻¹; `Amon` = monthly
 atmospheric table; `r1i1p1f1` = first realisation / initialisation / physics /
 forcing variant; `gn` = native model grid, `gr` = regridded by the modelling centre.
 
+### Daily series at Dogger Bank
+
+```bash
+python scripts/download_cmip6_daily.py
+```
+
+Same dataset versions, `day` table instead of `Amon`. Pangeo stores daily data in
+chunks that hold the whole globe, so reading one point there would transfer about
+10 GB. This script asks an ESGF server (OPeNDAP, `esgf-node.ornl.gov`) for the single
+cell needed. It takes about 15 minutes, can be interrupted, and skips finished files.
+
 ### Fallback: ESGF
 
 If Pangeo is unavailable, download the same datasets from ESGF:
@@ -58,8 +70,10 @@ IPSL, CEDA `esg-search`) no longer answer at their old addresses.
 One-time setup:
 
 1. Create an account on the Copernicus Climate Data Store: <https://cds.climate.copernicus.eu>.
-2. Accept the licence of the ERA5 single-levels datasets (at the bottom of the
-   dataset's "Download" tab).
+2. Accept the licences (bottom of each dataset's "Download" tab) of the three
+   datasets used: `reanalysis-era5-single-levels-monthly-means`,
+   `reanalysis-era5-single-levels` (land-sea mask) and
+   `reanalysis-era5-single-levels-timeseries` (hourly point series, CC-BY licence).
 3. Create the file `~/.cdsapirc` (on Windows: `C:\Users\<you>\.cdsapirc`) with
    your personal access token from your CDS profile page:
 
@@ -78,7 +92,15 @@ python scripts/download_era5.py monthly mask hourly
 ```
 
 Requests may wait in the CDS queue for minutes or longer. Existing files are skipped,
-so the command can safely be re-run after an interruption.
+so the command can safely be re-run after an interruption (downloads are written
+to a `.part` file first, so an interrupted file is never mistaken for a complete one).
+
+Why a separate dataset for the hourly point: requesting hourly data from the
+gridded `reanalysis-era5-single-levels` dataset, even for one point, is costed
+on whole fields and exceeds the CDS request limit for one year of 4 variables.
+The `reanalysis-era5-single-levels-timeseries` dataset is stored per location:
+the full 1995–2014 series of the 4 variables costs 4 units (limit 760), in one
+request.
 
 Important notes:
 

@@ -1,0 +1,9 @@
+source,experiment,low_wind_days_pct,episodes_per_year,days_in_episodes_per_year,longest_days
+ERA5,historical,9.5551,6.75,17.1,8
+EC-Earth3,historical,8.5147,6.45,16.45,9
+EC-Earth3,ssp245,9.6509,7.65,19.05,7
+MPI-ESM1-2-HR,historical,10.0068,7.45,19.55,6
+MPI-ESM1-2-HR,ssp245,9.8973,7.65,19.25,5
+IPSL-CM6A-LR,historical,10.8556,8.65,24.1,9
+IPSL-CM6A-LR,ssp245,10.2669,7.75,21.55,10
+"ERA5 daily, 100 m",historical,12.5804,9.6,25.45,9

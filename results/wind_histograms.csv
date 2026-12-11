@@ -1,0 +1,4501 @@
+source,experiment,season,bin_start,density
+"ERA5 hourly, 10 m",historical,Annual,0.0,0.0039
+"ERA5 hourly, 10 m",historical,Annual,0.5,0.0117
+"ERA5 hourly, 10 m",historical,Annual,1.0,0.021
+"ERA5 hourly, 10 m",historical,Annual,1.5,0.03
+"ERA5 hourly, 10 m",historical,Annual,2.0,0.04
+"ERA5 hourly, 10 m",historical,Annual,2.5,0.049
+"ERA5 hourly, 10 m",historical,Annual,3.0,0.0596
+"ERA5 hourly, 10 m",historical,Annual,3.5,0.0718
+"ERA5 hourly, 10 m",historical,Annual,4.0,0.0794
+"ERA5 hourly, 10 m",historical,Annual,4.5,0.087
+"ERA5 hourly, 10 m",historical,Annual,5.0,0.0944
+"ERA5 hourly, 10 m",historical,Annual,5.5,0.1002
+"ERA5 hourly, 10 m",historical,Annual,6.0,0.1042
+"ERA5 hourly, 10 m",historical,Annual,6.5,0.1065
+"ERA5 hourly, 10 m",historical,Annual,7.0,0.1103
+"ERA5 hourly, 10 m",historical,Annual,7.5,0.1061
+"ERA5 hourly, 10 m",historical,Annual,8.0,0.1018
+"ERA5 hourly, 10 m",historical,Annual,8.5,0.0956
+"ERA5 hourly, 10 m",historical,Annual,9.0,0.0899
+"ERA5 hourly, 10 m",historical,Annual,9.5,0.0852
+"ERA5 hourly, 10 m",historical,Annual,10.0,0.0786
+"ERA5 hourly, 10 m",historical,Annual,10.5,0.0733
+"ERA5 hourly, 10 m",historical,Annual,11.0,0.0675
+"ERA5 hourly, 10 m",historical,Annual,11.5,0.058
+"ERA5 hourly, 10 m",historical,Annual,12.0,0.051
+"ERA5 hourly, 10 m",historical,Annual,12.5,0.0448
+"ERA5 hourly, 10 m",historical,Annual,13.0,0.0381
+"ERA5 hourly, 10 m",historical,Annual,13.5,0.0313
+"ERA5 hourly, 10 m",historical,Annual,14.0,0.0265
+"ERA5 hourly, 10 m",historical,Annual,14.5,0.0211
+"ERA5 hourly, 10 m",historical,Annual,15.0,0.0166
+"ERA5 hourly, 10 m",historical,Annual,15.5,0.0136
+"ERA5 hourly, 10 m",historical,Annual,16.0,0.0095
+"ERA5 hourly, 10 m",historical,Annual,16.5,0.0071
+"ERA5 hourly, 10 m",historical,Annual,17.0,0.0046
+"ERA5 hourly, 10 m",historical,Annual,17.5,0.0037
+"ERA5 hourly, 10 m",historical,Annual,18.0,0.0025
+"ERA5 hourly, 10 m",historical,Annual,18.5,0.0015
+"ERA5 hourly, 10 m",historical,Annual,19.0,0.0011
+"ERA5 hourly, 10 m",historical,Annual,19.5,0.0007
+"ERA5 hourly, 10 m",historical,Annual,20.0,0.0004
+"ERA5 hourly, 10 m",historical,Annual,20.5,0.0003
+"ERA5 hourly, 10 m",historical,Annual,21.0,0.0001
+"ERA5 hourly, 10 m",historical,Annual,21.5,0.0001
+"ERA5 hourly, 10 m",historical,Annual,22.0,0.0001
+"ERA5 hourly, 10 m",historical,Annual,22.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,23.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,23.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,24.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,24.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,25.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,25.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,26.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,26.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,27.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,27.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,28.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,28.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,29.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,29.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,30.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,30.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,31.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,31.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,32.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,32.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,33.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,33.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,34.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,34.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,35.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,35.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,36.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,36.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,37.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,37.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,38.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,38.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,39.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,39.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,40.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,40.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,41.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,41.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,42.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,42.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,43.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,43.5,0.0
+"ERA5 hourly, 10 m",historical,Annual,44.0,0.0
+"ERA5 hourly, 10 m",historical,Annual,44.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,0.0,0.0027
+"ERA5 hourly, 10 m",historical,DJF,0.5,0.008
+"ERA5 hourly, 10 m",historical,DJF,1.0,0.0122
+"ERA5 hourly, 10 m",historical,DJF,1.5,0.0174
+"ERA5 hourly, 10 m",historical,DJF,2.0,0.0255
+"ERA5 hourly, 10 m",historical,DJF,2.5,0.0336
+"ERA5 hourly, 10 m",historical,DJF,3.0,0.0415
+"ERA5 hourly, 10 m",historical,DJF,3.5,0.0452
+"ERA5 hourly, 10 m",historical,DJF,4.0,0.0511
+"ERA5 hourly, 10 m",historical,DJF,4.5,0.0563
+"ERA5 hourly, 10 m",historical,DJF,5.0,0.0621
+"ERA5 hourly, 10 m",historical,DJF,5.5,0.0691
+"ERA5 hourly, 10 m",historical,DJF,6.0,0.0749
+"ERA5 hourly, 10 m",historical,DJF,6.5,0.0795
+"ERA5 hourly, 10 m",historical,DJF,7.0,0.0861
+"ERA5 hourly, 10 m",historical,DJF,7.5,0.0891
+"ERA5 hourly, 10 m",historical,DJF,8.0,0.0867
+"ERA5 hourly, 10 m",historical,DJF,8.5,0.0887
+"ERA5 hourly, 10 m",historical,DJF,9.0,0.0917
+"ERA5 hourly, 10 m",historical,DJF,9.5,0.0918
+"ERA5 hourly, 10 m",historical,DJF,10.0,0.0929
+"ERA5 hourly, 10 m",historical,DJF,10.5,0.09
+"ERA5 hourly, 10 m",historical,DJF,11.0,0.0906
+"ERA5 hourly, 10 m",historical,DJF,11.5,0.0826
+"ERA5 hourly, 10 m",historical,DJF,12.0,0.0815
+"ERA5 hourly, 10 m",historical,DJF,12.5,0.0736
+"ERA5 hourly, 10 m",historical,DJF,13.0,0.0688
+"ERA5 hourly, 10 m",historical,DJF,13.5,0.06
+"ERA5 hourly, 10 m",historical,DJF,14.0,0.0536
+"ERA5 hourly, 10 m",historical,DJF,14.5,0.0453
+"ERA5 hourly, 10 m",historical,DJF,15.0,0.0355
+"ERA5 hourly, 10 m",historical,DJF,15.5,0.0297
+"ERA5 hourly, 10 m",historical,DJF,16.0,0.0218
+"ERA5 hourly, 10 m",historical,DJF,16.5,0.0182
+"ERA5 hourly, 10 m",historical,DJF,17.0,0.0122
+"ERA5 hourly, 10 m",historical,DJF,17.5,0.0098
+"ERA5 hourly, 10 m",historical,DJF,18.0,0.0068
+"ERA5 hourly, 10 m",historical,DJF,18.5,0.0046
+"ERA5 hourly, 10 m",historical,DJF,19.0,0.0031
+"ERA5 hourly, 10 m",historical,DJF,19.5,0.0022
+"ERA5 hourly, 10 m",historical,DJF,20.0,0.0013
+"ERA5 hourly, 10 m",historical,DJF,20.5,0.0008
+"ERA5 hourly, 10 m",historical,DJF,21.0,0.0006
+"ERA5 hourly, 10 m",historical,DJF,21.5,0.0004
+"ERA5 hourly, 10 m",historical,DJF,22.0,0.0003
+"ERA5 hourly, 10 m",historical,DJF,22.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,23.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,23.5,0.0001
+"ERA5 hourly, 10 m",historical,DJF,24.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,24.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,25.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,25.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,26.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,26.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,27.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,27.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,28.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,28.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,29.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,29.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,30.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,30.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,31.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,31.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,32.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,32.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,33.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,33.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,34.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,34.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,35.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,35.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,36.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,36.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,37.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,37.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,38.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,38.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,39.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,39.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,40.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,40.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,41.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,41.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,42.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,42.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,43.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,43.5,0.0
+"ERA5 hourly, 10 m",historical,DJF,44.0,0.0
+"ERA5 hourly, 10 m",historical,DJF,44.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,0.0,0.0043
+"ERA5 hourly, 10 m",historical,MAM,0.5,0.0144
+"ERA5 hourly, 10 m",historical,MAM,1.0,0.0235
+"ERA5 hourly, 10 m",historical,MAM,1.5,0.0325
+"ERA5 hourly, 10 m",historical,MAM,2.0,0.0458
+"ERA5 hourly, 10 m",historical,MAM,2.5,0.0546
+"ERA5 hourly, 10 m",historical,MAM,3.0,0.0666
+"ERA5 hourly, 10 m",historical,MAM,3.5,0.0823
+"ERA5 hourly, 10 m",historical,MAM,4.0,0.0886
+"ERA5 hourly, 10 m",historical,MAM,4.5,0.0979
+"ERA5 hourly, 10 m",historical,MAM,5.0,0.1055
+"ERA5 hourly, 10 m",historical,MAM,5.5,0.1111
+"ERA5 hourly, 10 m",historical,MAM,6.0,0.1145
+"ERA5 hourly, 10 m",historical,MAM,6.5,0.1163
+"ERA5 hourly, 10 m",historical,MAM,7.0,0.1212
+"ERA5 hourly, 10 m",historical,MAM,7.5,0.1153
+"ERA5 hourly, 10 m",historical,MAM,8.0,0.1093
+"ERA5 hourly, 10 m",historical,MAM,8.5,0.1011
+"ERA5 hourly, 10 m",historical,MAM,9.0,0.0972
+"ERA5 hourly, 10 m",historical,MAM,9.5,0.0889
+"ERA5 hourly, 10 m",historical,MAM,10.0,0.0756
+"ERA5 hourly, 10 m",historical,MAM,10.5,0.0715
+"ERA5 hourly, 10 m",historical,MAM,11.0,0.0608
+"ERA5 hourly, 10 m",historical,MAM,11.5,0.0519
+"ERA5 hourly, 10 m",historical,MAM,12.0,0.0398
+"ERA5 hourly, 10 m",historical,MAM,12.5,0.0297
+"ERA5 hourly, 10 m",historical,MAM,13.0,0.0187
+"ERA5 hourly, 10 m",historical,MAM,13.5,0.0155
+"ERA5 hourly, 10 m",historical,MAM,14.0,0.0132
+"ERA5 hourly, 10 m",historical,MAM,14.5,0.0094
+"ERA5 hourly, 10 m",historical,MAM,15.0,0.0071
+"ERA5 hourly, 10 m",historical,MAM,15.5,0.0065
+"ERA5 hourly, 10 m",historical,MAM,16.0,0.0038
+"ERA5 hourly, 10 m",historical,MAM,16.5,0.0022
+"ERA5 hourly, 10 m",historical,MAM,17.0,0.0011
+"ERA5 hourly, 10 m",historical,MAM,17.5,0.001
+"ERA5 hourly, 10 m",historical,MAM,18.0,0.0008
+"ERA5 hourly, 10 m",historical,MAM,18.5,0.0004
+"ERA5 hourly, 10 m",historical,MAM,19.0,0.0001
+"ERA5 hourly, 10 m",historical,MAM,19.5,0.0001
+"ERA5 hourly, 10 m",historical,MAM,20.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,20.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,21.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,21.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,22.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,22.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,23.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,23.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,24.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,24.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,25.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,25.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,26.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,26.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,27.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,27.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,28.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,28.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,29.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,29.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,30.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,30.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,31.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,31.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,32.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,32.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,33.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,33.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,34.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,34.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,35.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,35.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,36.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,36.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,37.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,37.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,38.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,38.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,39.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,39.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,40.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,40.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,41.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,41.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,42.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,42.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,43.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,43.5,0.0
+"ERA5 hourly, 10 m",historical,MAM,44.0,0.0
+"ERA5 hourly, 10 m",historical,MAM,44.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,0.0,0.0053
+"ERA5 hourly, 10 m",historical,JJA,0.5,0.0169
+"ERA5 hourly, 10 m",historical,JJA,1.0,0.0329
+"ERA5 hourly, 10 m",historical,JJA,1.5,0.0442
+"ERA5 hourly, 10 m",historical,JJA,2.0,0.0571
+"ERA5 hourly, 10 m",historical,JJA,2.5,0.0707
+"ERA5 hourly, 10 m",historical,JJA,3.0,0.0837
+"ERA5 hourly, 10 m",historical,JJA,3.5,0.1029
+"ERA5 hourly, 10 m",historical,JJA,4.0,0.1143
+"ERA5 hourly, 10 m",historical,JJA,4.5,0.125
+"ERA5 hourly, 10 m",historical,JJA,5.0,0.1337
+"ERA5 hourly, 10 m",historical,JJA,5.5,0.139
+"ERA5 hourly, 10 m",historical,JJA,6.0,0.1361
+"ERA5 hourly, 10 m",historical,JJA,6.5,0.1349
+"ERA5 hourly, 10 m",historical,JJA,7.0,0.1327
+"ERA5 hourly, 10 m",historical,JJA,7.5,0.1184
+"ERA5 hourly, 10 m",historical,JJA,8.0,0.1067
+"ERA5 hourly, 10 m",historical,JJA,8.5,0.0935
+"ERA5 hourly, 10 m",historical,JJA,9.0,0.0768
+"ERA5 hourly, 10 m",historical,JJA,9.5,0.0646
+"ERA5 hourly, 10 m",historical,JJA,10.0,0.051
+"ERA5 hourly, 10 m",historical,JJA,10.5,0.0385
+"ERA5 hourly, 10 m",historical,JJA,11.0,0.0307
+"ERA5 hourly, 10 m",historical,JJA,11.5,0.0221
+"ERA5 hourly, 10 m",historical,JJA,12.0,0.0183
+"ERA5 hourly, 10 m",historical,JJA,12.5,0.0141
+"ERA5 hourly, 10 m",historical,JJA,13.0,0.0119
+"ERA5 hourly, 10 m",historical,JJA,13.5,0.0074
+"ERA5 hourly, 10 m",historical,JJA,14.0,0.0053
+"ERA5 hourly, 10 m",historical,JJA,14.5,0.0032
+"ERA5 hourly, 10 m",historical,JJA,15.0,0.0026
+"ERA5 hourly, 10 m",historical,JJA,15.5,0.0021
+"ERA5 hourly, 10 m",historical,JJA,16.0,0.0015
+"ERA5 hourly, 10 m",historical,JJA,16.5,0.0007
+"ERA5 hourly, 10 m",historical,JJA,17.0,0.0005
+"ERA5 hourly, 10 m",historical,JJA,17.5,0.0005
+"ERA5 hourly, 10 m",historical,JJA,18.0,0.0001
+"ERA5 hourly, 10 m",historical,JJA,18.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,19.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,19.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,20.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,20.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,21.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,21.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,22.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,22.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,23.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,23.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,24.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,24.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,25.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,25.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,26.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,26.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,27.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,27.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,28.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,28.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,29.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,29.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,30.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,30.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,31.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,31.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,32.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,32.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,33.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,33.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,34.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,34.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,35.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,35.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,36.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,36.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,37.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,37.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,38.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,38.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,39.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,39.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,40.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,40.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,41.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,41.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,42.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,42.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,43.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,43.5,0.0
+"ERA5 hourly, 10 m",historical,JJA,44.0,0.0
+"ERA5 hourly, 10 m",historical,JJA,44.5,0.0
+"ERA5 hourly, 10 m",historical,SON,0.0,0.0032
+"ERA5 hourly, 10 m",historical,SON,0.5,0.0075
+"ERA5 hourly, 10 m",historical,SON,1.0,0.015
+"ERA5 hourly, 10 m",historical,SON,1.5,0.0256
+"ERA5 hourly, 10 m",historical,SON,2.0,0.0313
+"ERA5 hourly, 10 m",historical,SON,2.5,0.0366
+"ERA5 hourly, 10 m",historical,SON,3.0,0.0463
+"ERA5 hourly, 10 m",historical,SON,3.5,0.056
+"ERA5 hourly, 10 m",historical,SON,4.0,0.063
+"ERA5 hourly, 10 m",historical,SON,4.5,0.0681
+"ERA5 hourly, 10 m",historical,SON,5.0,0.0755
+"ERA5 hourly, 10 m",historical,SON,5.5,0.0809
+"ERA5 hourly, 10 m",historical,SON,6.0,0.0905
+"ERA5 hourly, 10 m",historical,SON,6.5,0.0946
+"ERA5 hourly, 10 m",historical,SON,7.0,0.1009
+"ERA5 hourly, 10 m",historical,SON,7.5,0.1012
+"ERA5 hourly, 10 m",historical,SON,8.0,0.1041
+"ERA5 hourly, 10 m",historical,SON,8.5,0.099
+"ERA5 hourly, 10 m",historical,SON,9.0,0.0941
+"ERA5 hourly, 10 m",historical,SON,9.5,0.0957
+"ERA5 hourly, 10 m",historical,SON,10.0,0.0954
+"ERA5 hourly, 10 m",historical,SON,10.5,0.0936
+"ERA5 hourly, 10 m",historical,SON,11.0,0.0886
+"ERA5 hourly, 10 m",historical,SON,11.5,0.0759
+"ERA5 hourly, 10 m",historical,SON,12.0,0.0652
+"ERA5 hourly, 10 m",historical,SON,12.5,0.0625
+"ERA5 hourly, 10 m",historical,SON,13.0,0.0537
+"ERA5 hourly, 10 m",historical,SON,13.5,0.0431
+"ERA5 hourly, 10 m",historical,SON,14.0,0.0345
+"ERA5 hourly, 10 m",historical,SON,14.5,0.0271
+"ERA5 hourly, 10 m",historical,SON,15.0,0.0217
+"ERA5 hourly, 10 m",historical,SON,15.5,0.0164
+"ERA5 hourly, 10 m",historical,SON,16.0,0.0111
+"ERA5 hourly, 10 m",historical,SON,16.5,0.0076
+"ERA5 hourly, 10 m",historical,SON,17.0,0.0048
+"ERA5 hourly, 10 m",historical,SON,17.5,0.0037
+"ERA5 hourly, 10 m",historical,SON,18.0,0.0025
+"ERA5 hourly, 10 m",historical,SON,18.5,0.0011
+"ERA5 hourly, 10 m",historical,SON,19.0,0.0012
+"ERA5 hourly, 10 m",historical,SON,19.5,0.0005
+"ERA5 hourly, 10 m",historical,SON,20.0,0.0004
+"ERA5 hourly, 10 m",historical,SON,20.5,0.0001
+"ERA5 hourly, 10 m",historical,SON,21.0,0.0
+"ERA5 hourly, 10 m",historical,SON,21.5,0.0
+"ERA5 hourly, 10 m",historical,SON,22.0,0.0
+"ERA5 hourly, 10 m",historical,SON,22.5,0.0
+"ERA5 hourly, 10 m",historical,SON,23.0,0.0
+"ERA5 hourly, 10 m",historical,SON,23.5,0.0
+"ERA5 hourly, 10 m",historical,SON,24.0,0.0
+"ERA5 hourly, 10 m",historical,SON,24.5,0.0
+"ERA5 hourly, 10 m",historical,SON,25.0,0.0
+"ERA5 hourly, 10 m",historical,SON,25.5,0.0
+"ERA5 hourly, 10 m",historical,SON,26.0,0.0
+"ERA5 hourly, 10 m",historical,SON,26.5,0.0
+"ERA5 hourly, 10 m",historical,SON,27.0,0.0
+"ERA5 hourly, 10 m",historical,SON,27.5,0.0
+"ERA5 hourly, 10 m",historical,SON,28.0,0.0
+"ERA5 hourly, 10 m",historical,SON,28.5,0.0
+"ERA5 hourly, 10 m",historical,SON,29.0,0.0
+"ERA5 hourly, 10 m",historical,SON,29.5,0.0
+"ERA5 hourly, 10 m",historical,SON,30.0,0.0
+"ERA5 hourly, 10 m",historical,SON,30.5,0.0
+"ERA5 hourly, 10 m",historical,SON,31.0,0.0
+"ERA5 hourly, 10 m",historical,SON,31.5,0.0
+"ERA5 hourly, 10 m",historical,SON,32.0,0.0
+"ERA5 hourly, 10 m",historical,SON,32.5,0.0
+"ERA5 hourly, 10 m",historical,SON,33.0,0.0
+"ERA5 hourly, 10 m",historical,SON,33.5,0.0
+"ERA5 hourly, 10 m",historical,SON,34.0,0.0
+"ERA5 hourly, 10 m",historical,SON,34.5,0.0
+"ERA5 hourly, 10 m",historical,SON,35.0,0.0
+"ERA5 hourly, 10 m",historical,SON,35.5,0.0
+"ERA5 hourly, 10 m",historical,SON,36.0,0.0
+"ERA5 hourly, 10 m",historical,SON,36.5,0.0
+"ERA5 hourly, 10 m",historical,SON,37.0,0.0
+"ERA5 hourly, 10 m",historical,SON,37.5,0.0
+"ERA5 hourly, 10 m",historical,SON,38.0,0.0
+"ERA5 hourly, 10 m",historical,SON,38.5,0.0
+"ERA5 hourly, 10 m",historical,SON,39.0,0.0
+"ERA5 hourly, 10 m",historical,SON,39.5,0.0
+"ERA5 hourly, 10 m",historical,SON,40.0,0.0
+"ERA5 hourly, 10 m",historical,SON,40.5,0.0
+"ERA5 hourly, 10 m",historical,SON,41.0,0.0
+"ERA5 hourly, 10 m",historical,SON,41.5,0.0
+"ERA5 hourly, 10 m",historical,SON,42.0,0.0
+"ERA5 hourly, 10 m",historical,SON,42.5,0.0
+"ERA5 hourly, 10 m",historical,SON,43.0,0.0
+"ERA5 hourly, 10 m",historical,SON,43.5,0.0
+"ERA5 hourly, 10 m",historical,SON,44.0,0.0
+"ERA5 hourly, 10 m",historical,SON,44.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,0.0,0.0035
+"ERA5 hourly, 100 m",historical,Annual,0.5,0.0099
+"ERA5 hourly, 100 m",historical,Annual,1.0,0.0174
+"ERA5 hourly, 100 m",historical,Annual,1.5,0.0234
+"ERA5 hourly, 100 m",historical,Annual,2.0,0.0308
+"ERA5 hourly, 100 m",historical,Annual,2.5,0.0352
+"ERA5 hourly, 100 m",historical,Annual,3.0,0.042
+"ERA5 hourly, 100 m",historical,Annual,3.5,0.0499
+"ERA5 hourly, 100 m",historical,Annual,4.0,0.0561
+"ERA5 hourly, 100 m",historical,Annual,4.5,0.0599
+"ERA5 hourly, 100 m",historical,Annual,5.0,0.0644
+"ERA5 hourly, 100 m",historical,Annual,5.5,0.0686
+"ERA5 hourly, 100 m",historical,Annual,6.0,0.0739
+"ERA5 hourly, 100 m",historical,Annual,6.5,0.0765
+"ERA5 hourly, 100 m",historical,Annual,7.0,0.0791
+"ERA5 hourly, 100 m",historical,Annual,7.5,0.0835
+"ERA5 hourly, 100 m",historical,Annual,8.0,0.0838
+"ERA5 hourly, 100 m",historical,Annual,8.5,0.0809
+"ERA5 hourly, 100 m",historical,Annual,9.0,0.0817
+"ERA5 hourly, 100 m",historical,Annual,9.5,0.079
+"ERA5 hourly, 100 m",historical,Annual,10.0,0.078
+"ERA5 hourly, 100 m",historical,Annual,10.5,0.0754
+"ERA5 hourly, 100 m",historical,Annual,11.0,0.0725
+"ERA5 hourly, 100 m",historical,Annual,11.5,0.0671
+"ERA5 hourly, 100 m",historical,Annual,12.0,0.0655
+"ERA5 hourly, 100 m",historical,Annual,12.5,0.0614
+"ERA5 hourly, 100 m",historical,Annual,13.0,0.0571
+"ERA5 hourly, 100 m",historical,Annual,13.5,0.0527
+"ERA5 hourly, 100 m",historical,Annual,14.0,0.0487
+"ERA5 hourly, 100 m",historical,Annual,14.5,0.0439
+"ERA5 hourly, 100 m",historical,Annual,15.0,0.0402
+"ERA5 hourly, 100 m",historical,Annual,15.5,0.0353
+"ERA5 hourly, 100 m",historical,Annual,16.0,0.0315
+"ERA5 hourly, 100 m",historical,Annual,16.5,0.0266
+"ERA5 hourly, 100 m",historical,Annual,17.0,0.0238
+"ERA5 hourly, 100 m",historical,Annual,17.5,0.0204
+"ERA5 hourly, 100 m",historical,Annual,18.0,0.0183
+"ERA5 hourly, 100 m",historical,Annual,18.5,0.0154
+"ERA5 hourly, 100 m",historical,Annual,19.0,0.0128
+"ERA5 hourly, 100 m",historical,Annual,19.5,0.0116
+"ERA5 hourly, 100 m",historical,Annual,20.0,0.0092
+"ERA5 hourly, 100 m",historical,Annual,20.5,0.0072
+"ERA5 hourly, 100 m",historical,Annual,21.0,0.0059
+"ERA5 hourly, 100 m",historical,Annual,21.5,0.0048
+"ERA5 hourly, 100 m",historical,Annual,22.0,0.0035
+"ERA5 hourly, 100 m",historical,Annual,22.5,0.003
+"ERA5 hourly, 100 m",historical,Annual,23.0,0.0021
+"ERA5 hourly, 100 m",historical,Annual,23.5,0.0017
+"ERA5 hourly, 100 m",historical,Annual,24.0,0.0014
+"ERA5 hourly, 100 m",historical,Annual,24.5,0.0009
+"ERA5 hourly, 100 m",historical,Annual,25.0,0.0005
+"ERA5 hourly, 100 m",historical,Annual,25.5,0.0005
+"ERA5 hourly, 100 m",historical,Annual,26.0,0.0004
+"ERA5 hourly, 100 m",historical,Annual,26.5,0.0002
+"ERA5 hourly, 100 m",historical,Annual,27.0,0.0002
+"ERA5 hourly, 100 m",historical,Annual,27.5,0.0001
+"ERA5 hourly, 100 m",historical,Annual,28.0,0.0001
+"ERA5 hourly, 100 m",historical,Annual,28.5,0.0001
+"ERA5 hourly, 100 m",historical,Annual,29.0,0.0001
+"ERA5 hourly, 100 m",historical,Annual,29.5,0.0001
+"ERA5 hourly, 100 m",historical,Annual,30.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,30.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,31.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,31.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,32.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,32.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,33.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,33.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,34.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,34.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,35.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,35.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,36.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,36.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,37.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,37.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,38.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,38.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,39.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,39.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,40.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,40.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,41.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,41.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,42.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,42.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,43.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,43.5,0.0
+"ERA5 hourly, 100 m",historical,Annual,44.0,0.0
+"ERA5 hourly, 100 m",historical,Annual,44.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,0.0,0.0028
+"ERA5 hourly, 100 m",historical,DJF,0.5,0.007
+"ERA5 hourly, 100 m",historical,DJF,1.0,0.0109
+"ERA5 hourly, 100 m",historical,DJF,1.5,0.0143
+"ERA5 hourly, 100 m",historical,DJF,2.0,0.0197
+"ERA5 hourly, 100 m",historical,DJF,2.5,0.0258
+"ERA5 hourly, 100 m",historical,DJF,3.0,0.0298
+"ERA5 hourly, 100 m",historical,DJF,3.5,0.0347
+"ERA5 hourly, 100 m",historical,DJF,4.0,0.0415
+"ERA5 hourly, 100 m",historical,DJF,4.5,0.0415
+"ERA5 hourly, 100 m",historical,DJF,5.0,0.0441
+"ERA5 hourly, 100 m",historical,DJF,5.5,0.0488
+"ERA5 hourly, 100 m",historical,DJF,6.0,0.0526
+"ERA5 hourly, 100 m",historical,DJF,6.5,0.0579
+"ERA5 hourly, 100 m",historical,DJF,7.0,0.0573
+"ERA5 hourly, 100 m",historical,DJF,7.5,0.0627
+"ERA5 hourly, 100 m",historical,DJF,8.0,0.0677
+"ERA5 hourly, 100 m",historical,DJF,8.5,0.0642
+"ERA5 hourly, 100 m",historical,DJF,9.0,0.0646
+"ERA5 hourly, 100 m",historical,DJF,9.5,0.0625
+"ERA5 hourly, 100 m",historical,DJF,10.0,0.0619
+"ERA5 hourly, 100 m",historical,DJF,10.5,0.0653
+"ERA5 hourly, 100 m",historical,DJF,11.0,0.0678
+"ERA5 hourly, 100 m",historical,DJF,11.5,0.0698
+"ERA5 hourly, 100 m",historical,DJF,12.0,0.067
+"ERA5 hourly, 100 m",historical,DJF,12.5,0.0652
+"ERA5 hourly, 100 m",historical,DJF,13.0,0.0679
+"ERA5 hourly, 100 m",historical,DJF,13.5,0.0626
+"ERA5 hourly, 100 m",historical,DJF,14.0,0.0649
+"ERA5 hourly, 100 m",historical,DJF,14.5,0.0638
+"ERA5 hourly, 100 m",historical,DJF,15.0,0.0604
+"ERA5 hourly, 100 m",historical,DJF,15.5,0.0537
+"ERA5 hourly, 100 m",historical,DJF,16.0,0.0536
+"ERA5 hourly, 100 m",historical,DJF,16.5,0.0465
+"ERA5 hourly, 100 m",historical,DJF,17.0,0.0425
+"ERA5 hourly, 100 m",historical,DJF,17.5,0.0373
+"ERA5 hourly, 100 m",historical,DJF,18.0,0.0382
+"ERA5 hourly, 100 m",historical,DJF,18.5,0.0328
+"ERA5 hourly, 100 m",historical,DJF,19.0,0.0283
+"ERA5 hourly, 100 m",historical,DJF,19.5,0.0268
+"ERA5 hourly, 100 m",historical,DJF,20.0,0.0229
+"ERA5 hourly, 100 m",historical,DJF,20.5,0.0188
+"ERA5 hourly, 100 m",historical,DJF,21.0,0.0149
+"ERA5 hourly, 100 m",historical,DJF,21.5,0.013
+"ERA5 hourly, 100 m",historical,DJF,22.0,0.0095
+"ERA5 hourly, 100 m",historical,DJF,22.5,0.0084
+"ERA5 hourly, 100 m",historical,DJF,23.0,0.0058
+"ERA5 hourly, 100 m",historical,DJF,23.5,0.0054
+"ERA5 hourly, 100 m",historical,DJF,24.0,0.0041
+"ERA5 hourly, 100 m",historical,DJF,24.5,0.0025
+"ERA5 hourly, 100 m",historical,DJF,25.0,0.0017
+"ERA5 hourly, 100 m",historical,DJF,25.5,0.0018
+"ERA5 hourly, 100 m",historical,DJF,26.0,0.0012
+"ERA5 hourly, 100 m",historical,DJF,26.5,0.0007
+"ERA5 hourly, 100 m",historical,DJF,27.0,0.0007
+"ERA5 hourly, 100 m",historical,DJF,27.5,0.0006
+"ERA5 hourly, 100 m",historical,DJF,28.0,0.0003
+"ERA5 hourly, 100 m",historical,DJF,28.5,0.0003
+"ERA5 hourly, 100 m",historical,DJF,29.0,0.0002
+"ERA5 hourly, 100 m",historical,DJF,29.5,0.0002
+"ERA5 hourly, 100 m",historical,DJF,30.0,0.0001
+"ERA5 hourly, 100 m",historical,DJF,30.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,31.0,0.0001
+"ERA5 hourly, 100 m",historical,DJF,31.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,32.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,32.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,33.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,33.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,34.0,0.0001
+"ERA5 hourly, 100 m",historical,DJF,34.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,35.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,35.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,36.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,36.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,37.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,37.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,38.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,38.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,39.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,39.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,40.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,40.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,41.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,41.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,42.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,42.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,43.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,43.5,0.0
+"ERA5 hourly, 100 m",historical,DJF,44.0,0.0
+"ERA5 hourly, 100 m",historical,DJF,44.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,0.0,0.0037
+"ERA5 hourly, 100 m",historical,MAM,0.5,0.011
+"ERA5 hourly, 100 m",historical,MAM,1.0,0.0198
+"ERA5 hourly, 100 m",historical,MAM,1.5,0.0251
+"ERA5 hourly, 100 m",historical,MAM,2.0,0.0317
+"ERA5 hourly, 100 m",historical,MAM,2.5,0.0367
+"ERA5 hourly, 100 m",historical,MAM,3.0,0.0438
+"ERA5 hourly, 100 m",historical,MAM,3.5,0.052
+"ERA5 hourly, 100 m",historical,MAM,4.0,0.0597
+"ERA5 hourly, 100 m",historical,MAM,4.5,0.0618
+"ERA5 hourly, 100 m",historical,MAM,5.0,0.0698
+"ERA5 hourly, 100 m",historical,MAM,5.5,0.0721
+"ERA5 hourly, 100 m",historical,MAM,6.0,0.0769
+"ERA5 hourly, 100 m",historical,MAM,6.5,0.0782
+"ERA5 hourly, 100 m",historical,MAM,7.0,0.0821
+"ERA5 hourly, 100 m",historical,MAM,7.5,0.0883
+"ERA5 hourly, 100 m",historical,MAM,8.0,0.087
+"ERA5 hourly, 100 m",historical,MAM,8.5,0.0855
+"ERA5 hourly, 100 m",historical,MAM,9.0,0.0867
+"ERA5 hourly, 100 m",historical,MAM,9.5,0.0844
+"ERA5 hourly, 100 m",historical,MAM,10.0,0.0873
+"ERA5 hourly, 100 m",historical,MAM,10.5,0.0832
+"ERA5 hourly, 100 m",historical,MAM,11.0,0.0809
+"ERA5 hourly, 100 m",historical,MAM,11.5,0.0731
+"ERA5 hourly, 100 m",historical,MAM,12.0,0.0717
+"ERA5 hourly, 100 m",historical,MAM,12.5,0.0677
+"ERA5 hourly, 100 m",historical,MAM,13.0,0.0575
+"ERA5 hourly, 100 m",historical,MAM,13.5,0.0549
+"ERA5 hourly, 100 m",historical,MAM,14.0,0.0478
+"ERA5 hourly, 100 m",historical,MAM,14.5,0.0411
+"ERA5 hourly, 100 m",historical,MAM,15.0,0.0343
+"ERA5 hourly, 100 m",historical,MAM,15.5,0.0285
+"ERA5 hourly, 100 m",historical,MAM,16.0,0.0227
+"ERA5 hourly, 100 m",historical,MAM,16.5,0.0194
+"ERA5 hourly, 100 m",historical,MAM,17.0,0.0168
+"ERA5 hourly, 100 m",historical,MAM,17.5,0.012
+"ERA5 hourly, 100 m",historical,MAM,18.0,0.0093
+"ERA5 hourly, 100 m",historical,MAM,18.5,0.0089
+"ERA5 hourly, 100 m",historical,MAM,19.0,0.0076
+"ERA5 hourly, 100 m",historical,MAM,19.5,0.0053
+"ERA5 hourly, 100 m",historical,MAM,20.0,0.0033
+"ERA5 hourly, 100 m",historical,MAM,20.5,0.0034
+"ERA5 hourly, 100 m",historical,MAM,21.0,0.002
+"ERA5 hourly, 100 m",historical,MAM,21.5,0.0012
+"ERA5 hourly, 100 m",historical,MAM,22.0,0.0007
+"ERA5 hourly, 100 m",historical,MAM,22.5,0.0008
+"ERA5 hourly, 100 m",historical,MAM,23.0,0.0007
+"ERA5 hourly, 100 m",historical,MAM,23.5,0.0003
+"ERA5 hourly, 100 m",historical,MAM,24.0,0.0004
+"ERA5 hourly, 100 m",historical,MAM,24.5,0.0004
+"ERA5 hourly, 100 m",historical,MAM,25.0,0.0002
+"ERA5 hourly, 100 m",historical,MAM,25.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,26.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,26.5,0.0001
+"ERA5 hourly, 100 m",historical,MAM,27.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,27.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,28.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,28.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,29.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,29.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,30.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,30.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,31.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,31.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,32.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,32.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,33.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,33.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,34.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,34.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,35.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,35.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,36.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,36.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,37.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,37.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,38.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,38.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,39.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,39.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,40.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,40.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,41.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,41.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,42.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,42.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,43.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,43.5,0.0
+"ERA5 hourly, 100 m",historical,MAM,44.0,0.0
+"ERA5 hourly, 100 m",historical,MAM,44.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,0.0,0.0051
+"ERA5 hourly, 100 m",historical,JJA,0.5,0.0148
+"ERA5 hourly, 100 m",historical,JJA,1.0,0.026
+"ERA5 hourly, 100 m",historical,JJA,1.5,0.0333
+"ERA5 hourly, 100 m",historical,JJA,2.0,0.0449
+"ERA5 hourly, 100 m",historical,JJA,2.5,0.0495
+"ERA5 hourly, 100 m",historical,JJA,3.0,0.0597
+"ERA5 hourly, 100 m",historical,JJA,3.5,0.0707
+"ERA5 hourly, 100 m",historical,JJA,4.0,0.0745
+"ERA5 hourly, 100 m",historical,JJA,4.5,0.085
+"ERA5 hourly, 100 m",historical,JJA,5.0,0.0893
+"ERA5 hourly, 100 m",historical,JJA,5.5,0.0958
+"ERA5 hourly, 100 m",historical,JJA,6.0,0.1048
+"ERA5 hourly, 100 m",historical,JJA,6.5,0.1034
+"ERA5 hourly, 100 m",historical,JJA,7.0,0.1048
+"ERA5 hourly, 100 m",historical,JJA,7.5,0.1074
+"ERA5 hourly, 100 m",historical,JJA,8.0,0.1044
+"ERA5 hourly, 100 m",historical,JJA,8.5,0.0963
+"ERA5 hourly, 100 m",historical,JJA,9.0,0.0958
+"ERA5 hourly, 100 m",historical,JJA,9.5,0.0893
+"ERA5 hourly, 100 m",historical,JJA,10.0,0.0832
+"ERA5 hourly, 100 m",historical,JJA,10.5,0.0788
+"ERA5 hourly, 100 m",historical,JJA,11.0,0.0688
+"ERA5 hourly, 100 m",historical,JJA,11.5,0.0575
+"ERA5 hourly, 100 m",historical,JJA,12.0,0.0499
+"ERA5 hourly, 100 m",historical,JJA,12.5,0.0405
+"ERA5 hourly, 100 m",historical,JJA,13.0,0.0313
+"ERA5 hourly, 100 m",historical,JJA,13.5,0.0272
+"ERA5 hourly, 100 m",historical,JJA,14.0,0.0216
+"ERA5 hourly, 100 m",historical,JJA,14.5,0.0183
+"ERA5 hourly, 100 m",historical,JJA,15.0,0.0172
+"ERA5 hourly, 100 m",historical,JJA,15.5,0.0145
+"ERA5 hourly, 100 m",historical,JJA,16.0,0.0097
+"ERA5 hourly, 100 m",historical,JJA,16.5,0.0071
+"ERA5 hourly, 100 m",historical,JJA,17.0,0.0043
+"ERA5 hourly, 100 m",historical,JJA,17.5,0.0041
+"ERA5 hourly, 100 m",historical,JJA,18.0,0.003
+"ERA5 hourly, 100 m",historical,JJA,18.5,0.0019
+"ERA5 hourly, 100 m",historical,JJA,19.0,0.0018
+"ERA5 hourly, 100 m",historical,JJA,19.5,0.0016
+"ERA5 hourly, 100 m",historical,JJA,20.0,0.0014
+"ERA5 hourly, 100 m",historical,JJA,20.5,0.0004
+"ERA5 hourly, 100 m",historical,JJA,21.0,0.0005
+"ERA5 hourly, 100 m",historical,JJA,21.5,0.0004
+"ERA5 hourly, 100 m",historical,JJA,22.0,0.0004
+"ERA5 hourly, 100 m",historical,JJA,22.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,23.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,23.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,24.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,24.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,25.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,25.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,26.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,26.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,27.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,27.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,28.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,28.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,29.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,29.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,30.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,30.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,31.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,31.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,32.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,32.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,33.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,33.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,34.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,34.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,35.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,35.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,36.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,36.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,37.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,37.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,38.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,38.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,39.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,39.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,40.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,40.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,41.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,41.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,42.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,42.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,43.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,43.5,0.0
+"ERA5 hourly, 100 m",historical,JJA,44.0,0.0
+"ERA5 hourly, 100 m",historical,JJA,44.5,0.0
+"ERA5 hourly, 100 m",historical,SON,0.0,0.0023
+"ERA5 hourly, 100 m",historical,SON,0.5,0.0068
+"ERA5 hourly, 100 m",historical,SON,1.0,0.0126
+"ERA5 hourly, 100 m",historical,SON,1.5,0.0208
+"ERA5 hourly, 100 m",historical,SON,2.0,0.0266
+"ERA5 hourly, 100 m",historical,SON,2.5,0.0284
+"ERA5 hourly, 100 m",historical,SON,3.0,0.0346
+"ERA5 hourly, 100 m",historical,SON,3.5,0.0417
+"ERA5 hourly, 100 m",historical,SON,4.0,0.0486
+"ERA5 hourly, 100 m",historical,SON,4.5,0.051
+"ERA5 hourly, 100 m",historical,SON,5.0,0.0537
+"ERA5 hourly, 100 m",historical,SON,5.5,0.0573
+"ERA5 hourly, 100 m",historical,SON,6.0,0.0607
+"ERA5 hourly, 100 m",historical,SON,6.5,0.0661
+"ERA5 hourly, 100 m",historical,SON,7.0,0.0716
+"ERA5 hourly, 100 m",historical,SON,7.5,0.075
+"ERA5 hourly, 100 m",historical,SON,8.0,0.0758
+"ERA5 hourly, 100 m",historical,SON,8.5,0.0774
+"ERA5 hourly, 100 m",historical,SON,9.0,0.0794
+"ERA5 hourly, 100 m",historical,SON,9.5,0.0794
+"ERA5 hourly, 100 m",historical,SON,10.0,0.0792
+"ERA5 hourly, 100 m",historical,SON,10.5,0.074
+"ERA5 hourly, 100 m",historical,SON,11.0,0.0724
+"ERA5 hourly, 100 m",historical,SON,11.5,0.0682
+"ERA5 hourly, 100 m",historical,SON,12.0,0.0736
+"ERA5 hourly, 100 m",historical,SON,12.5,0.0725
+"ERA5 hourly, 100 m",historical,SON,13.0,0.0719
+"ERA5 hourly, 100 m",historical,SON,13.5,0.0664
+"ERA5 hourly, 100 m",historical,SON,14.0,0.0608
+"ERA5 hourly, 100 m",historical,SON,14.5,0.0532
+"ERA5 hourly, 100 m",historical,SON,15.0,0.0492
+"ERA5 hourly, 100 m",historical,SON,15.5,0.045
+"ERA5 hourly, 100 m",historical,SON,16.0,0.0404
+"ERA5 hourly, 100 m",historical,SON,16.5,0.0341
+"ERA5 hourly, 100 m",historical,SON,17.0,0.0321
+"ERA5 hourly, 100 m",historical,SON,17.5,0.0287
+"ERA5 hourly, 100 m",historical,SON,18.0,0.0229
+"ERA5 hourly, 100 m",historical,SON,18.5,0.0185
+"ERA5 hourly, 100 m",historical,SON,19.0,0.0141
+"ERA5 hourly, 100 m",historical,SON,19.5,0.013
+"ERA5 hourly, 100 m",historical,SON,20.0,0.0095
+"ERA5 hourly, 100 m",historical,SON,20.5,0.0065
+"ERA5 hourly, 100 m",historical,SON,21.0,0.0063
+"ERA5 hourly, 100 m",historical,SON,21.5,0.0049
+"ERA5 hourly, 100 m",historical,SON,22.0,0.0036
+"ERA5 hourly, 100 m",historical,SON,22.5,0.0027
+"ERA5 hourly, 100 m",historical,SON,23.0,0.0021
+"ERA5 hourly, 100 m",historical,SON,23.5,0.0012
+"ERA5 hourly, 100 m",historical,SON,24.0,0.0013
+"ERA5 hourly, 100 m",historical,SON,24.5,0.0006
+"ERA5 hourly, 100 m",historical,SON,25.0,0.0001
+"ERA5 hourly, 100 m",historical,SON,25.5,0.0002
+"ERA5 hourly, 100 m",historical,SON,26.0,0.0003
+"ERA5 hourly, 100 m",historical,SON,26.5,0.0001
+"ERA5 hourly, 100 m",historical,SON,27.0,0.0002
+"ERA5 hourly, 100 m",historical,SON,27.5,0.0
+"ERA5 hourly, 100 m",historical,SON,28.0,0.0
+"ERA5 hourly, 100 m",historical,SON,28.5,0.0
+"ERA5 hourly, 100 m",historical,SON,29.0,0.0001
+"ERA5 hourly, 100 m",historical,SON,29.5,0.0
+"ERA5 hourly, 100 m",historical,SON,30.0,0.0
+"ERA5 hourly, 100 m",historical,SON,30.5,0.0
+"ERA5 hourly, 100 m",historical,SON,31.0,0.0
+"ERA5 hourly, 100 m",historical,SON,31.5,0.0
+"ERA5 hourly, 100 m",historical,SON,32.0,0.0
+"ERA5 hourly, 100 m",historical,SON,32.5,0.0
+"ERA5 hourly, 100 m",historical,SON,33.0,0.0
+"ERA5 hourly, 100 m",historical,SON,33.5,0.0
+"ERA5 hourly, 100 m",historical,SON,34.0,0.0
+"ERA5 hourly, 100 m",historical,SON,34.5,0.0
+"ERA5 hourly, 100 m",historical,SON,35.0,0.0
+"ERA5 hourly, 100 m",historical,SON,35.5,0.0
+"ERA5 hourly, 100 m",historical,SON,36.0,0.0
+"ERA5 hourly, 100 m",historical,SON,36.5,0.0
+"ERA5 hourly, 100 m",historical,SON,37.0,0.0
+"ERA5 hourly, 100 m",historical,SON,37.5,0.0
+"ERA5 hourly, 100 m",historical,SON,38.0,0.0
+"ERA5 hourly, 100 m",historical,SON,38.5,0.0
+"ERA5 hourly, 100 m",historical,SON,39.0,0.0
+"ERA5 hourly, 100 m",historical,SON,39.5,0.0
+"ERA5 hourly, 100 m",historical,SON,40.0,0.0
+"ERA5 hourly, 100 m",historical,SON,40.5,0.0
+"ERA5 hourly, 100 m",historical,SON,41.0,0.0
+"ERA5 hourly, 100 m",historical,SON,41.5,0.0
+"ERA5 hourly, 100 m",historical,SON,42.0,0.0
+"ERA5 hourly, 100 m",historical,SON,42.5,0.0
+"ERA5 hourly, 100 m",historical,SON,43.0,0.0
+"ERA5 hourly, 100 m",historical,SON,43.5,0.0
+"ERA5 hourly, 100 m",historical,SON,44.0,0.0
+"ERA5 hourly, 100 m",historical,SON,44.5,0.0
+"ERA5 daily, 100 m",historical,Annual,0.0,0.0
+"ERA5 daily, 100 m",historical,Annual,0.5,0.0
+"ERA5 daily, 100 m",historical,Annual,1.0,0.0036
+"ERA5 daily, 100 m",historical,Annual,1.5,0.0082
+"ERA5 daily, 100 m",historical,Annual,2.0,0.0151
+"ERA5 daily, 100 m",historical,Annual,2.5,0.0186
+"ERA5 daily, 100 m",historical,Annual,3.0,0.0372
+"ERA5 daily, 100 m",historical,Annual,3.5,0.0487
+"ERA5 daily, 100 m",historical,Annual,4.0,0.0569
+"ERA5 daily, 100 m",historical,Annual,4.5,0.0632
+"ERA5 daily, 100 m",historical,Annual,5.0,0.0652
+"ERA5 daily, 100 m",historical,Annual,5.5,0.0731
+"ERA5 daily, 100 m",historical,Annual,6.0,0.0789
+"ERA5 daily, 100 m",historical,Annual,6.5,0.0854
+"ERA5 daily, 100 m",historical,Annual,7.0,0.0953
+"ERA5 daily, 100 m",historical,Annual,7.5,0.0947
+"ERA5 daily, 100 m",historical,Annual,8.0,0.0936
+"ERA5 daily, 100 m",historical,Annual,8.5,0.0914
+"ERA5 daily, 100 m",historical,Annual,9.0,0.0868
+"ERA5 daily, 100 m",historical,Annual,9.5,0.089
+"ERA5 daily, 100 m",historical,Annual,10.0,0.0928
+"ERA5 daily, 100 m",historical,Annual,10.5,0.0942
+"ERA5 daily, 100 m",historical,Annual,11.0,0.0791
+"ERA5 daily, 100 m",historical,Annual,11.5,0.0627
+"ERA5 daily, 100 m",historical,Annual,12.0,0.069
+"ERA5 daily, 100 m",historical,Annual,12.5,0.0627
+"ERA5 daily, 100 m",historical,Annual,13.0,0.0597
+"ERA5 daily, 100 m",historical,Annual,13.5,0.0517
+"ERA5 daily, 100 m",historical,Annual,14.0,0.0515
+"ERA5 daily, 100 m",historical,Annual,14.5,0.0476
+"ERA5 daily, 100 m",historical,Annual,15.0,0.0353
+"ERA5 daily, 100 m",historical,Annual,15.5,0.0287
+"ERA5 daily, 100 m",historical,Annual,16.0,0.0315
+"ERA5 daily, 100 m",historical,Annual,16.5,0.0263
+"ERA5 daily, 100 m",historical,Annual,17.0,0.0178
+"ERA5 daily, 100 m",historical,Annual,17.5,0.0178
+"ERA5 daily, 100 m",historical,Annual,18.0,0.0164
+"ERA5 daily, 100 m",historical,Annual,18.5,0.0142
+"ERA5 daily, 100 m",historical,Annual,19.0,0.0107
+"ERA5 daily, 100 m",historical,Annual,19.5,0.0093
+"ERA5 daily, 100 m",historical,Annual,20.0,0.0063
+"ERA5 daily, 100 m",historical,Annual,20.5,0.0025
+"ERA5 daily, 100 m",historical,Annual,21.0,0.0025
+"ERA5 daily, 100 m",historical,Annual,21.5,0.0016
+"ERA5 daily, 100 m",historical,Annual,22.0,0.0005
+"ERA5 daily, 100 m",historical,Annual,22.5,0.0005
+"ERA5 daily, 100 m",historical,Annual,23.0,0.0011
+"ERA5 daily, 100 m",historical,Annual,23.5,0.0003
+"ERA5 daily, 100 m",historical,Annual,24.0,0.0003
+"ERA5 daily, 100 m",historical,Annual,24.5,0.0
+"ERA5 daily, 100 m",historical,Annual,25.0,0.0003
+"ERA5 daily, 100 m",historical,Annual,25.5,0.0
+"ERA5 daily, 100 m",historical,Annual,26.0,0.0
+"ERA5 daily, 100 m",historical,Annual,26.5,0.0
+"ERA5 daily, 100 m",historical,Annual,27.0,0.0
+"ERA5 daily, 100 m",historical,Annual,27.5,0.0
+"ERA5 daily, 100 m",historical,Annual,28.0,0.0
+"ERA5 daily, 100 m",historical,Annual,28.5,0.0
+"ERA5 daily, 100 m",historical,Annual,29.0,0.0
+"ERA5 daily, 100 m",historical,Annual,29.5,0.0
+"ERA5 daily, 100 m",historical,Annual,30.0,0.0
+"ERA5 daily, 100 m",historical,Annual,30.5,0.0
+"ERA5 daily, 100 m",historical,Annual,31.0,0.0
+"ERA5 daily, 100 m",historical,Annual,31.5,0.0
+"ERA5 daily, 100 m",historical,Annual,32.0,0.0
+"ERA5 daily, 100 m",historical,Annual,32.5,0.0
+"ERA5 daily, 100 m",historical,Annual,33.0,0.0
+"ERA5 daily, 100 m",historical,Annual,33.5,0.0
+"ERA5 daily, 100 m",historical,Annual,34.0,0.0
+"ERA5 daily, 100 m",historical,Annual,34.5,0.0
+"ERA5 daily, 100 m",historical,Annual,35.0,0.0
+"ERA5 daily, 100 m",historical,Annual,35.5,0.0
+"ERA5 daily, 100 m",historical,Annual,36.0,0.0
+"ERA5 daily, 100 m",historical,Annual,36.5,0.0
+"ERA5 daily, 100 m",historical,Annual,37.0,0.0
+"ERA5 daily, 100 m",historical,Annual,37.5,0.0
+"ERA5 daily, 100 m",historical,Annual,38.0,0.0
+"ERA5 daily, 100 m",historical,Annual,38.5,0.0
+"ERA5 daily, 100 m",historical,Annual,39.0,0.0
+"ERA5 daily, 100 m",historical,Annual,39.5,0.0
+"ERA5 daily, 100 m",historical,Annual,40.0,0.0
+"ERA5 daily, 100 m",historical,Annual,40.5,0.0
+"ERA5 daily, 100 m",historical,Annual,41.0,0.0
+"ERA5 daily, 100 m",historical,Annual,41.5,0.0
+"ERA5 daily, 100 m",historical,Annual,42.0,0.0
+"ERA5 daily, 100 m",historical,Annual,42.5,0.0
+"ERA5 daily, 100 m",historical,Annual,43.0,0.0
+"ERA5 daily, 100 m",historical,Annual,43.5,0.0
+"ERA5 daily, 100 m",historical,Annual,44.0,0.0
+"ERA5 daily, 100 m",historical,Annual,44.5,0.0
+"ERA5 daily, 100 m",historical,DJF,0.0,0.0
+"ERA5 daily, 100 m",historical,DJF,0.5,0.0
+"ERA5 daily, 100 m",historical,DJF,1.0,0.0011
+"ERA5 daily, 100 m",historical,DJF,1.5,0.0044
+"ERA5 daily, 100 m",historical,DJF,2.0,0.01
+"ERA5 daily, 100 m",historical,DJF,2.5,0.0133
+"ERA5 daily, 100 m",historical,DJF,3.0,0.0177
+"ERA5 daily, 100 m",historical,DJF,3.5,0.0277
+"ERA5 daily, 100 m",historical,DJF,4.0,0.0443
+"ERA5 daily, 100 m",historical,DJF,4.5,0.0355
+"ERA5 daily, 100 m",historical,DJF,5.0,0.0488
+"ERA5 daily, 100 m",historical,DJF,5.5,0.0432
+"ERA5 daily, 100 m",historical,DJF,6.0,0.0554
+"ERA5 daily, 100 m",historical,DJF,6.5,0.0565
+"ERA5 daily, 100 m",historical,DJF,7.0,0.072
+"ERA5 daily, 100 m",historical,DJF,7.5,0.0698
+"ERA5 daily, 100 m",historical,DJF,8.0,0.0776
+"ERA5 daily, 100 m",historical,DJF,8.5,0.0676
+"ERA5 daily, 100 m",historical,DJF,9.0,0.0643
+"ERA5 daily, 100 m",historical,DJF,9.5,0.072
+"ERA5 daily, 100 m",historical,DJF,10.0,0.0753
+"ERA5 daily, 100 m",historical,DJF,10.5,0.072
+"ERA5 daily, 100 m",historical,DJF,11.0,0.0875
+"ERA5 daily, 100 m",historical,DJF,11.5,0.0609
+"ERA5 daily, 100 m",historical,DJF,12.0,0.0776
+"ERA5 daily, 100 m",historical,DJF,12.5,0.072
+"ERA5 daily, 100 m",historical,DJF,13.0,0.0576
+"ERA5 daily, 100 m",historical,DJF,13.5,0.0765
+"ERA5 daily, 100 m",historical,DJF,14.0,0.0731
+"ERA5 daily, 100 m",historical,DJF,14.5,0.0731
+"ERA5 daily, 100 m",historical,DJF,15.0,0.0665
+"ERA5 daily, 100 m",historical,DJF,15.5,0.0587
+"ERA5 daily, 100 m",historical,DJF,16.0,0.0587
+"ERA5 daily, 100 m",historical,DJF,16.5,0.0554
+"ERA5 daily, 100 m",historical,DJF,17.0,0.0332
+"ERA5 daily, 100 m",historical,DJF,17.5,0.0377
+"ERA5 daily, 100 m",historical,DJF,18.0,0.0388
+"ERA5 daily, 100 m",historical,DJF,18.5,0.0388
+"ERA5 daily, 100 m",historical,DJF,19.0,0.0299
+"ERA5 daily, 100 m",historical,DJF,19.5,0.0244
+"ERA5 daily, 100 m",historical,DJF,20.0,0.0177
+"ERA5 daily, 100 m",historical,DJF,20.5,0.0089
+"ERA5 daily, 100 m",historical,DJF,21.0,0.0078
+"ERA5 daily, 100 m",historical,DJF,21.5,0.0055
+"ERA5 daily, 100 m",historical,DJF,22.0,0.0022
+"ERA5 daily, 100 m",historical,DJF,22.5,0.0022
+"ERA5 daily, 100 m",historical,DJF,23.0,0.0033
+"ERA5 daily, 100 m",historical,DJF,23.5,0.0011
+"ERA5 daily, 100 m",historical,DJF,24.0,0.0011
+"ERA5 daily, 100 m",historical,DJF,24.5,0.0
+"ERA5 daily, 100 m",historical,DJF,25.0,0.0011
+"ERA5 daily, 100 m",historical,DJF,25.5,0.0
+"ERA5 daily, 100 m",historical,DJF,26.0,0.0
+"ERA5 daily, 100 m",historical,DJF,26.5,0.0
+"ERA5 daily, 100 m",historical,DJF,27.0,0.0
+"ERA5 daily, 100 m",historical,DJF,27.5,0.0
+"ERA5 daily, 100 m",historical,DJF,28.0,0.0
+"ERA5 daily, 100 m",historical,DJF,28.5,0.0
+"ERA5 daily, 100 m",historical,DJF,29.0,0.0
+"ERA5 daily, 100 m",historical,DJF,29.5,0.0
+"ERA5 daily, 100 m",historical,DJF,30.0,0.0
+"ERA5 daily, 100 m",historical,DJF,30.5,0.0
+"ERA5 daily, 100 m",historical,DJF,31.0,0.0
+"ERA5 daily, 100 m",historical,DJF,31.5,0.0
+"ERA5 daily, 100 m",historical,DJF,32.0,0.0
+"ERA5 daily, 100 m",historical,DJF,32.5,0.0
+"ERA5 daily, 100 m",historical,DJF,33.0,0.0
+"ERA5 daily, 100 m",historical,DJF,33.5,0.0
+"ERA5 daily, 100 m",historical,DJF,34.0,0.0
+"ERA5 daily, 100 m",historical,DJF,34.5,0.0
+"ERA5 daily, 100 m",historical,DJF,35.0,0.0
+"ERA5 daily, 100 m",historical,DJF,35.5,0.0
+"ERA5 daily, 100 m",historical,DJF,36.0,0.0
+"ERA5 daily, 100 m",historical,DJF,36.5,0.0
+"ERA5 daily, 100 m",historical,DJF,37.0,0.0
+"ERA5 daily, 100 m",historical,DJF,37.5,0.0
+"ERA5 daily, 100 m",historical,DJF,38.0,0.0
+"ERA5 daily, 100 m",historical,DJF,38.5,0.0
+"ERA5 daily, 100 m",historical,DJF,39.0,0.0
+"ERA5 daily, 100 m",historical,DJF,39.5,0.0
+"ERA5 daily, 100 m",historical,DJF,40.0,0.0
+"ERA5 daily, 100 m",historical,DJF,40.5,0.0
+"ERA5 daily, 100 m",historical,DJF,41.0,0.0
+"ERA5 daily, 100 m",historical,DJF,41.5,0.0
+"ERA5 daily, 100 m",historical,DJF,42.0,0.0
+"ERA5 daily, 100 m",historical,DJF,42.5,0.0
+"ERA5 daily, 100 m",historical,DJF,43.0,0.0
+"ERA5 daily, 100 m",historical,DJF,43.5,0.0
+"ERA5 daily, 100 m",historical,DJF,44.0,0.0
+"ERA5 daily, 100 m",historical,DJF,44.5,0.0
+"ERA5 daily, 100 m",historical,MAM,0.0,0.0
+"ERA5 daily, 100 m",historical,MAM,0.5,0.0
+"ERA5 daily, 100 m",historical,MAM,1.0,0.0054
+"ERA5 daily, 100 m",historical,MAM,1.5,0.0065
+"ERA5 daily, 100 m",historical,MAM,2.0,0.0174
+"ERA5 daily, 100 m",historical,MAM,2.5,0.0152
+"ERA5 daily, 100 m",historical,MAM,3.0,0.0413
+"ERA5 daily, 100 m",historical,MAM,3.5,0.0576
+"ERA5 daily, 100 m",historical,MAM,4.0,0.0565
+"ERA5 daily, 100 m",historical,MAM,4.5,0.0717
+"ERA5 daily, 100 m",historical,MAM,5.0,0.062
+"ERA5 daily, 100 m",historical,MAM,5.5,0.088
+"ERA5 daily, 100 m",historical,MAM,6.0,0.088
+"ERA5 daily, 100 m",historical,MAM,6.5,0.0848
+"ERA5 daily, 100 m",historical,MAM,7.0,0.1
+"ERA5 daily, 100 m",historical,MAM,7.5,0.0957
+"ERA5 daily, 100 m",historical,MAM,8.0,0.1011
+"ERA5 daily, 100 m",historical,MAM,8.5,0.0859
+"ERA5 daily, 100 m",historical,MAM,9.0,0.0848
+"ERA5 daily, 100 m",historical,MAM,9.5,0.0957
+"ERA5 daily, 100 m",historical,MAM,10.0,0.1087
+"ERA5 daily, 100 m",historical,MAM,10.5,0.1141
+"ERA5 daily, 100 m",historical,MAM,11.0,0.087
+"ERA5 daily, 100 m",historical,MAM,11.5,0.0685
+"ERA5 daily, 100 m",historical,MAM,12.0,0.0826
+"ERA5 daily, 100 m",historical,MAM,12.5,0.0598
+"ERA5 daily, 100 m",historical,MAM,13.0,0.0609
+"ERA5 daily, 100 m",historical,MAM,13.5,0.0576
+"ERA5 daily, 100 m",historical,MAM,14.0,0.0543
+"ERA5 daily, 100 m",historical,MAM,14.5,0.0348
+"ERA5 daily, 100 m",historical,MAM,15.0,0.0196
+"ERA5 daily, 100 m",historical,MAM,15.5,0.0174
+"ERA5 daily, 100 m",historical,MAM,16.0,0.0228
+"ERA5 daily, 100 m",historical,MAM,16.5,0.0163
+"ERA5 daily, 100 m",historical,MAM,17.0,0.0098
+"ERA5 daily, 100 m",historical,MAM,17.5,0.0098
+"ERA5 daily, 100 m",historical,MAM,18.0,0.0033
+"ERA5 daily, 100 m",historical,MAM,18.5,0.0054
+"ERA5 daily, 100 m",historical,MAM,19.0,0.0033
+"ERA5 daily, 100 m",historical,MAM,19.5,0.0033
+"ERA5 daily, 100 m",historical,MAM,20.0,0.0033
+"ERA5 daily, 100 m",historical,MAM,20.5,0.0
+"ERA5 daily, 100 m",historical,MAM,21.0,0.0
+"ERA5 daily, 100 m",historical,MAM,21.5,0.0
+"ERA5 daily, 100 m",historical,MAM,22.0,0.0
+"ERA5 daily, 100 m",historical,MAM,22.5,0.0
+"ERA5 daily, 100 m",historical,MAM,23.0,0.0
+"ERA5 daily, 100 m",historical,MAM,23.5,0.0
+"ERA5 daily, 100 m",historical,MAM,24.0,0.0
+"ERA5 daily, 100 m",historical,MAM,24.5,0.0
+"ERA5 daily, 100 m",historical,MAM,25.0,0.0
+"ERA5 daily, 100 m",historical,MAM,25.5,0.0
+"ERA5 daily, 100 m",historical,MAM,26.0,0.0
+"ERA5 daily, 100 m",historical,MAM,26.5,0.0
+"ERA5 daily, 100 m",historical,MAM,27.0,0.0
+"ERA5 daily, 100 m",historical,MAM,27.5,0.0
+"ERA5 daily, 100 m",historical,MAM,28.0,0.0
+"ERA5 daily, 100 m",historical,MAM,28.5,0.0
+"ERA5 daily, 100 m",historical,MAM,29.0,0.0
+"ERA5 daily, 100 m",historical,MAM,29.5,0.0
+"ERA5 daily, 100 m",historical,MAM,30.0,0.0
+"ERA5 daily, 100 m",historical,MAM,30.5,0.0
+"ERA5 daily, 100 m",historical,MAM,31.0,0.0
+"ERA5 daily, 100 m",historical,MAM,31.5,0.0
+"ERA5 daily, 100 m",historical,MAM,32.0,0.0
+"ERA5 daily, 100 m",historical,MAM,32.5,0.0
+"ERA5 daily, 100 m",historical,MAM,33.0,0.0
+"ERA5 daily, 100 m",historical,MAM,33.5,0.0
+"ERA5 daily, 100 m",historical,MAM,34.0,0.0
+"ERA5 daily, 100 m",historical,MAM,34.5,0.0
+"ERA5 daily, 100 m",historical,MAM,35.0,0.0
+"ERA5 daily, 100 m",historical,MAM,35.5,0.0
+"ERA5 daily, 100 m",historical,MAM,36.0,0.0
+"ERA5 daily, 100 m",historical,MAM,36.5,0.0
+"ERA5 daily, 100 m",historical,MAM,37.0,0.0
+"ERA5 daily, 100 m",historical,MAM,37.5,0.0
+"ERA5 daily, 100 m",historical,MAM,38.0,0.0
+"ERA5 daily, 100 m",historical,MAM,38.5,0.0
+"ERA5 daily, 100 m",historical,MAM,39.0,0.0
+"ERA5 daily, 100 m",historical,MAM,39.5,0.0
+"ERA5 daily, 100 m",historical,MAM,40.0,0.0
+"ERA5 daily, 100 m",historical,MAM,40.5,0.0
+"ERA5 daily, 100 m",historical,MAM,41.0,0.0
+"ERA5 daily, 100 m",historical,MAM,41.5,0.0
+"ERA5 daily, 100 m",historical,MAM,42.0,0.0
+"ERA5 daily, 100 m",historical,MAM,42.5,0.0
+"ERA5 daily, 100 m",historical,MAM,43.0,0.0
+"ERA5 daily, 100 m",historical,MAM,43.5,0.0
+"ERA5 daily, 100 m",historical,MAM,44.0,0.0
+"ERA5 daily, 100 m",historical,MAM,44.5,0.0
+"ERA5 daily, 100 m",historical,JJA,0.0,0.0
+"ERA5 daily, 100 m",historical,JJA,0.5,0.0
+"ERA5 daily, 100 m",historical,JJA,1.0,0.0065
+"ERA5 daily, 100 m",historical,JJA,1.5,0.013
+"ERA5 daily, 100 m",historical,JJA,2.0,0.0207
+"ERA5 daily, 100 m",historical,JJA,2.5,0.037
+"ERA5 daily, 100 m",historical,JJA,3.0,0.0576
+"ERA5 daily, 100 m",historical,JJA,3.5,0.0804
+"ERA5 daily, 100 m",historical,JJA,4.0,0.0772
+"ERA5 daily, 100 m",historical,JJA,4.5,0.087
+"ERA5 daily, 100 m",historical,JJA,5.0,0.1054
+"ERA5 daily, 100 m",historical,JJA,5.5,0.1011
+"ERA5 daily, 100 m",historical,JJA,6.0,0.1043
+"ERA5 daily, 100 m",historical,JJA,6.5,0.1283
+"ERA5 daily, 100 m",historical,JJA,7.0,0.1304
+"ERA5 daily, 100 m",historical,JJA,7.5,0.1293
+"ERA5 daily, 100 m",historical,JJA,8.0,0.1174
+"ERA5 daily, 100 m",historical,JJA,8.5,0.1043
+"ERA5 daily, 100 m",historical,JJA,9.0,0.1076
+"ERA5 daily, 100 m",historical,JJA,9.5,0.1054
+"ERA5 daily, 100 m",historical,JJA,10.0,0.0989
+"ERA5 daily, 100 m",historical,JJA,10.5,0.1076
+"ERA5 daily, 100 m",historical,JJA,11.0,0.0522
+"ERA5 daily, 100 m",historical,JJA,11.5,0.0511
+"ERA5 daily, 100 m",historical,JJA,12.0,0.038
+"ERA5 daily, 100 m",historical,JJA,12.5,0.0217
+"ERA5 daily, 100 m",historical,JJA,13.0,0.0283
+"ERA5 daily, 100 m",historical,JJA,13.5,0.0174
+"ERA5 daily, 100 m",historical,JJA,14.0,0.0207
+"ERA5 daily, 100 m",historical,JJA,14.5,0.0217
+"ERA5 daily, 100 m",historical,JJA,15.0,0.0076
+"ERA5 daily, 100 m",historical,JJA,15.5,0.0054
+"ERA5 daily, 100 m",historical,JJA,16.0,0.0033
+"ERA5 daily, 100 m",historical,JJA,16.5,0.0043
+"ERA5 daily, 100 m",historical,JJA,17.0,0.0033
+"ERA5 daily, 100 m",historical,JJA,17.5,0.0022
+"ERA5 daily, 100 m",historical,JJA,18.0,0.0011
+"ERA5 daily, 100 m",historical,JJA,18.5,0.0022
+"ERA5 daily, 100 m",historical,JJA,19.0,0.0
+"ERA5 daily, 100 m",historical,JJA,19.5,0.0
+"ERA5 daily, 100 m",historical,JJA,20.0,0.0
+"ERA5 daily, 100 m",historical,JJA,20.5,0.0
+"ERA5 daily, 100 m",historical,JJA,21.0,0.0
+"ERA5 daily, 100 m",historical,JJA,21.5,0.0
+"ERA5 daily, 100 m",historical,JJA,22.0,0.0
+"ERA5 daily, 100 m",historical,JJA,22.5,0.0
+"ERA5 daily, 100 m",historical,JJA,23.0,0.0
+"ERA5 daily, 100 m",historical,JJA,23.5,0.0
+"ERA5 daily, 100 m",historical,JJA,24.0,0.0
+"ERA5 daily, 100 m",historical,JJA,24.5,0.0
+"ERA5 daily, 100 m",historical,JJA,25.0,0.0
+"ERA5 daily, 100 m",historical,JJA,25.5,0.0
+"ERA5 daily, 100 m",historical,JJA,26.0,0.0
+"ERA5 daily, 100 m",historical,JJA,26.5,0.0
+"ERA5 daily, 100 m",historical,JJA,27.0,0.0
+"ERA5 daily, 100 m",historical,JJA,27.5,0.0
+"ERA5 daily, 100 m",historical,JJA,28.0,0.0
+"ERA5 daily, 100 m",historical,JJA,28.5,0.0
+"ERA5 daily, 100 m",historical,JJA,29.0,0.0
+"ERA5 daily, 100 m",historical,JJA,29.5,0.0
+"ERA5 daily, 100 m",historical,JJA,30.0,0.0
+"ERA5 daily, 100 m",historical,JJA,30.5,0.0
+"ERA5 daily, 100 m",historical,JJA,31.0,0.0
+"ERA5 daily, 100 m",historical,JJA,31.5,0.0
+"ERA5 daily, 100 m",historical,JJA,32.0,0.0
+"ERA5 daily, 100 m",historical,JJA,32.5,0.0
+"ERA5 daily, 100 m",historical,JJA,33.0,0.0
+"ERA5 daily, 100 m",historical,JJA,33.5,0.0
+"ERA5 daily, 100 m",historical,JJA,34.0,0.0
+"ERA5 daily, 100 m",historical,JJA,34.5,0.0
+"ERA5 daily, 100 m",historical,JJA,35.0,0.0
+"ERA5 daily, 100 m",historical,JJA,35.5,0.0
+"ERA5 daily, 100 m",historical,JJA,36.0,0.0
+"ERA5 daily, 100 m",historical,JJA,36.5,0.0
+"ERA5 daily, 100 m",historical,JJA,37.0,0.0
+"ERA5 daily, 100 m",historical,JJA,37.5,0.0
+"ERA5 daily, 100 m",historical,JJA,38.0,0.0
+"ERA5 daily, 100 m",historical,JJA,38.5,0.0
+"ERA5 daily, 100 m",historical,JJA,39.0,0.0
+"ERA5 daily, 100 m",historical,JJA,39.5,0.0
+"ERA5 daily, 100 m",historical,JJA,40.0,0.0
+"ERA5 daily, 100 m",historical,JJA,40.5,0.0
+"ERA5 daily, 100 m",historical,JJA,41.0,0.0
+"ERA5 daily, 100 m",historical,JJA,41.5,0.0
+"ERA5 daily, 100 m",historical,JJA,42.0,0.0
+"ERA5 daily, 100 m",historical,JJA,42.5,0.0
+"ERA5 daily, 100 m",historical,JJA,43.0,0.0
+"ERA5 daily, 100 m",historical,JJA,43.5,0.0
+"ERA5 daily, 100 m",historical,JJA,44.0,0.0
+"ERA5 daily, 100 m",historical,JJA,44.5,0.0
+"ERA5 daily, 100 m",historical,SON,0.0,0.0
+"ERA5 daily, 100 m",historical,SON,0.5,0.0
+"ERA5 daily, 100 m",historical,SON,1.0,0.0011
+"ERA5 daily, 100 m",historical,SON,1.5,0.0088
+"ERA5 daily, 100 m",historical,SON,2.0,0.0121
+"ERA5 daily, 100 m",historical,SON,2.5,0.0088
+"ERA5 daily, 100 m",historical,SON,3.0,0.0319
+"ERA5 daily, 100 m",historical,SON,3.5,0.0286
+"ERA5 daily, 100 m",historical,SON,4.0,0.0495
+"ERA5 daily, 100 m",historical,SON,4.5,0.0582
+"ERA5 daily, 100 m",historical,SON,5.0,0.044
+"ERA5 daily, 100 m",historical,SON,5.5,0.0593
+"ERA5 daily, 100 m",historical,SON,6.0,0.067
+"ERA5 daily, 100 m",historical,SON,6.5,0.0714
+"ERA5 daily, 100 m",historical,SON,7.0,0.078
+"ERA5 daily, 100 m",historical,SON,7.5,0.0835
+"ERA5 daily, 100 m",historical,SON,8.0,0.078
+"ERA5 daily, 100 m",historical,SON,8.5,0.1077
+"ERA5 daily, 100 m",historical,SON,9.0,0.0901
+"ERA5 daily, 100 m",historical,SON,9.5,0.0824
+"ERA5 daily, 100 m",historical,SON,10.0,0.0879
+"ERA5 daily, 100 m",historical,SON,10.5,0.0824
+"ERA5 daily, 100 m",historical,SON,11.0,0.0901
+"ERA5 daily, 100 m",historical,SON,11.5,0.0703
+"ERA5 daily, 100 m",historical,SON,12.0,0.078
+"ERA5 daily, 100 m",historical,SON,12.5,0.0978
+"ERA5 daily, 100 m",historical,SON,13.0,0.0923
+"ERA5 daily, 100 m",historical,SON,13.5,0.056
+"ERA5 daily, 100 m",historical,SON,14.0,0.0582
+"ERA5 daily, 100 m",historical,SON,14.5,0.0615
+"ERA5 daily, 100 m",historical,SON,15.0,0.0484
+"ERA5 daily, 100 m",historical,SON,15.5,0.0341
+"ERA5 daily, 100 m",historical,SON,16.0,0.0418
+"ERA5 daily, 100 m",historical,SON,16.5,0.0297
+"ERA5 daily, 100 m",historical,SON,17.0,0.0253
+"ERA5 daily, 100 m",historical,SON,17.5,0.022
+"ERA5 daily, 100 m",historical,SON,18.0,0.0231
+"ERA5 daily, 100 m",historical,SON,18.5,0.011
+"ERA5 daily, 100 m",historical,SON,19.0,0.0099
+"ERA5 daily, 100 m",historical,SON,19.5,0.0099
+"ERA5 daily, 100 m",historical,SON,20.0,0.0044
+"ERA5 daily, 100 m",historical,SON,20.5,0.0011
+"ERA5 daily, 100 m",historical,SON,21.0,0.0022
+"ERA5 daily, 100 m",historical,SON,21.5,0.0011
+"ERA5 daily, 100 m",historical,SON,22.0,0.0
+"ERA5 daily, 100 m",historical,SON,22.5,0.0
+"ERA5 daily, 100 m",historical,SON,23.0,0.0011
+"ERA5 daily, 100 m",historical,SON,23.5,0.0
+"ERA5 daily, 100 m",historical,SON,24.0,0.0
+"ERA5 daily, 100 m",historical,SON,24.5,0.0
+"ERA5 daily, 100 m",historical,SON,25.0,0.0
+"ERA5 daily, 100 m",historical,SON,25.5,0.0
+"ERA5 daily, 100 m",historical,SON,26.0,0.0
+"ERA5 daily, 100 m",historical,SON,26.5,0.0
+"ERA5 daily, 100 m",historical,SON,27.0,0.0
+"ERA5 daily, 100 m",historical,SON,27.5,0.0
+"ERA5 daily, 100 m",historical,SON,28.0,0.0
+"ERA5 daily, 100 m",historical,SON,28.5,0.0
+"ERA5 daily, 100 m",historical,SON,29.0,0.0
+"ERA5 daily, 100 m",historical,SON,29.5,0.0
+"ERA5 daily, 100 m",historical,SON,30.0,0.0
+"ERA5 daily, 100 m",historical,SON,30.5,0.0
+"ERA5 daily, 100 m",historical,SON,31.0,0.0
+"ERA5 daily, 100 m",historical,SON,31.5,0.0
+"ERA5 daily, 100 m",historical,SON,32.0,0.0
+"ERA5 daily, 100 m",historical,SON,32.5,0.0
+"ERA5 daily, 100 m",historical,SON,33.0,0.0
+"ERA5 daily, 100 m",historical,SON,33.5,0.0
+"ERA5 daily, 100 m",historical,SON,34.0,0.0
+"ERA5 daily, 100 m",historical,SON,34.5,0.0
+"ERA5 daily, 100 m",historical,SON,35.0,0.0
+"ERA5 daily, 100 m",historical,SON,35.5,0.0
+"ERA5 daily, 100 m",historical,SON,36.0,0.0
+"ERA5 daily, 100 m",historical,SON,36.5,0.0
+"ERA5 daily, 100 m",historical,SON,37.0,0.0
+"ERA5 daily, 100 m",historical,SON,37.5,0.0
+"ERA5 daily, 100 m",historical,SON,38.0,0.0
+"ERA5 daily, 100 m",historical,SON,38.5,0.0
+"ERA5 daily, 100 m",historical,SON,39.0,0.0
+"ERA5 daily, 100 m",historical,SON,39.5,0.0
+"ERA5 daily, 100 m",historical,SON,40.0,0.0
+"ERA5 daily, 100 m",historical,SON,40.5,0.0
+"ERA5 daily, 100 m",historical,SON,41.0,0.0
+"ERA5 daily, 100 m",historical,SON,41.5,0.0
+"ERA5 daily, 100 m",historical,SON,42.0,0.0
+"ERA5 daily, 100 m",historical,SON,42.5,0.0
+"ERA5 daily, 100 m",historical,SON,43.0,0.0
+"ERA5 daily, 100 m",historical,SON,43.5,0.0
+"ERA5 daily, 100 m",historical,SON,44.0,0.0
+"ERA5 daily, 100 m",historical,SON,44.5,0.0
+ERA5,historical,Annual,0.0,0.0
+ERA5,historical,Annual,0.5,0.0
+ERA5,historical,Annual,1.0,0.0008
+ERA5,historical,Annual,1.5,0.0047
+ERA5,historical,Annual,2.0,0.0112
+ERA5,historical,Annual,2.5,0.0153
+ERA5,historical,Annual,3.0,0.0203
+ERA5,historical,Annual,3.5,0.0339
+ERA5,historical,Annual,4.0,0.0496
+ERA5,historical,Annual,4.5,0.0553
+ERA5,historical,Annual,5.0,0.0643
+ERA5,historical,Annual,5.5,0.0657
+ERA5,historical,Annual,6.0,0.0756
+ERA5,historical,Annual,6.5,0.0758
+ERA5,historical,Annual,7.0,0.0841
+ERA5,historical,Annual,7.5,0.0966
+ERA5,historical,Annual,8.0,0.0964
+ERA5,historical,Annual,8.5,0.086
+ERA5,historical,Annual,9.0,0.092
+ERA5,historical,Annual,9.5,0.1008
+ERA5,historical,Annual,10.0,0.0999
+ERA5,historical,Annual,10.5,0.0876
+ERA5,historical,Annual,11.0,0.0865
+ERA5,historical,Annual,11.5,0.0706
+ERA5,historical,Annual,12.0,0.0682
+ERA5,historical,Annual,12.5,0.066
+ERA5,historical,Annual,13.0,0.0635
+ERA5,historical,Annual,13.5,0.0597
+ERA5,historical,Annual,14.0,0.0523
+ERA5,historical,Annual,14.5,0.0496
+ERA5,historical,Annual,15.0,0.0463
+ERA5,historical,Annual,15.5,0.0408
+ERA5,historical,Annual,16.0,0.0353
+ERA5,historical,Annual,16.5,0.0238
+ERA5,historical,Annual,17.0,0.0282
+ERA5,historical,Annual,17.5,0.0167
+ERA5,historical,Annual,18.0,0.0203
+ERA5,historical,Annual,18.5,0.012
+ERA5,historical,Annual,19.0,0.0123
+ERA5,historical,Annual,19.5,0.0101
+ERA5,historical,Annual,20.0,0.0096
+ERA5,historical,Annual,20.5,0.0044
+ERA5,historical,Annual,21.0,0.0016
+ERA5,historical,Annual,21.5,0.0027
+ERA5,historical,Annual,22.0,0.0005
+ERA5,historical,Annual,22.5,0.0014
+ERA5,historical,Annual,23.0,0.0008
+ERA5,historical,Annual,23.5,0.0003
+ERA5,historical,Annual,24.0,0.0003
+ERA5,historical,Annual,24.5,0.0003
+ERA5,historical,Annual,25.0,0.0
+ERA5,historical,Annual,25.5,0.0
+ERA5,historical,Annual,26.0,0.0
+ERA5,historical,Annual,26.5,0.0
+ERA5,historical,Annual,27.0,0.0
+ERA5,historical,Annual,27.5,0.0
+ERA5,historical,Annual,28.0,0.0
+ERA5,historical,Annual,28.5,0.0
+ERA5,historical,Annual,29.0,0.0
+ERA5,historical,Annual,29.5,0.0
+ERA5,historical,Annual,30.0,0.0
+ERA5,historical,Annual,30.5,0.0
+ERA5,historical,Annual,31.0,0.0
+ERA5,historical,Annual,31.5,0.0
+ERA5,historical,Annual,32.0,0.0
+ERA5,historical,Annual,32.5,0.0
+ERA5,historical,Annual,33.0,0.0
+ERA5,historical,Annual,33.5,0.0
+ERA5,historical,Annual,34.0,0.0
+ERA5,historical,Annual,34.5,0.0
+ERA5,historical,Annual,35.0,0.0
+ERA5,historical,Annual,35.5,0.0
+ERA5,historical,Annual,36.0,0.0
+ERA5,historical,Annual,36.5,0.0
+ERA5,historical,Annual,37.0,0.0
+ERA5,historical,Annual,37.5,0.0
+ERA5,historical,Annual,38.0,0.0
+ERA5,historical,Annual,38.5,0.0
+ERA5,historical,Annual,39.0,0.0
+ERA5,historical,Annual,39.5,0.0
+ERA5,historical,Annual,40.0,0.0
+ERA5,historical,Annual,40.5,0.0
+ERA5,historical,Annual,41.0,0.0
+ERA5,historical,Annual,41.5,0.0
+ERA5,historical,Annual,42.0,0.0
+ERA5,historical,Annual,42.5,0.0
+ERA5,historical,Annual,43.0,0.0
+ERA5,historical,Annual,43.5,0.0
+ERA5,historical,Annual,44.0,0.0
+ERA5,historical,Annual,44.5,0.0
+ERA5,historical,DJF,0.0,0.0
+ERA5,historical,DJF,0.5,0.0
+ERA5,historical,DJF,1.0,0.0
+ERA5,historical,DJF,1.5,0.0022
+ERA5,historical,DJF,2.0,0.0066
+ERA5,historical,DJF,2.5,0.0055
+ERA5,historical,DJF,3.0,0.0144
+ERA5,historical,DJF,3.5,0.0122
+ERA5,historical,DJF,4.0,0.0277
+ERA5,historical,DJF,4.5,0.031
+ERA5,historical,DJF,5.0,0.0443
+ERA5,historical,DJF,5.5,0.0377
+ERA5,historical,DJF,6.0,0.0554
+ERA5,historical,DJF,6.5,0.0366
+ERA5,historical,DJF,7.0,0.0521
+ERA5,historical,DJF,7.5,0.0643
+ERA5,historical,DJF,8.0,0.0687
+ERA5,historical,DJF,8.5,0.0676
+ERA5,historical,DJF,9.0,0.0787
+ERA5,historical,DJF,9.5,0.0776
+ERA5,historical,DJF,10.0,0.072
+ERA5,historical,DJF,10.5,0.0632
+ERA5,historical,DJF,11.0,0.0975
+ERA5,historical,DJF,11.5,0.0798
+ERA5,historical,DJF,12.0,0.0809
+ERA5,historical,DJF,12.5,0.0687
+ERA5,historical,DJF,13.0,0.0765
+ERA5,historical,DJF,13.5,0.082
+ERA5,historical,DJF,14.0,0.0809
+ERA5,historical,DJF,14.5,0.0742
+ERA5,historical,DJF,15.0,0.072
+ERA5,historical,DJF,15.5,0.0709
+ERA5,historical,DJF,16.0,0.0643
+ERA5,historical,DJF,16.5,0.0454
+ERA5,historical,DJF,17.0,0.062
+ERA5,historical,DJF,17.5,0.0343
+ERA5,historical,DJF,18.0,0.0488
+ERA5,historical,DJF,18.5,0.0266
+ERA5,historical,DJF,19.0,0.0332
+ERA5,historical,DJF,19.5,0.0211
+ERA5,historical,DJF,20.0,0.0244
+ERA5,historical,DJF,20.5,0.0144
+ERA5,historical,DJF,21.0,0.0022
+ERA5,historical,DJF,21.5,0.01
+ERA5,historical,DJF,22.0,0.0011
+ERA5,historical,DJF,22.5,0.0044
+ERA5,historical,DJF,23.0,0.0033
+ERA5,historical,DJF,23.5,0.0011
+ERA5,historical,DJF,24.0,0.0011
+ERA5,historical,DJF,24.5,0.0011
+ERA5,historical,DJF,25.0,0.0
+ERA5,historical,DJF,25.5,0.0
+ERA5,historical,DJF,26.0,0.0
+ERA5,historical,DJF,26.5,0.0
+ERA5,historical,DJF,27.0,0.0
+ERA5,historical,DJF,27.5,0.0
+ERA5,historical,DJF,28.0,0.0
+ERA5,historical,DJF,28.5,0.0
+ERA5,historical,DJF,29.0,0.0
+ERA5,historical,DJF,29.5,0.0
+ERA5,historical,DJF,30.0,0.0
+ERA5,historical,DJF,30.5,0.0
+ERA5,historical,DJF,31.0,0.0
+ERA5,historical,DJF,31.5,0.0
+ERA5,historical,DJF,32.0,0.0
+ERA5,historical,DJF,32.5,0.0
+ERA5,historical,DJF,33.0,0.0
+ERA5,historical,DJF,33.5,0.0
+ERA5,historical,DJF,34.0,0.0
+ERA5,historical,DJF,34.5,0.0
+ERA5,historical,DJF,35.0,0.0
+ERA5,historical,DJF,35.5,0.0
+ERA5,historical,DJF,36.0,0.0
+ERA5,historical,DJF,36.5,0.0
+ERA5,historical,DJF,37.0,0.0
+ERA5,historical,DJF,37.5,0.0
+ERA5,historical,DJF,38.0,0.0
+ERA5,historical,DJF,38.5,0.0
+ERA5,historical,DJF,39.0,0.0
+ERA5,historical,DJF,39.5,0.0
+ERA5,historical,DJF,40.0,0.0
+ERA5,historical,DJF,40.5,0.0
+ERA5,historical,DJF,41.0,0.0
+ERA5,historical,DJF,41.5,0.0
+ERA5,historical,DJF,42.0,0.0
+ERA5,historical,DJF,42.5,0.0
+ERA5,historical,DJF,43.0,0.0
+ERA5,historical,DJF,43.5,0.0
+ERA5,historical,DJF,44.0,0.0
+ERA5,historical,DJF,44.5,0.0
+ERA5,historical,MAM,0.0,0.0
+ERA5,historical,MAM,0.5,0.0
+ERA5,historical,MAM,1.0,0.0022
+ERA5,historical,MAM,1.5,0.0043
+ERA5,historical,MAM,2.0,0.013
+ERA5,historical,MAM,2.5,0.0163
+ERA5,historical,MAM,3.0,0.0228
+ERA5,historical,MAM,3.5,0.0337
+ERA5,historical,MAM,4.0,0.0696
+ERA5,historical,MAM,4.5,0.0598
+ERA5,historical,MAM,5.0,0.0761
+ERA5,historical,MAM,5.5,0.0826
+ERA5,historical,MAM,6.0,0.0826
+ERA5,historical,MAM,6.5,0.0957
+ERA5,historical,MAM,7.0,0.0957
+ERA5,historical,MAM,7.5,0.1054
+ERA5,historical,MAM,8.0,0.0848
+ERA5,historical,MAM,8.5,0.0913
+ERA5,historical,MAM,9.0,0.1022
+ERA5,historical,MAM,9.5,0.1087
+ERA5,historical,MAM,10.0,0.1065
+ERA5,historical,MAM,10.5,0.1065
+ERA5,historical,MAM,11.0,0.0935
+ERA5,historical,MAM,11.5,0.075
+ERA5,historical,MAM,12.0,0.0652
+ERA5,historical,MAM,12.5,0.0707
+ERA5,historical,MAM,13.0,0.0663
+ERA5,historical,MAM,13.5,0.0598
+ERA5,historical,MAM,14.0,0.037
+ERA5,historical,MAM,14.5,0.038
+ERA5,historical,MAM,15.0,0.037
+ERA5,historical,MAM,15.5,0.0272
+ERA5,historical,MAM,16.0,0.0239
+ERA5,historical,MAM,16.5,0.0076
+ERA5,historical,MAM,17.0,0.0065
+ERA5,historical,MAM,17.5,0.0076
+ERA5,historical,MAM,18.0,0.0087
+ERA5,historical,MAM,18.5,0.0065
+ERA5,historical,MAM,19.0,0.0022
+ERA5,historical,MAM,19.5,0.0033
+ERA5,historical,MAM,20.0,0.0022
+ERA5,historical,MAM,20.5,0.0
+ERA5,historical,MAM,21.0,0.0022
+ERA5,historical,MAM,21.5,0.0
+ERA5,historical,MAM,22.0,0.0
+ERA5,historical,MAM,22.5,0.0
+ERA5,historical,MAM,23.0,0.0
+ERA5,historical,MAM,23.5,0.0
+ERA5,historical,MAM,24.0,0.0
+ERA5,historical,MAM,24.5,0.0
+ERA5,historical,MAM,25.0,0.0
+ERA5,historical,MAM,25.5,0.0
+ERA5,historical,MAM,26.0,0.0
+ERA5,historical,MAM,26.5,0.0
+ERA5,historical,MAM,27.0,0.0
+ERA5,historical,MAM,27.5,0.0
+ERA5,historical,MAM,28.0,0.0
+ERA5,historical,MAM,28.5,0.0
+ERA5,historical,MAM,29.0,0.0
+ERA5,historical,MAM,29.5,0.0
+ERA5,historical,MAM,30.0,0.0
+ERA5,historical,MAM,30.5,0.0
+ERA5,historical,MAM,31.0,0.0
+ERA5,historical,MAM,31.5,0.0
+ERA5,historical,MAM,32.0,0.0
+ERA5,historical,MAM,32.5,0.0
+ERA5,historical,MAM,33.0,0.0
+ERA5,historical,MAM,33.5,0.0
+ERA5,historical,MAM,34.0,0.0
+ERA5,historical,MAM,34.5,0.0
+ERA5,historical,MAM,35.0,0.0
+ERA5,historical,MAM,35.5,0.0
+ERA5,historical,MAM,36.0,0.0
+ERA5,historical,MAM,36.5,0.0
+ERA5,historical,MAM,37.0,0.0
+ERA5,historical,MAM,37.5,0.0
+ERA5,historical,MAM,38.0,0.0
+ERA5,historical,MAM,38.5,0.0
+ERA5,historical,MAM,39.0,0.0
+ERA5,historical,MAM,39.5,0.0
+ERA5,historical,MAM,40.0,0.0
+ERA5,historical,MAM,40.5,0.0
+ERA5,historical,MAM,41.0,0.0
+ERA5,historical,MAM,41.5,0.0
+ERA5,historical,MAM,42.0,0.0
+ERA5,historical,MAM,42.5,0.0
+ERA5,historical,MAM,43.0,0.0
+ERA5,historical,MAM,43.5,0.0
+ERA5,historical,MAM,44.0,0.0
+ERA5,historical,MAM,44.5,0.0
+ERA5,historical,JJA,0.0,0.0
+ERA5,historical,JJA,0.5,0.0
+ERA5,historical,JJA,1.0,0.0011
+ERA5,historical,JJA,1.5,0.0087
+ERA5,historical,JJA,2.0,0.0152
+ERA5,historical,JJA,2.5,0.0293
+ERA5,historical,JJA,3.0,0.0348
+ERA5,historical,JJA,3.5,0.0652
+ERA5,historical,JJA,4.0,0.0663
+ERA5,historical,JJA,4.5,0.0891
+ERA5,historical,JJA,5.0,0.0978
+ERA5,historical,JJA,5.5,0.088
+ERA5,historical,JJA,6.0,0.1098
+ERA5,historical,JJA,6.5,0.112
+ERA5,historical,JJA,7.0,0.1163
+ERA5,historical,JJA,7.5,0.1304
+ERA5,historical,JJA,8.0,0.1435
+ERA5,historical,JJA,8.5,0.1207
+ERA5,historical,JJA,9.0,0.1011
+ERA5,historical,JJA,9.5,0.1207
+ERA5,historical,JJA,10.0,0.1098
+ERA5,historical,JJA,10.5,0.0891
+ERA5,historical,JJA,11.0,0.0815
+ERA5,historical,JJA,11.5,0.0511
+ERA5,historical,JJA,12.0,0.0478
+ERA5,historical,JJA,12.5,0.0304
+ERA5,historical,JJA,13.0,0.0272
+ERA5,historical,JJA,13.5,0.0217
+ERA5,historical,JJA,14.0,0.013
+ERA5,historical,JJA,14.5,0.0217
+ERA5,historical,JJA,15.0,0.0163
+ERA5,historical,JJA,15.5,0.013
+ERA5,historical,JJA,16.0,0.0087
+ERA5,historical,JJA,16.5,0.0033
+ERA5,historical,JJA,17.0,0.0043
+ERA5,historical,JJA,17.5,0.0022
+ERA5,historical,JJA,18.0,0.0022
+ERA5,historical,JJA,18.5,0.0022
+ERA5,historical,JJA,19.0,0.0022
+ERA5,historical,JJA,19.5,0.0011
+ERA5,historical,JJA,20.0,0.0011
+ERA5,historical,JJA,20.5,0.0
+ERA5,historical,JJA,21.0,0.0
+ERA5,historical,JJA,21.5,0.0
+ERA5,historical,JJA,22.0,0.0
+ERA5,historical,JJA,22.5,0.0
+ERA5,historical,JJA,23.0,0.0
+ERA5,historical,JJA,23.5,0.0
+ERA5,historical,JJA,24.0,0.0
+ERA5,historical,JJA,24.5,0.0
+ERA5,historical,JJA,25.0,0.0
+ERA5,historical,JJA,25.5,0.0
+ERA5,historical,JJA,26.0,0.0
+ERA5,historical,JJA,26.5,0.0
+ERA5,historical,JJA,27.0,0.0
+ERA5,historical,JJA,27.5,0.0
+ERA5,historical,JJA,28.0,0.0
+ERA5,historical,JJA,28.5,0.0
+ERA5,historical,JJA,29.0,0.0
+ERA5,historical,JJA,29.5,0.0
+ERA5,historical,JJA,30.0,0.0
+ERA5,historical,JJA,30.5,0.0
+ERA5,historical,JJA,31.0,0.0
+ERA5,historical,JJA,31.5,0.0
+ERA5,historical,JJA,32.0,0.0
+ERA5,historical,JJA,32.5,0.0
+ERA5,historical,JJA,33.0,0.0
+ERA5,historical,JJA,33.5,0.0
+ERA5,historical,JJA,34.0,0.0
+ERA5,historical,JJA,34.5,0.0
+ERA5,historical,JJA,35.0,0.0
+ERA5,historical,JJA,35.5,0.0
+ERA5,historical,JJA,36.0,0.0
+ERA5,historical,JJA,36.5,0.0
+ERA5,historical,JJA,37.0,0.0
+ERA5,historical,JJA,37.5,0.0
+ERA5,historical,JJA,38.0,0.0
+ERA5,historical,JJA,38.5,0.0
+ERA5,historical,JJA,39.0,0.0
+ERA5,historical,JJA,39.5,0.0
+ERA5,historical,JJA,40.0,0.0
+ERA5,historical,JJA,40.5,0.0
+ERA5,historical,JJA,41.0,0.0
+ERA5,historical,JJA,41.5,0.0
+ERA5,historical,JJA,42.0,0.0
+ERA5,historical,JJA,42.5,0.0
+ERA5,historical,JJA,43.0,0.0
+ERA5,historical,JJA,43.5,0.0
+ERA5,historical,JJA,44.0,0.0
+ERA5,historical,JJA,44.5,0.0
+ERA5,historical,SON,0.0,0.0
+ERA5,historical,SON,0.5,0.0
+ERA5,historical,SON,1.0,0.0
+ERA5,historical,SON,1.5,0.0033
+ERA5,historical,SON,2.0,0.0099
+ERA5,historical,SON,2.5,0.0099
+ERA5,historical,SON,3.0,0.0088
+ERA5,historical,SON,3.5,0.0242
+ERA5,historical,SON,4.0,0.0341
+ERA5,historical,SON,4.5,0.0407
+ERA5,historical,SON,5.0,0.0385
+ERA5,historical,SON,5.5,0.0538
+ERA5,historical,SON,6.0,0.0538
+ERA5,historical,SON,6.5,0.0582
+ERA5,historical,SON,7.0,0.0714
+ERA5,historical,SON,7.5,0.0857
+ERA5,historical,SON,8.0,0.0879
+ERA5,historical,SON,8.5,0.0637
+ERA5,historical,SON,9.0,0.0857
+ERA5,historical,SON,9.5,0.0956
+ERA5,historical,SON,10.0,0.111
+ERA5,historical,SON,10.5,0.0912
+ERA5,historical,SON,11.0,0.0736
+ERA5,historical,SON,11.5,0.0769
+ERA5,historical,SON,12.0,0.0791
+ERA5,historical,SON,12.5,0.0945
+ERA5,historical,SON,13.0,0.0846
+ERA5,historical,SON,13.5,0.0758
+ERA5,historical,SON,14.0,0.0791
+ERA5,historical,SON,14.5,0.0648
+ERA5,historical,SON,15.0,0.0604
+ERA5,historical,SON,15.5,0.0527
+ERA5,historical,SON,16.0,0.0451
+ERA5,historical,SON,16.5,0.0396
+ERA5,historical,SON,17.0,0.0407
+ERA5,historical,SON,17.5,0.0231
+ERA5,historical,SON,18.0,0.022
+ERA5,historical,SON,18.5,0.0132
+ERA5,historical,SON,19.0,0.0121
+ERA5,historical,SON,19.5,0.0154
+ERA5,historical,SON,20.0,0.011
+ERA5,historical,SON,20.5,0.0033
+ERA5,historical,SON,21.0,0.0022
+ERA5,historical,SON,21.5,0.0011
+ERA5,historical,SON,22.0,0.0011
+ERA5,historical,SON,22.5,0.0011
+ERA5,historical,SON,23.0,0.0
+ERA5,historical,SON,23.5,0.0
+ERA5,historical,SON,24.0,0.0
+ERA5,historical,SON,24.5,0.0
+ERA5,historical,SON,25.0,0.0
+ERA5,historical,SON,25.5,0.0
+ERA5,historical,SON,26.0,0.0
+ERA5,historical,SON,26.5,0.0
+ERA5,historical,SON,27.0,0.0
+ERA5,historical,SON,27.5,0.0
+ERA5,historical,SON,28.0,0.0
+ERA5,historical,SON,28.5,0.0
+ERA5,historical,SON,29.0,0.0
+ERA5,historical,SON,29.5,0.0
+ERA5,historical,SON,30.0,0.0
+ERA5,historical,SON,30.5,0.0
+ERA5,historical,SON,31.0,0.0
+ERA5,historical,SON,31.5,0.0
+ERA5,historical,SON,32.0,0.0
+ERA5,historical,SON,32.5,0.0
+ERA5,historical,SON,33.0,0.0
+ERA5,historical,SON,33.5,0.0
+ERA5,historical,SON,34.0,0.0
+ERA5,historical,SON,34.5,0.0
+ERA5,historical,SON,35.0,0.0
+ERA5,historical,SON,35.5,0.0
+ERA5,historical,SON,36.0,0.0
+ERA5,historical,SON,36.5,0.0
+ERA5,historical,SON,37.0,0.0
+ERA5,historical,SON,37.5,0.0
+ERA5,historical,SON,38.0,0.0
+ERA5,historical,SON,38.5,0.0
+ERA5,historical,SON,39.0,0.0
+ERA5,historical,SON,39.5,0.0
+ERA5,historical,SON,40.0,0.0
+ERA5,historical,SON,40.5,0.0
+ERA5,historical,SON,41.0,0.0
+ERA5,historical,SON,41.5,0.0
+ERA5,historical,SON,42.0,0.0
+ERA5,historical,SON,42.5,0.0
+ERA5,historical,SON,43.0,0.0
+ERA5,historical,SON,43.5,0.0
+ERA5,historical,SON,44.0,0.0
+ERA5,historical,SON,44.5,0.0
+EC-Earth3,historical,Annual,0.0,0.0
+EC-Earth3,historical,Annual,0.5,0.0005
+EC-Earth3,historical,Annual,1.0,0.0008
+EC-Earth3,historical,Annual,1.5,0.0041
+EC-Earth3,historical,Annual,2.0,0.0107
+EC-Earth3,historical,Annual,2.5,0.0175
+EC-Earth3,historical,Annual,3.0,0.0277
+EC-Earth3,historical,Annual,3.5,0.029
+EC-Earth3,historical,Annual,4.0,0.0389
+EC-Earth3,historical,Annual,4.5,0.0411
+EC-Earth3,historical,Annual,5.0,0.0559
+EC-Earth3,historical,Annual,5.5,0.0652
+EC-Earth3,historical,Annual,6.0,0.0701
+EC-Earth3,historical,Annual,6.5,0.0761
+EC-Earth3,historical,Annual,7.0,0.0778
+EC-Earth3,historical,Annual,7.5,0.0846
+EC-Earth3,historical,Annual,8.0,0.0953
+EC-Earth3,historical,Annual,8.5,0.0819
+EC-Earth3,historical,Annual,9.0,0.0884
+EC-Earth3,historical,Annual,9.5,0.086
+EC-Earth3,historical,Annual,10.0,0.0805
+EC-Earth3,historical,Annual,10.5,0.0808
+EC-Earth3,historical,Annual,11.0,0.0668
+EC-Earth3,historical,Annual,11.5,0.0717
+EC-Earth3,historical,Annual,12.0,0.0654
+EC-Earth3,historical,Annual,12.5,0.0632
+EC-Earth3,historical,Annual,13.0,0.0652
+EC-Earth3,historical,Annual,13.5,0.0613
+EC-Earth3,historical,Annual,14.0,0.052
+EC-Earth3,historical,Annual,14.5,0.0485
+EC-Earth3,historical,Annual,15.0,0.046
+EC-Earth3,historical,Annual,15.5,0.0476
+EC-Earth3,historical,Annual,16.0,0.0427
+EC-Earth3,historical,Annual,16.5,0.0334
+EC-Earth3,historical,Annual,17.0,0.0298
+EC-Earth3,historical,Annual,17.5,0.0257
+EC-Earth3,historical,Annual,18.0,0.0249
+EC-Earth3,historical,Annual,18.5,0.0211
+EC-Earth3,historical,Annual,19.0,0.0235
+EC-Earth3,historical,Annual,19.5,0.0148
+EC-Earth3,historical,Annual,20.0,0.0137
+EC-Earth3,historical,Annual,20.5,0.0126
+EC-Earth3,historical,Annual,21.0,0.009
+EC-Earth3,historical,Annual,21.5,0.0079
+EC-Earth3,historical,Annual,22.0,0.0088
+EC-Earth3,historical,Annual,22.5,0.0074
+EC-Earth3,historical,Annual,23.0,0.0055
+EC-Earth3,historical,Annual,23.5,0.0016
+EC-Earth3,historical,Annual,24.0,0.003
+EC-Earth3,historical,Annual,24.5,0.0041
+EC-Earth3,historical,Annual,25.0,0.0022
+EC-Earth3,historical,Annual,25.5,0.0025
+EC-Earth3,historical,Annual,26.0,0.0014
+EC-Earth3,historical,Annual,26.5,0.0014
+EC-Earth3,historical,Annual,27.0,0.0005
+EC-Earth3,historical,Annual,27.5,0.0011
+EC-Earth3,historical,Annual,28.0,0.0005
+EC-Earth3,historical,Annual,28.5,0.0003
+EC-Earth3,historical,Annual,29.0,0.0
+EC-Earth3,historical,Annual,29.5,0.0
+EC-Earth3,historical,Annual,30.0,0.0
+EC-Earth3,historical,Annual,30.5,0.0
+EC-Earth3,historical,Annual,31.0,0.0
+EC-Earth3,historical,Annual,31.5,0.0
+EC-Earth3,historical,Annual,32.0,0.0
+EC-Earth3,historical,Annual,32.5,0.0
+EC-Earth3,historical,Annual,33.0,0.0
+EC-Earth3,historical,Annual,33.5,0.0
+EC-Earth3,historical,Annual,34.0,0.0
+EC-Earth3,historical,Annual,34.5,0.0
+EC-Earth3,historical,Annual,35.0,0.0
+EC-Earth3,historical,Annual,35.5,0.0
+EC-Earth3,historical,Annual,36.0,0.0
+EC-Earth3,historical,Annual,36.5,0.0
+EC-Earth3,historical,Annual,37.0,0.0
+EC-Earth3,historical,Annual,37.5,0.0
+EC-Earth3,historical,Annual,38.0,0.0
+EC-Earth3,historical,Annual,38.5,0.0
+EC-Earth3,historical,Annual,39.0,0.0
+EC-Earth3,historical,Annual,39.5,0.0
+EC-Earth3,historical,Annual,40.0,0.0
+EC-Earth3,historical,Annual,40.5,0.0
+EC-Earth3,historical,Annual,41.0,0.0
+EC-Earth3,historical,Annual,41.5,0.0
+EC-Earth3,historical,Annual,42.0,0.0
+EC-Earth3,historical,Annual,42.5,0.0
+EC-Earth3,historical,Annual,43.0,0.0
+EC-Earth3,historical,Annual,43.5,0.0
+EC-Earth3,historical,Annual,44.0,0.0
+EC-Earth3,historical,Annual,44.5,0.0
+EC-Earth3,historical,DJF,0.0,0.0
+EC-Earth3,historical,DJF,0.5,0.0
+EC-Earth3,historical,DJF,1.0,0.0
+EC-Earth3,historical,DJF,1.5,0.0011
+EC-Earth3,historical,DJF,2.0,0.0022
+EC-Earth3,historical,DJF,2.5,0.0066
+EC-Earth3,historical,DJF,3.0,0.01
+EC-Earth3,historical,DJF,3.5,0.0078
+EC-Earth3,historical,DJF,4.0,0.0166
+EC-Earth3,historical,DJF,4.5,0.0111
+EC-Earth3,historical,DJF,5.0,0.0111
+EC-Earth3,historical,DJF,5.5,0.0277
+EC-Earth3,historical,DJF,6.0,0.0244
+EC-Earth3,historical,DJF,6.5,0.0443
+EC-Earth3,historical,DJF,7.0,0.0443
+EC-Earth3,historical,DJF,7.5,0.0476
+EC-Earth3,historical,DJF,8.0,0.0521
+EC-Earth3,historical,DJF,8.5,0.0609
+EC-Earth3,historical,DJF,9.0,0.0632
+EC-Earth3,historical,DJF,9.5,0.0576
+EC-Earth3,historical,DJF,10.0,0.062
+EC-Earth3,historical,DJF,10.5,0.0665
+EC-Earth3,historical,DJF,11.0,0.0665
+EC-Earth3,historical,DJF,11.5,0.0731
+EC-Earth3,historical,DJF,12.0,0.0687
+EC-Earth3,historical,DJF,12.5,0.082
+EC-Earth3,historical,DJF,13.0,0.0798
+EC-Earth3,historical,DJF,13.5,0.0964
+EC-Earth3,historical,DJF,14.0,0.0753
+EC-Earth3,historical,DJF,14.5,0.0765
+EC-Earth3,historical,DJF,15.0,0.0576
+EC-Earth3,historical,DJF,15.5,0.0875
+EC-Earth3,historical,DJF,16.0,0.0742
+EC-Earth3,historical,DJF,16.5,0.0587
+EC-Earth3,historical,DJF,17.0,0.0654
+EC-Earth3,historical,DJF,17.5,0.0543
+EC-Earth3,historical,DJF,18.0,0.0532
+EC-Earth3,historical,DJF,18.5,0.0355
+EC-Earth3,historical,DJF,19.0,0.0421
+EC-Earth3,historical,DJF,19.5,0.0277
+EC-Earth3,historical,DJF,20.0,0.0266
+EC-Earth3,historical,DJF,20.5,0.0332
+EC-Earth3,historical,DJF,21.0,0.0222
+EC-Earth3,historical,DJF,21.5,0.0144
+EC-Earth3,historical,DJF,22.0,0.0255
+EC-Earth3,historical,DJF,22.5,0.0166
+EC-Earth3,historical,DJF,23.0,0.0166
+EC-Earth3,historical,DJF,23.5,0.0044
+EC-Earth3,historical,DJF,24.0,0.0089
+EC-Earth3,historical,DJF,24.5,0.0144
+EC-Earth3,historical,DJF,25.0,0.0044
+EC-Earth3,historical,DJF,25.5,0.0055
+EC-Earth3,historical,DJF,26.0,0.0044
+EC-Earth3,historical,DJF,26.5,0.0022
+EC-Earth3,historical,DJF,27.0,0.0022
+EC-Earth3,historical,DJF,27.5,0.0033
+EC-Earth3,historical,DJF,28.0,0.0022
+EC-Earth3,historical,DJF,28.5,0.0011
+EC-Earth3,historical,DJF,29.0,0.0
+EC-Earth3,historical,DJF,29.5,0.0
+EC-Earth3,historical,DJF,30.0,0.0
+EC-Earth3,historical,DJF,30.5,0.0
+EC-Earth3,historical,DJF,31.0,0.0
+EC-Earth3,historical,DJF,31.5,0.0
+EC-Earth3,historical,DJF,32.0,0.0
+EC-Earth3,historical,DJF,32.5,0.0
+EC-Earth3,historical,DJF,33.0,0.0
+EC-Earth3,historical,DJF,33.5,0.0
+EC-Earth3,historical,DJF,34.0,0.0
+EC-Earth3,historical,DJF,34.5,0.0
+EC-Earth3,historical,DJF,35.0,0.0
+EC-Earth3,historical,DJF,35.5,0.0
+EC-Earth3,historical,DJF,36.0,0.0
+EC-Earth3,historical,DJF,36.5,0.0
+EC-Earth3,historical,DJF,37.0,0.0
+EC-Earth3,historical,DJF,37.5,0.0
+EC-Earth3,historical,DJF,38.0,0.0
+EC-Earth3,historical,DJF,38.5,0.0
+EC-Earth3,historical,DJF,39.0,0.0
+EC-Earth3,historical,DJF,39.5,0.0
+EC-Earth3,historical,DJF,40.0,0.0
+EC-Earth3,historical,DJF,40.5,0.0
+EC-Earth3,historical,DJF,41.0,0.0
+EC-Earth3,historical,DJF,41.5,0.0
+EC-Earth3,historical,DJF,42.0,0.0
+EC-Earth3,historical,DJF,42.5,0.0
+EC-Earth3,historical,DJF,43.0,0.0
+EC-Earth3,historical,DJF,43.5,0.0
+EC-Earth3,historical,DJF,44.0,0.0
+EC-Earth3,historical,DJF,44.5,0.0
+EC-Earth3,historical,MAM,0.0,0.0
+EC-Earth3,historical,MAM,0.5,0.0
+EC-Earth3,historical,MAM,1.0,0.0011
+EC-Earth3,historical,MAM,1.5,0.0076
+EC-Earth3,historical,MAM,2.0,0.0141
+EC-Earth3,historical,MAM,2.5,0.0152
+EC-Earth3,historical,MAM,3.0,0.0304
+EC-Earth3,historical,MAM,3.5,0.0359
+EC-Earth3,historical,MAM,4.0,0.0424
+EC-Earth3,historical,MAM,4.5,0.0446
+EC-Earth3,historical,MAM,5.0,0.0685
+EC-Earth3,historical,MAM,5.5,0.0783
+EC-Earth3,historical,MAM,6.0,0.0913
+EC-Earth3,historical,MAM,6.5,0.0913
+EC-Earth3,historical,MAM,7.0,0.075
+EC-Earth3,historical,MAM,7.5,0.0989
+EC-Earth3,historical,MAM,8.0,0.112
+EC-Earth3,historical,MAM,8.5,0.0946
+EC-Earth3,historical,MAM,9.0,0.0967
+EC-Earth3,historical,MAM,9.5,0.1
+EC-Earth3,historical,MAM,10.0,0.1011
+EC-Earth3,historical,MAM,10.5,0.0641
+EC-Earth3,historical,MAM,11.0,0.063
+EC-Earth3,historical,MAM,11.5,0.075
+EC-Earth3,historical,MAM,12.0,0.0663
+EC-Earth3,historical,MAM,12.5,0.062
+EC-Earth3,historical,MAM,13.0,0.0652
+EC-Earth3,historical,MAM,13.5,0.05
+EC-Earth3,historical,MAM,14.0,0.0478
+EC-Earth3,historical,MAM,14.5,0.038
+EC-Earth3,historical,MAM,15.0,0.0489
+EC-Earth3,historical,MAM,15.5,0.0413
+EC-Earth3,historical,MAM,16.0,0.038
+EC-Earth3,historical,MAM,16.5,0.025
+EC-Earth3,historical,MAM,17.0,0.0152
+EC-Earth3,historical,MAM,17.5,0.0141
+EC-Earth3,historical,MAM,18.0,0.0141
+EC-Earth3,historical,MAM,18.5,0.0152
+EC-Earth3,historical,MAM,19.0,0.0185
+EC-Earth3,historical,MAM,19.5,0.0065
+EC-Earth3,historical,MAM,20.0,0.0076
+EC-Earth3,historical,MAM,20.5,0.0043
+EC-Earth3,historical,MAM,21.0,0.0043
+EC-Earth3,historical,MAM,21.5,0.0065
+EC-Earth3,historical,MAM,22.0,0.0022
+EC-Earth3,historical,MAM,22.5,0.0022
+EC-Earth3,historical,MAM,23.0,0.0022
+EC-Earth3,historical,MAM,23.5,0.0011
+EC-Earth3,historical,MAM,24.0,0.0
+EC-Earth3,historical,MAM,24.5,0.0
+EC-Earth3,historical,MAM,25.0,0.0011
+EC-Earth3,historical,MAM,25.5,0.0
+EC-Earth3,historical,MAM,26.0,0.0
+EC-Earth3,historical,MAM,26.5,0.0011
+EC-Earth3,historical,MAM,27.0,0.0
+EC-Earth3,historical,MAM,27.5,0.0
+EC-Earth3,historical,MAM,28.0,0.0
+EC-Earth3,historical,MAM,28.5,0.0
+EC-Earth3,historical,MAM,29.0,0.0
+EC-Earth3,historical,MAM,29.5,0.0
+EC-Earth3,historical,MAM,30.0,0.0
+EC-Earth3,historical,MAM,30.5,0.0
+EC-Earth3,historical,MAM,31.0,0.0
+EC-Earth3,historical,MAM,31.5,0.0
+EC-Earth3,historical,MAM,32.0,0.0
+EC-Earth3,historical,MAM,32.5,0.0
+EC-Earth3,historical,MAM,33.0,0.0
+EC-Earth3,historical,MAM,33.5,0.0
+EC-Earth3,historical,MAM,34.0,0.0
+EC-Earth3,historical,MAM,34.5,0.0
+EC-Earth3,historical,MAM,35.0,0.0
+EC-Earth3,historical,MAM,35.5,0.0
+EC-Earth3,historical,MAM,36.0,0.0
+EC-Earth3,historical,MAM,36.5,0.0
+EC-Earth3,historical,MAM,37.0,0.0
+EC-Earth3,historical,MAM,37.5,0.0
+EC-Earth3,historical,MAM,38.0,0.0
+EC-Earth3,historical,MAM,38.5,0.0
+EC-Earth3,historical,MAM,39.0,0.0
+EC-Earth3,historical,MAM,39.5,0.0
+EC-Earth3,historical,MAM,40.0,0.0
+EC-Earth3,historical,MAM,40.5,0.0
+EC-Earth3,historical,MAM,41.0,0.0
+EC-Earth3,historical,MAM,41.5,0.0
+EC-Earth3,historical,MAM,42.0,0.0
+EC-Earth3,historical,MAM,42.5,0.0
+EC-Earth3,historical,MAM,43.0,0.0
+EC-Earth3,historical,MAM,43.5,0.0
+EC-Earth3,historical,MAM,44.0,0.0
+EC-Earth3,historical,MAM,44.5,0.0
+EC-Earth3,historical,JJA,0.0,0.0
+EC-Earth3,historical,JJA,0.5,0.0022
+EC-Earth3,historical,JJA,1.0,0.0022
+EC-Earth3,historical,JJA,1.5,0.0033
+EC-Earth3,historical,JJA,2.0,0.0163
+EC-Earth3,historical,JJA,2.5,0.0348
+EC-Earth3,historical,JJA,3.0,0.0424
+EC-Earth3,historical,JJA,3.5,0.0511
+EC-Earth3,historical,JJA,4.0,0.0707
+EC-Earth3,historical,JJA,4.5,0.0717
+EC-Earth3,historical,JJA,5.0,0.0815
+EC-Earth3,historical,JJA,5.5,0.1054
+EC-Earth3,historical,JJA,6.0,0.1109
+EC-Earth3,historical,JJA,6.5,0.1011
+EC-Earth3,historical,JJA,7.0,0.1196
+EC-Earth3,historical,JJA,7.5,0.1217
+EC-Earth3,historical,JJA,8.0,0.1337
+EC-Earth3,historical,JJA,8.5,0.1076
+EC-Earth3,historical,JJA,9.0,0.1163
+EC-Earth3,historical,JJA,9.5,0.1
+EC-Earth3,historical,JJA,10.0,0.0793
+EC-Earth3,historical,JJA,10.5,0.0924
+EC-Earth3,historical,JJA,11.0,0.0641
+EC-Earth3,historical,JJA,11.5,0.0652
+EC-Earth3,historical,JJA,12.0,0.0478
+EC-Earth3,historical,JJA,12.5,0.0293
+EC-Earth3,historical,JJA,13.0,0.0522
+EC-Earth3,historical,JJA,13.5,0.0391
+EC-Earth3,historical,JJA,14.0,0.0283
+EC-Earth3,historical,JJA,14.5,0.0217
+EC-Earth3,historical,JJA,15.0,0.0228
+EC-Earth3,historical,JJA,15.5,0.0152
+EC-Earth3,historical,JJA,16.0,0.0098
+EC-Earth3,historical,JJA,16.5,0.0076
+EC-Earth3,historical,JJA,17.0,0.0065
+EC-Earth3,historical,JJA,17.5,0.0076
+EC-Earth3,historical,JJA,18.0,0.0043
+EC-Earth3,historical,JJA,18.5,0.0087
+EC-Earth3,historical,JJA,19.0,0.0022
+EC-Earth3,historical,JJA,19.5,0.0011
+EC-Earth3,historical,JJA,20.0,0.0011
+EC-Earth3,historical,JJA,20.5,0.0011
+EC-Earth3,historical,JJA,21.0,0.0
+EC-Earth3,historical,JJA,21.5,0.0
+EC-Earth3,historical,JJA,22.0,0.0
+EC-Earth3,historical,JJA,22.5,0.0
+EC-Earth3,historical,JJA,23.0,0.0
+EC-Earth3,historical,JJA,23.5,0.0
+EC-Earth3,historical,JJA,24.0,0.0
+EC-Earth3,historical,JJA,24.5,0.0
+EC-Earth3,historical,JJA,25.0,0.0
+EC-Earth3,historical,JJA,25.5,0.0
+EC-Earth3,historical,JJA,26.0,0.0
+EC-Earth3,historical,JJA,26.5,0.0
+EC-Earth3,historical,JJA,27.0,0.0
+EC-Earth3,historical,JJA,27.5,0.0
+EC-Earth3,historical,JJA,28.0,0.0
+EC-Earth3,historical,JJA,28.5,0.0
+EC-Earth3,historical,JJA,29.0,0.0
+EC-Earth3,historical,JJA,29.5,0.0
+EC-Earth3,historical,JJA,30.0,0.0
+EC-Earth3,historical,JJA,30.5,0.0
+EC-Earth3,historical,JJA,31.0,0.0
+EC-Earth3,historical,JJA,31.5,0.0
+EC-Earth3,historical,JJA,32.0,0.0
+EC-Earth3,historical,JJA,32.5,0.0
+EC-Earth3,historical,JJA,33.0,0.0
+EC-Earth3,historical,JJA,33.5,0.0
+EC-Earth3,historical,JJA,34.0,0.0
+EC-Earth3,historical,JJA,34.5,0.0
+EC-Earth3,historical,JJA,35.0,0.0
+EC-Earth3,historical,JJA,35.5,0.0
+EC-Earth3,historical,JJA,36.0,0.0
+EC-Earth3,historical,JJA,36.5,0.0
+EC-Earth3,historical,JJA,37.0,0.0
+EC-Earth3,historical,JJA,37.5,0.0
+EC-Earth3,historical,JJA,38.0,0.0
+EC-Earth3,historical,JJA,38.5,0.0
+EC-Earth3,historical,JJA,39.0,0.0
+EC-Earth3,historical,JJA,39.5,0.0
+EC-Earth3,historical,JJA,40.0,0.0
+EC-Earth3,historical,JJA,40.5,0.0
+EC-Earth3,historical,JJA,41.0,0.0
+EC-Earth3,historical,JJA,41.5,0.0
+EC-Earth3,historical,JJA,42.0,0.0
+EC-Earth3,historical,JJA,42.5,0.0
+EC-Earth3,historical,JJA,43.0,0.0
+EC-Earth3,historical,JJA,43.5,0.0
+EC-Earth3,historical,JJA,44.0,0.0
+EC-Earth3,historical,JJA,44.5,0.0
+EC-Earth3,historical,SON,0.0,0.0
+EC-Earth3,historical,SON,0.5,0.0
+EC-Earth3,historical,SON,1.0,0.0
+EC-Earth3,historical,SON,1.5,0.0044
+EC-Earth3,historical,SON,2.0,0.0099
+EC-Earth3,historical,SON,2.5,0.0132
+EC-Earth3,historical,SON,3.0,0.0275
+EC-Earth3,historical,SON,3.5,0.0209
+EC-Earth3,historical,SON,4.0,0.0253
+EC-Earth3,historical,SON,4.5,0.0363
+EC-Earth3,historical,SON,5.0,0.0615
+EC-Earth3,historical,SON,5.5,0.0484
+EC-Earth3,historical,SON,6.0,0.0527
+EC-Earth3,historical,SON,6.5,0.067
+EC-Earth3,historical,SON,7.0,0.0714
+EC-Earth3,historical,SON,7.5,0.0692
+EC-Earth3,historical,SON,8.0,0.0824
+EC-Earth3,historical,SON,8.5,0.0637
+EC-Earth3,historical,SON,9.0,0.0769
+EC-Earth3,historical,SON,9.5,0.0857
+EC-Earth3,historical,SON,10.0,0.0791
+EC-Earth3,historical,SON,10.5,0.1
+EC-Earth3,historical,SON,11.0,0.0736
+EC-Earth3,historical,SON,11.5,0.0736
+EC-Earth3,historical,SON,12.0,0.0791
+EC-Earth3,historical,SON,12.5,0.0802
+EC-Earth3,historical,SON,13.0,0.0637
+EC-Earth3,historical,SON,13.5,0.0604
+EC-Earth3,historical,SON,14.0,0.0571
+EC-Earth3,historical,SON,14.5,0.0582
+EC-Earth3,historical,SON,15.0,0.0549
+EC-Earth3,historical,SON,15.5,0.0473
+EC-Earth3,historical,SON,16.0,0.0495
+EC-Earth3,historical,SON,16.5,0.0429
+EC-Earth3,historical,SON,17.0,0.033
+EC-Earth3,historical,SON,17.5,0.0275
+EC-Earth3,historical,SON,18.0,0.0286
+EC-Earth3,historical,SON,18.5,0.0253
+EC-Earth3,historical,SON,19.0,0.0319
+EC-Earth3,historical,SON,19.5,0.0242
+EC-Earth3,historical,SON,20.0,0.0198
+EC-Earth3,historical,SON,20.5,0.0121
+EC-Earth3,historical,SON,21.0,0.0099
+EC-Earth3,historical,SON,21.5,0.011
+EC-Earth3,historical,SON,22.0,0.0077
+EC-Earth3,historical,SON,22.5,0.011
+EC-Earth3,historical,SON,23.0,0.0033
+EC-Earth3,historical,SON,23.5,0.0011
+EC-Earth3,historical,SON,24.0,0.0033
+EC-Earth3,historical,SON,24.5,0.0022
+EC-Earth3,historical,SON,25.0,0.0033
+EC-Earth3,historical,SON,25.5,0.0044
+EC-Earth3,historical,SON,26.0,0.0011
+EC-Earth3,historical,SON,26.5,0.0022
+EC-Earth3,historical,SON,27.0,0.0
+EC-Earth3,historical,SON,27.5,0.0011
+EC-Earth3,historical,SON,28.0,0.0
+EC-Earth3,historical,SON,28.5,0.0
+EC-Earth3,historical,SON,29.0,0.0
+EC-Earth3,historical,SON,29.5,0.0
+EC-Earth3,historical,SON,30.0,0.0
+EC-Earth3,historical,SON,30.5,0.0
+EC-Earth3,historical,SON,31.0,0.0
+EC-Earth3,historical,SON,31.5,0.0
+EC-Earth3,historical,SON,32.0,0.0
+EC-Earth3,historical,SON,32.5,0.0
+EC-Earth3,historical,SON,33.0,0.0
+EC-Earth3,historical,SON,33.5,0.0
+EC-Earth3,historical,SON,34.0,0.0
+EC-Earth3,historical,SON,34.5,0.0
+EC-Earth3,historical,SON,35.0,0.0
+EC-Earth3,historical,SON,35.5,0.0
+EC-Earth3,historical,SON,36.0,0.0
+EC-Earth3,historical,SON,36.5,0.0
+EC-Earth3,historical,SON,37.0,0.0
+EC-Earth3,historical,SON,37.5,0.0
+EC-Earth3,historical,SON,38.0,0.0
+EC-Earth3,historical,SON,38.5,0.0
+EC-Earth3,historical,SON,39.0,0.0
+EC-Earth3,historical,SON,39.5,0.0
+EC-Earth3,historical,SON,40.0,0.0
+EC-Earth3,historical,SON,40.5,0.0
+EC-Earth3,historical,SON,41.0,0.0
+EC-Earth3,historical,SON,41.5,0.0
+EC-Earth3,historical,SON,42.0,0.0
+EC-Earth3,historical,SON,42.5,0.0
+EC-Earth3,historical,SON,43.0,0.0
+EC-Earth3,historical,SON,43.5,0.0
+EC-Earth3,historical,SON,44.0,0.0
+EC-Earth3,historical,SON,44.5,0.0
+EC-Earth3,ssp245,Annual,0.0,0.0
+EC-Earth3,ssp245,Annual,0.5,0.0003
+EC-Earth3,ssp245,Annual,1.0,0.0008
+EC-Earth3,ssp245,Annual,1.5,0.0041
+EC-Earth3,ssp245,Annual,2.0,0.0118
+EC-Earth3,ssp245,Annual,2.5,0.0156
+EC-Earth3,ssp245,Annual,3.0,0.0235
+EC-Earth3,ssp245,Annual,3.5,0.0367
+EC-Earth3,ssp245,Annual,4.0,0.0454
+EC-Earth3,ssp245,Annual,4.5,0.0548
+EC-Earth3,ssp245,Annual,5.0,0.0605
+EC-Earth3,ssp245,Annual,5.5,0.0646
+EC-Earth3,ssp245,Annual,6.0,0.0723
+EC-Earth3,ssp245,Annual,6.5,0.0704
+EC-Earth3,ssp245,Annual,7.0,0.0816
+EC-Earth3,ssp245,Annual,7.5,0.0819
+EC-Earth3,ssp245,Annual,8.0,0.0939
+EC-Earth3,ssp245,Annual,8.5,0.0882
+EC-Earth3,ssp245,Annual,9.0,0.0868
+EC-Earth3,ssp245,Annual,9.5,0.0857
+EC-Earth3,ssp245,Annual,10.0,0.0862
+EC-Earth3,ssp245,Annual,10.5,0.0827
+EC-Earth3,ssp245,Annual,11.0,0.0756
+EC-Earth3,ssp245,Annual,11.5,0.0769
+EC-Earth3,ssp245,Annual,12.0,0.0665
+EC-Earth3,ssp245,Annual,12.5,0.0591
+EC-Earth3,ssp245,Annual,13.0,0.0602
+EC-Earth3,ssp245,Annual,13.5,0.0561
+EC-Earth3,ssp245,Annual,14.0,0.0537
+EC-Earth3,ssp245,Annual,14.5,0.0498
+EC-Earth3,ssp245,Annual,15.0,0.0427
+EC-Earth3,ssp245,Annual,15.5,0.0479
+EC-Earth3,ssp245,Annual,16.0,0.0361
+EC-Earth3,ssp245,Annual,16.5,0.0304
+EC-Earth3,ssp245,Annual,17.0,0.0293
+EC-Earth3,ssp245,Annual,17.5,0.0296
+EC-Earth3,ssp245,Annual,18.0,0.0208
+EC-Earth3,ssp245,Annual,18.5,0.0183
+EC-Earth3,ssp245,Annual,19.0,0.0172
+EC-Earth3,ssp245,Annual,19.5,0.0148
+EC-Earth3,ssp245,Annual,20.0,0.0112
+EC-Earth3,ssp245,Annual,20.5,0.0112
+EC-Earth3,ssp245,Annual,21.0,0.0096
+EC-Earth3,ssp245,Annual,21.5,0.0085
+EC-Earth3,ssp245,Annual,22.0,0.0063
+EC-Earth3,ssp245,Annual,22.5,0.003
+EC-Earth3,ssp245,Annual,23.0,0.0036
+EC-Earth3,ssp245,Annual,23.5,0.0025
+EC-Earth3,ssp245,Annual,24.0,0.0025
+EC-Earth3,ssp245,Annual,24.5,0.0014
+EC-Earth3,ssp245,Annual,25.0,0.0011
+EC-Earth3,ssp245,Annual,25.5,0.0014
+EC-Earth3,ssp245,Annual,26.0,0.0022
+EC-Earth3,ssp245,Annual,26.5,0.0005
+EC-Earth3,ssp245,Annual,27.0,0.0008
+EC-Earth3,ssp245,Annual,27.5,0.0003
+EC-Earth3,ssp245,Annual,28.0,0.0008
+EC-Earth3,ssp245,Annual,28.5,0.0
+EC-Earth3,ssp245,Annual,29.0,0.0003
+EC-Earth3,ssp245,Annual,29.5,0.0
+EC-Earth3,ssp245,Annual,30.0,0.0
+EC-Earth3,ssp245,Annual,30.5,0.0
+EC-Earth3,ssp245,Annual,31.0,0.0
+EC-Earth3,ssp245,Annual,31.5,0.0
+EC-Earth3,ssp245,Annual,32.0,0.0
+EC-Earth3,ssp245,Annual,32.5,0.0
+EC-Earth3,ssp245,Annual,33.0,0.0
+EC-Earth3,ssp245,Annual,33.5,0.0
+EC-Earth3,ssp245,Annual,34.0,0.0
+EC-Earth3,ssp245,Annual,34.5,0.0
+EC-Earth3,ssp245,Annual,35.0,0.0
+EC-Earth3,ssp245,Annual,35.5,0.0
+EC-Earth3,ssp245,Annual,36.0,0.0
+EC-Earth3,ssp245,Annual,36.5,0.0
+EC-Earth3,ssp245,Annual,37.0,0.0
+EC-Earth3,ssp245,Annual,37.5,0.0
+EC-Earth3,ssp245,Annual,38.0,0.0
+EC-Earth3,ssp245,Annual,38.5,0.0
+EC-Earth3,ssp245,Annual,39.0,0.0
+EC-Earth3,ssp245,Annual,39.5,0.0
+EC-Earth3,ssp245,Annual,40.0,0.0
+EC-Earth3,ssp245,Annual,40.5,0.0
+EC-Earth3,ssp245,Annual,41.0,0.0
+EC-Earth3,ssp245,Annual,41.5,0.0
+EC-Earth3,ssp245,Annual,42.0,0.0
+EC-Earth3,ssp245,Annual,42.5,0.0
+EC-Earth3,ssp245,Annual,43.0,0.0
+EC-Earth3,ssp245,Annual,43.5,0.0
+EC-Earth3,ssp245,Annual,44.0,0.0
+EC-Earth3,ssp245,Annual,44.5,0.0
+EC-Earth3,ssp245,DJF,0.0,0.0
+EC-Earth3,ssp245,DJF,0.5,0.0
+EC-Earth3,ssp245,DJF,1.0,0.0
+EC-Earth3,ssp245,DJF,1.5,0.0011
+EC-Earth3,ssp245,DJF,2.0,0.0066
+EC-Earth3,ssp245,DJF,2.5,0.0044
+EC-Earth3,ssp245,DJF,3.0,0.01
+EC-Earth3,ssp245,DJF,3.5,0.0177
+EC-Earth3,ssp245,DJF,4.0,0.0155
+EC-Earth3,ssp245,DJF,4.5,0.0288
+EC-Earth3,ssp245,DJF,5.0,0.0321
+EC-Earth3,ssp245,DJF,5.5,0.0521
+EC-Earth3,ssp245,DJF,6.0,0.0443
+EC-Earth3,ssp245,DJF,6.5,0.0299
+EC-Earth3,ssp245,DJF,7.0,0.0432
+EC-Earth3,ssp245,DJF,7.5,0.0454
+EC-Earth3,ssp245,DJF,8.0,0.062
+EC-Earth3,ssp245,DJF,8.5,0.0632
+EC-Earth3,ssp245,DJF,9.0,0.0632
+EC-Earth3,ssp245,DJF,9.5,0.0753
+EC-Earth3,ssp245,DJF,10.0,0.0776
+EC-Earth3,ssp245,DJF,10.5,0.0776
+EC-Earth3,ssp245,DJF,11.0,0.062
+EC-Earth3,ssp245,DJF,11.5,0.0731
+EC-Earth3,ssp245,DJF,12.0,0.0665
+EC-Earth3,ssp245,DJF,12.5,0.0665
+EC-Earth3,ssp245,DJF,13.0,0.0809
+EC-Earth3,ssp245,DJF,13.5,0.0753
+EC-Earth3,ssp245,DJF,14.0,0.0598
+EC-Earth3,ssp245,DJF,14.5,0.0698
+EC-Earth3,ssp245,DJF,15.0,0.0676
+EC-Earth3,ssp245,DJF,15.5,0.0831
+EC-Earth3,ssp245,DJF,16.0,0.062
+EC-Earth3,ssp245,DJF,16.5,0.0521
+EC-Earth3,ssp245,DJF,17.0,0.0609
+EC-Earth3,ssp245,DJF,17.5,0.0565
+EC-Earth3,ssp245,DJF,18.0,0.0432
+EC-Earth3,ssp245,DJF,18.5,0.0377
+EC-Earth3,ssp245,DJF,19.0,0.041
+EC-Earth3,ssp245,DJF,19.5,0.031
+EC-Earth3,ssp245,DJF,20.0,0.0211
+EC-Earth3,ssp245,DJF,20.5,0.0255
+EC-Earth3,ssp245,DJF,21.0,0.0266
+EC-Earth3,ssp245,DJF,21.5,0.0211
+EC-Earth3,ssp245,DJF,22.0,0.0111
+EC-Earth3,ssp245,DJF,22.5,0.01
+EC-Earth3,ssp245,DJF,23.0,0.01
+EC-Earth3,ssp245,DJF,23.5,0.0055
+EC-Earth3,ssp245,DJF,24.0,0.0066
+EC-Earth3,ssp245,DJF,24.5,0.0033
+EC-Earth3,ssp245,DJF,25.0,0.0033
+EC-Earth3,ssp245,DJF,25.5,0.0033
+EC-Earth3,ssp245,DJF,26.0,0.0066
+EC-Earth3,ssp245,DJF,26.5,0.0011
+EC-Earth3,ssp245,DJF,27.0,0.0022
+EC-Earth3,ssp245,DJF,27.5,0.0011
+EC-Earth3,ssp245,DJF,28.0,0.0022
+EC-Earth3,ssp245,DJF,28.5,0.0
+EC-Earth3,ssp245,DJF,29.0,0.0
+EC-Earth3,ssp245,DJF,29.5,0.0
+EC-Earth3,ssp245,DJF,30.0,0.0
+EC-Earth3,ssp245,DJF,30.5,0.0
+EC-Earth3,ssp245,DJF,31.0,0.0
+EC-Earth3,ssp245,DJF,31.5,0.0
+EC-Earth3,ssp245,DJF,32.0,0.0
+EC-Earth3,ssp245,DJF,32.5,0.0
+EC-Earth3,ssp245,DJF,33.0,0.0
+EC-Earth3,ssp245,DJF,33.5,0.0
+EC-Earth3,ssp245,DJF,34.0,0.0
+EC-Earth3,ssp245,DJF,34.5,0.0
+EC-Earth3,ssp245,DJF,35.0,0.0
+EC-Earth3,ssp245,DJF,35.5,0.0
+EC-Earth3,ssp245,DJF,36.0,0.0
+EC-Earth3,ssp245,DJF,36.5,0.0
+EC-Earth3,ssp245,DJF,37.0,0.0
+EC-Earth3,ssp245,DJF,37.5,0.0
+EC-Earth3,ssp245,DJF,38.0,0.0
+EC-Earth3,ssp245,DJF,38.5,0.0
+EC-Earth3,ssp245,DJF,39.0,0.0
+EC-Earth3,ssp245,DJF,39.5,0.0
+EC-Earth3,ssp245,DJF,40.0,0.0
+EC-Earth3,ssp245,DJF,40.5,0.0
+EC-Earth3,ssp245,DJF,41.0,0.0
+EC-Earth3,ssp245,DJF,41.5,0.0
+EC-Earth3,ssp245,DJF,42.0,0.0
+EC-Earth3,ssp245,DJF,42.5,0.0
+EC-Earth3,ssp245,DJF,43.0,0.0
+EC-Earth3,ssp245,DJF,43.5,0.0
+EC-Earth3,ssp245,DJF,44.0,0.0
+EC-Earth3,ssp245,DJF,44.5,0.0
+EC-Earth3,ssp245,MAM,0.0,0.0
+EC-Earth3,ssp245,MAM,0.5,0.0011
+EC-Earth3,ssp245,MAM,1.0,0.0
+EC-Earth3,ssp245,MAM,1.5,0.0065
+EC-Earth3,ssp245,MAM,2.0,0.012
+EC-Earth3,ssp245,MAM,2.5,0.0141
+EC-Earth3,ssp245,MAM,3.0,0.025
+EC-Earth3,ssp245,MAM,3.5,0.0424
+EC-Earth3,ssp245,MAM,4.0,0.05
+EC-Earth3,ssp245,MAM,4.5,0.0522
+EC-Earth3,ssp245,MAM,5.0,0.0783
+EC-Earth3,ssp245,MAM,5.5,0.0707
+EC-Earth3,ssp245,MAM,6.0,0.0674
+EC-Earth3,ssp245,MAM,6.5,0.0891
+EC-Earth3,ssp245,MAM,7.0,0.0859
+EC-Earth3,ssp245,MAM,7.5,0.0935
+EC-Earth3,ssp245,MAM,8.0,0.0946
+EC-Earth3,ssp245,MAM,8.5,0.1022
+EC-Earth3,ssp245,MAM,9.0,0.1
+EC-Earth3,ssp245,MAM,9.5,0.075
+EC-Earth3,ssp245,MAM,10.0,0.1022
+EC-Earth3,ssp245,MAM,10.5,0.0891
+EC-Earth3,ssp245,MAM,11.0,0.0837
+EC-Earth3,ssp245,MAM,11.5,0.0772
+EC-Earth3,ssp245,MAM,12.0,0.0652
+EC-Earth3,ssp245,MAM,12.5,0.0609
+EC-Earth3,ssp245,MAM,13.0,0.0576
+EC-Earth3,ssp245,MAM,13.5,0.0467
+EC-Earth3,ssp245,MAM,14.0,0.0641
+EC-Earth3,ssp245,MAM,14.5,0.05
+EC-Earth3,ssp245,MAM,15.0,0.0446
+EC-Earth3,ssp245,MAM,15.5,0.038
+EC-Earth3,ssp245,MAM,16.0,0.025
+EC-Earth3,ssp245,MAM,16.5,0.0228
+EC-Earth3,ssp245,MAM,17.0,0.0228
+EC-Earth3,ssp245,MAM,17.5,0.0207
+EC-Earth3,ssp245,MAM,18.0,0.0065
+EC-Earth3,ssp245,MAM,18.5,0.0174
+EC-Earth3,ssp245,MAM,19.0,0.0098
+EC-Earth3,ssp245,MAM,19.5,0.0033
+EC-Earth3,ssp245,MAM,20.0,0.0087
+EC-Earth3,ssp245,MAM,20.5,0.0054
+EC-Earth3,ssp245,MAM,21.0,0.0033
+EC-Earth3,ssp245,MAM,21.5,0.0033
+EC-Earth3,ssp245,MAM,22.0,0.0043
+EC-Earth3,ssp245,MAM,22.5,0.0011
+EC-Earth3,ssp245,MAM,23.0,0.0011
+EC-Earth3,ssp245,MAM,23.5,0.0022
+EC-Earth3,ssp245,MAM,24.0,0.0011
+EC-Earth3,ssp245,MAM,24.5,0.0011
+EC-Earth3,ssp245,MAM,25.0,0.0
+EC-Earth3,ssp245,MAM,25.5,0.0011
+EC-Earth3,ssp245,MAM,26.0,0.0
+EC-Earth3,ssp245,MAM,26.5,0.0
+EC-Earth3,ssp245,MAM,27.0,0.0
+EC-Earth3,ssp245,MAM,27.5,0.0
+EC-Earth3,ssp245,MAM,28.0,0.0
+EC-Earth3,ssp245,MAM,28.5,0.0
+EC-Earth3,ssp245,MAM,29.0,0.0
+EC-Earth3,ssp245,MAM,29.5,0.0
+EC-Earth3,ssp245,MAM,30.0,0.0
+EC-Earth3,ssp245,MAM,30.5,0.0
+EC-Earth3,ssp245,MAM,31.0,0.0
+EC-Earth3,ssp245,MAM,31.5,0.0
+EC-Earth3,ssp245,MAM,32.0,0.0
+EC-Earth3,ssp245,MAM,32.5,0.0
+EC-Earth3,ssp245,MAM,33.0,0.0
+EC-Earth3,ssp245,MAM,33.5,0.0
+EC-Earth3,ssp245,MAM,34.0,0.0
+EC-Earth3,ssp245,MAM,34.5,0.0
+EC-Earth3,ssp245,MAM,35.0,0.0
+EC-Earth3,ssp245,MAM,35.5,0.0
+EC-Earth3,ssp245,MAM,36.0,0.0
+EC-Earth3,ssp245,MAM,36.5,0.0
+EC-Earth3,ssp245,MAM,37.0,0.0
+EC-Earth3,ssp245,MAM,37.5,0.0
+EC-Earth3,ssp245,MAM,38.0,0.0
+EC-Earth3,ssp245,MAM,38.5,0.0
+EC-Earth3,ssp245,MAM,39.0,0.0
+EC-Earth3,ssp245,MAM,39.5,0.0
+EC-Earth3,ssp245,MAM,40.0,0.0
+EC-Earth3,ssp245,MAM,40.5,0.0
+EC-Earth3,ssp245,MAM,41.0,0.0
+EC-Earth3,ssp245,MAM,41.5,0.0
+EC-Earth3,ssp245,MAM,42.0,0.0
+EC-Earth3,ssp245,MAM,42.5,0.0
+EC-Earth3,ssp245,MAM,43.0,0.0
+EC-Earth3,ssp245,MAM,43.5,0.0
+EC-Earth3,ssp245,MAM,44.0,0.0
+EC-Earth3,ssp245,MAM,44.5,0.0
+EC-Earth3,ssp245,JJA,0.0,0.0
+EC-Earth3,ssp245,JJA,0.5,0.0
+EC-Earth3,ssp245,JJA,1.0,0.0033
+EC-Earth3,ssp245,JJA,1.5,0.0054
+EC-Earth3,ssp245,JJA,2.0,0.0228
+EC-Earth3,ssp245,JJA,2.5,0.0283
+EC-Earth3,ssp245,JJA,3.0,0.0446
+EC-Earth3,ssp245,JJA,3.5,0.0598
+EC-Earth3,ssp245,JJA,4.0,0.0783
+EC-Earth3,ssp245,JJA,4.5,0.0989
+EC-Earth3,ssp245,JJA,5.0,0.0837
+EC-Earth3,ssp245,JJA,5.5,0.0967
+EC-Earth3,ssp245,JJA,6.0,0.1033
+EC-Earth3,ssp245,JJA,6.5,0.0989
+EC-Earth3,ssp245,JJA,7.0,0.1283
+EC-Earth3,ssp245,JJA,7.5,0.113
+EC-Earth3,ssp245,JJA,8.0,0.1239
+EC-Earth3,ssp245,JJA,8.5,0.1087
+EC-Earth3,ssp245,JJA,9.0,0.1011
+EC-Earth3,ssp245,JJA,9.5,0.1054
+EC-Earth3,ssp245,JJA,10.0,0.087
+EC-Earth3,ssp245,JJA,10.5,0.0804
+EC-Earth3,ssp245,JJA,11.0,0.075
+EC-Earth3,ssp245,JJA,11.5,0.0739
+EC-Earth3,ssp245,JJA,12.0,0.0533
+EC-Earth3,ssp245,JJA,12.5,0.0424
+EC-Earth3,ssp245,JJA,13.0,0.0326
+EC-Earth3,ssp245,JJA,13.5,0.038
+EC-Earth3,ssp245,JJA,14.0,0.0217
+EC-Earth3,ssp245,JJA,14.5,0.0185
+EC-Earth3,ssp245,JJA,15.0,0.0141
+EC-Earth3,ssp245,JJA,15.5,0.0228
+EC-Earth3,ssp245,JJA,16.0,0.0076
+EC-Earth3,ssp245,JJA,16.5,0.0087
+EC-Earth3,ssp245,JJA,17.0,0.0054
+EC-Earth3,ssp245,JJA,17.5,0.0011
+EC-Earth3,ssp245,JJA,18.0,0.0054
+EC-Earth3,ssp245,JJA,18.5,0.0022
+EC-Earth3,ssp245,JJA,19.0,0.0011
+EC-Earth3,ssp245,JJA,19.5,0.0033
+EC-Earth3,ssp245,JJA,20.0,0.0011
+EC-Earth3,ssp245,JJA,20.5,0.0
+EC-Earth3,ssp245,JJA,21.0,0.0
+EC-Earth3,ssp245,JJA,21.5,0.0
+EC-Earth3,ssp245,JJA,22.0,0.0
+EC-Earth3,ssp245,JJA,22.5,0.0
+EC-Earth3,ssp245,JJA,23.0,0.0
+EC-Earth3,ssp245,JJA,23.5,0.0
+EC-Earth3,ssp245,JJA,24.0,0.0
+EC-Earth3,ssp245,JJA,24.5,0.0
+EC-Earth3,ssp245,JJA,25.0,0.0
+EC-Earth3,ssp245,JJA,25.5,0.0
+EC-Earth3,ssp245,JJA,26.0,0.0
+EC-Earth3,ssp245,JJA,26.5,0.0
+EC-Earth3,ssp245,JJA,27.0,0.0
+EC-Earth3,ssp245,JJA,27.5,0.0
+EC-Earth3,ssp245,JJA,28.0,0.0
+EC-Earth3,ssp245,JJA,28.5,0.0
+EC-Earth3,ssp245,JJA,29.0,0.0
+EC-Earth3,ssp245,JJA,29.5,0.0
+EC-Earth3,ssp245,JJA,30.0,0.0
+EC-Earth3,ssp245,JJA,30.5,0.0
+EC-Earth3,ssp245,JJA,31.0,0.0
+EC-Earth3,ssp245,JJA,31.5,0.0
+EC-Earth3,ssp245,JJA,32.0,0.0
+EC-Earth3,ssp245,JJA,32.5,0.0
+EC-Earth3,ssp245,JJA,33.0,0.0
+EC-Earth3,ssp245,JJA,33.5,0.0
+EC-Earth3,ssp245,JJA,34.0,0.0
+EC-Earth3,ssp245,JJA,34.5,0.0
+EC-Earth3,ssp245,JJA,35.0,0.0
+EC-Earth3,ssp245,JJA,35.5,0.0
+EC-Earth3,ssp245,JJA,36.0,0.0
+EC-Earth3,ssp245,JJA,36.5,0.0
+EC-Earth3,ssp245,JJA,37.0,0.0
+EC-Earth3,ssp245,JJA,37.5,0.0
+EC-Earth3,ssp245,JJA,38.0,0.0
+EC-Earth3,ssp245,JJA,38.5,0.0
+EC-Earth3,ssp245,JJA,39.0,0.0
+EC-Earth3,ssp245,JJA,39.5,0.0
+EC-Earth3,ssp245,JJA,40.0,0.0
+EC-Earth3,ssp245,JJA,40.5,0.0
+EC-Earth3,ssp245,JJA,41.0,0.0
+EC-Earth3,ssp245,JJA,41.5,0.0
+EC-Earth3,ssp245,JJA,42.0,0.0
+EC-Earth3,ssp245,JJA,42.5,0.0
+EC-Earth3,ssp245,JJA,43.0,0.0
+EC-Earth3,ssp245,JJA,43.5,0.0
+EC-Earth3,ssp245,JJA,44.0,0.0
+EC-Earth3,ssp245,JJA,44.5,0.0
+EC-Earth3,ssp245,SON,0.0,0.0
+EC-Earth3,ssp245,SON,0.5,0.0
+EC-Earth3,ssp245,SON,1.0,0.0
+EC-Earth3,ssp245,SON,1.5,0.0033
+EC-Earth3,ssp245,SON,2.0,0.0055
+EC-Earth3,ssp245,SON,2.5,0.0154
+EC-Earth3,ssp245,SON,3.0,0.0143
+EC-Earth3,ssp245,SON,3.5,0.0264
+EC-Earth3,ssp245,SON,4.0,0.0374
+EC-Earth3,ssp245,SON,4.5,0.0385
+EC-Earth3,ssp245,SON,5.0,0.0473
+EC-Earth3,ssp245,SON,5.5,0.0385
+EC-Earth3,ssp245,SON,6.0,0.0736
+EC-Earth3,ssp245,SON,6.5,0.0626
+EC-Earth3,ssp245,SON,7.0,0.0681
+EC-Earth3,ssp245,SON,7.5,0.0747
+EC-Earth3,ssp245,SON,8.0,0.0945
+EC-Earth3,ssp245,SON,8.5,0.078
+EC-Earth3,ssp245,SON,9.0,0.0824
+EC-Earth3,ssp245,SON,9.5,0.0868
+EC-Earth3,ssp245,SON,10.0,0.078
+EC-Earth3,ssp245,SON,10.5,0.0835
+EC-Earth3,ssp245,SON,11.0,0.0813
+EC-Earth3,ssp245,SON,11.5,0.0835
+EC-Earth3,ssp245,SON,12.0,0.0813
+EC-Earth3,ssp245,SON,12.5,0.067
+EC-Earth3,ssp245,SON,13.0,0.0703
+EC-Earth3,ssp245,SON,13.5,0.0648
+EC-Earth3,ssp245,SON,14.0,0.0692
+EC-Earth3,ssp245,SON,14.5,0.0615
+EC-Earth3,ssp245,SON,15.0,0.0451
+EC-Earth3,ssp245,SON,15.5,0.0484
+EC-Earth3,ssp245,SON,16.0,0.0505
+EC-Earth3,ssp245,SON,16.5,0.0385
+EC-Earth3,ssp245,SON,17.0,0.0286
+EC-Earth3,ssp245,SON,17.5,0.0407
+EC-Earth3,ssp245,SON,18.0,0.0286
+EC-Earth3,ssp245,SON,18.5,0.0165
+EC-Earth3,ssp245,SON,19.0,0.0176
+EC-Earth3,ssp245,SON,19.5,0.022
+EC-Earth3,ssp245,SON,20.0,0.0143
+EC-Earth3,ssp245,SON,20.5,0.0143
+EC-Earth3,ssp245,SON,21.0,0.0088
+EC-Earth3,ssp245,SON,21.5,0.0099
+EC-Earth3,ssp245,SON,22.0,0.0099
+EC-Earth3,ssp245,SON,22.5,0.0011
+EC-Earth3,ssp245,SON,23.0,0.0033
+EC-Earth3,ssp245,SON,23.5,0.0022
+EC-Earth3,ssp245,SON,24.0,0.0022
+EC-Earth3,ssp245,SON,24.5,0.0011
+EC-Earth3,ssp245,SON,25.0,0.0011
+EC-Earth3,ssp245,SON,25.5,0.0011
+EC-Earth3,ssp245,SON,26.0,0.0022
+EC-Earth3,ssp245,SON,26.5,0.0011
+EC-Earth3,ssp245,SON,27.0,0.0011
+EC-Earth3,ssp245,SON,27.5,0.0
+EC-Earth3,ssp245,SON,28.0,0.0011
+EC-Earth3,ssp245,SON,28.5,0.0
+EC-Earth3,ssp245,SON,29.0,0.0011
+EC-Earth3,ssp245,SON,29.5,0.0
+EC-Earth3,ssp245,SON,30.0,0.0
+EC-Earth3,ssp245,SON,30.5,0.0
+EC-Earth3,ssp245,SON,31.0,0.0
+EC-Earth3,ssp245,SON,31.5,0.0
+EC-Earth3,ssp245,SON,32.0,0.0
+EC-Earth3,ssp245,SON,32.5,0.0
+EC-Earth3,ssp245,SON,33.0,0.0
+EC-Earth3,ssp245,SON,33.5,0.0
+EC-Earth3,ssp245,SON,34.0,0.0
+EC-Earth3,ssp245,SON,34.5,0.0
+EC-Earth3,ssp245,SON,35.0,0.0
+EC-Earth3,ssp245,SON,35.5,0.0
+EC-Earth3,ssp245,SON,36.0,0.0
+EC-Earth3,ssp245,SON,36.5,0.0
+EC-Earth3,ssp245,SON,37.0,0.0
+EC-Earth3,ssp245,SON,37.5,0.0
+EC-Earth3,ssp245,SON,38.0,0.0
+EC-Earth3,ssp245,SON,38.5,0.0
+EC-Earth3,ssp245,SON,39.0,0.0
+EC-Earth3,ssp245,SON,39.5,0.0
+EC-Earth3,ssp245,SON,40.0,0.0
+EC-Earth3,ssp245,SON,40.5,0.0
+EC-Earth3,ssp245,SON,41.0,0.0
+EC-Earth3,ssp245,SON,41.5,0.0
+EC-Earth3,ssp245,SON,42.0,0.0
+EC-Earth3,ssp245,SON,42.5,0.0
+EC-Earth3,ssp245,SON,43.0,0.0
+EC-Earth3,ssp245,SON,43.5,0.0
+EC-Earth3,ssp245,SON,44.0,0.0
+EC-Earth3,ssp245,SON,44.5,0.0
+MPI-ESM1-2-HR,historical,Annual,0.0,0.0
+MPI-ESM1-2-HR,historical,Annual,0.5,0.0003
+MPI-ESM1-2-HR,historical,Annual,1.0,0.0008
+MPI-ESM1-2-HR,historical,Annual,1.5,0.0063
+MPI-ESM1-2-HR,historical,Annual,2.0,0.0159
+MPI-ESM1-2-HR,historical,Annual,2.5,0.0205
+MPI-ESM1-2-HR,historical,Annual,3.0,0.0279
+MPI-ESM1-2-HR,historical,Annual,3.5,0.035
+MPI-ESM1-2-HR,historical,Annual,4.0,0.0438
+MPI-ESM1-2-HR,historical,Annual,4.5,0.0496
+MPI-ESM1-2-HR,historical,Annual,5.0,0.0698
+MPI-ESM1-2-HR,historical,Annual,5.5,0.0605
+MPI-ESM1-2-HR,historical,Annual,6.0,0.0717
+MPI-ESM1-2-HR,historical,Annual,6.5,0.0797
+MPI-ESM1-2-HR,historical,Annual,7.0,0.0742
+MPI-ESM1-2-HR,historical,Annual,7.5,0.0854
+MPI-ESM1-2-HR,historical,Annual,8.0,0.0794
+MPI-ESM1-2-HR,historical,Annual,8.5,0.086
+MPI-ESM1-2-HR,historical,Annual,9.0,0.0778
+MPI-ESM1-2-HR,historical,Annual,9.5,0.0789
+MPI-ESM1-2-HR,historical,Annual,10.0,0.072
+MPI-ESM1-2-HR,historical,Annual,10.5,0.0767
+MPI-ESM1-2-HR,historical,Annual,11.0,0.0769
+MPI-ESM1-2-HR,historical,Annual,11.5,0.0723
+MPI-ESM1-2-HR,historical,Annual,12.0,0.0747
+MPI-ESM1-2-HR,historical,Annual,12.5,0.06
+MPI-ESM1-2-HR,historical,Annual,13.0,0.0608
+MPI-ESM1-2-HR,historical,Annual,13.5,0.0575
+MPI-ESM1-2-HR,historical,Annual,14.0,0.0526
+MPI-ESM1-2-HR,historical,Annual,14.5,0.0537
+MPI-ESM1-2-HR,historical,Annual,15.0,0.0422
+MPI-ESM1-2-HR,historical,Annual,15.5,0.046
+MPI-ESM1-2-HR,historical,Annual,16.0,0.0433
+MPI-ESM1-2-HR,historical,Annual,16.5,0.0342
+MPI-ESM1-2-HR,historical,Annual,17.0,0.0268
+MPI-ESM1-2-HR,historical,Annual,17.5,0.0298
+MPI-ESM1-2-HR,historical,Annual,18.0,0.0244
+MPI-ESM1-2-HR,historical,Annual,18.5,0.0235
+MPI-ESM1-2-HR,historical,Annual,19.0,0.0205
+MPI-ESM1-2-HR,historical,Annual,19.5,0.0151
+MPI-ESM1-2-HR,historical,Annual,20.0,0.017
+MPI-ESM1-2-HR,historical,Annual,20.5,0.0118
+MPI-ESM1-2-HR,historical,Annual,21.0,0.0093
+MPI-ESM1-2-HR,historical,Annual,21.5,0.0099
+MPI-ESM1-2-HR,historical,Annual,22.0,0.0052
+MPI-ESM1-2-HR,historical,Annual,22.5,0.003
+MPI-ESM1-2-HR,historical,Annual,23.0,0.0038
+MPI-ESM1-2-HR,historical,Annual,23.5,0.0038
+MPI-ESM1-2-HR,historical,Annual,24.0,0.0019
+MPI-ESM1-2-HR,historical,Annual,24.5,0.003
+MPI-ESM1-2-HR,historical,Annual,25.0,0.0016
+MPI-ESM1-2-HR,historical,Annual,25.5,0.0014
+MPI-ESM1-2-HR,historical,Annual,26.0,0.0005
+MPI-ESM1-2-HR,historical,Annual,26.5,0.0
+MPI-ESM1-2-HR,historical,Annual,27.0,0.0003
+MPI-ESM1-2-HR,historical,Annual,27.5,0.0008
+MPI-ESM1-2-HR,historical,Annual,28.0,0.0
+MPI-ESM1-2-HR,historical,Annual,28.5,0.0003
+MPI-ESM1-2-HR,historical,Annual,29.0,0.0
+MPI-ESM1-2-HR,historical,Annual,29.5,0.0
+MPI-ESM1-2-HR,historical,Annual,30.0,0.0
+MPI-ESM1-2-HR,historical,Annual,30.5,0.0
+MPI-ESM1-2-HR,historical,Annual,31.0,0.0
+MPI-ESM1-2-HR,historical,Annual,31.5,0.0
+MPI-ESM1-2-HR,historical,Annual,32.0,0.0
+MPI-ESM1-2-HR,historical,Annual,32.5,0.0
+MPI-ESM1-2-HR,historical,Annual,33.0,0.0
+MPI-ESM1-2-HR,historical,Annual,33.5,0.0
+MPI-ESM1-2-HR,historical,Annual,34.0,0.0
+MPI-ESM1-2-HR,historical,Annual,34.5,0.0
+MPI-ESM1-2-HR,historical,Annual,35.0,0.0
+MPI-ESM1-2-HR,historical,Annual,35.5,0.0
+MPI-ESM1-2-HR,historical,Annual,36.0,0.0
+MPI-ESM1-2-HR,historical,Annual,36.5,0.0
+MPI-ESM1-2-HR,historical,Annual,37.0,0.0
+MPI-ESM1-2-HR,historical,Annual,37.5,0.0
+MPI-ESM1-2-HR,historical,Annual,38.0,0.0
+MPI-ESM1-2-HR,historical,Annual,38.5,0.0
+MPI-ESM1-2-HR,historical,Annual,39.0,0.0
+MPI-ESM1-2-HR,historical,Annual,39.5,0.0
+MPI-ESM1-2-HR,historical,Annual,40.0,0.0
+MPI-ESM1-2-HR,historical,Annual,40.5,0.0
+MPI-ESM1-2-HR,historical,Annual,41.0,0.0
+MPI-ESM1-2-HR,historical,Annual,41.5,0.0
+MPI-ESM1-2-HR,historical,Annual,42.0,0.0
+MPI-ESM1-2-HR,historical,Annual,42.5,0.0
+MPI-ESM1-2-HR,historical,Annual,43.0,0.0
+MPI-ESM1-2-HR,historical,Annual,43.5,0.0
+MPI-ESM1-2-HR,historical,Annual,44.0,0.0
+MPI-ESM1-2-HR,historical,Annual,44.5,0.0
+MPI-ESM1-2-HR,historical,DJF,0.0,0.0
+MPI-ESM1-2-HR,historical,DJF,0.5,0.0
+MPI-ESM1-2-HR,historical,DJF,1.0,0.0
+MPI-ESM1-2-HR,historical,DJF,1.5,0.0011
+MPI-ESM1-2-HR,historical,DJF,2.0,0.0011
+MPI-ESM1-2-HR,historical,DJF,2.5,0.0044
+MPI-ESM1-2-HR,historical,DJF,3.0,0.0111
+MPI-ESM1-2-HR,historical,DJF,3.5,0.0122
+MPI-ESM1-2-HR,historical,DJF,4.0,0.0133
+MPI-ESM1-2-HR,historical,DJF,4.5,0.0266
+MPI-ESM1-2-HR,historical,DJF,5.0,0.0255
+MPI-ESM1-2-HR,historical,DJF,5.5,0.0199
+MPI-ESM1-2-HR,historical,DJF,6.0,0.0377
+MPI-ESM1-2-HR,historical,DJF,6.5,0.0454
+MPI-ESM1-2-HR,historical,DJF,7.0,0.031
+MPI-ESM1-2-HR,historical,DJF,7.5,0.0432
+MPI-ESM1-2-HR,historical,DJF,8.0,0.062
+MPI-ESM1-2-HR,historical,DJF,8.5,0.0643
+MPI-ESM1-2-HR,historical,DJF,9.0,0.0476
+MPI-ESM1-2-HR,historical,DJF,9.5,0.0565
+MPI-ESM1-2-HR,historical,DJF,10.0,0.0632
+MPI-ESM1-2-HR,historical,DJF,10.5,0.0787
+MPI-ESM1-2-HR,historical,DJF,11.0,0.0598
+MPI-ESM1-2-HR,historical,DJF,11.5,0.0798
+MPI-ESM1-2-HR,historical,DJF,12.0,0.0875
+MPI-ESM1-2-HR,historical,DJF,12.5,0.0698
+MPI-ESM1-2-HR,historical,DJF,13.0,0.0742
+MPI-ESM1-2-HR,historical,DJF,13.5,0.0632
+MPI-ESM1-2-HR,historical,DJF,14.0,0.0753
+MPI-ESM1-2-HR,historical,DJF,14.5,0.0742
+MPI-ESM1-2-HR,historical,DJF,15.0,0.0676
+MPI-ESM1-2-HR,historical,DJF,15.5,0.0698
+MPI-ESM1-2-HR,historical,DJF,16.0,0.0787
+MPI-ESM1-2-HR,historical,DJF,16.5,0.0587
+MPI-ESM1-2-HR,historical,DJF,17.0,0.0587
+MPI-ESM1-2-HR,historical,DJF,17.5,0.0665
+MPI-ESM1-2-HR,historical,DJF,18.0,0.0443
+MPI-ESM1-2-HR,historical,DJF,18.5,0.0576
+MPI-ESM1-2-HR,historical,DJF,19.0,0.0499
+MPI-ESM1-2-HR,historical,DJF,19.5,0.0321
+MPI-ESM1-2-HR,historical,DJF,20.0,0.0476
+MPI-ESM1-2-HR,historical,DJF,20.5,0.0277
+MPI-ESM1-2-HR,historical,DJF,21.0,0.0222
+MPI-ESM1-2-HR,historical,DJF,21.5,0.0222
+MPI-ESM1-2-HR,historical,DJF,22.0,0.0122
+MPI-ESM1-2-HR,historical,DJF,22.5,0.0055
+MPI-ESM1-2-HR,historical,DJF,23.0,0.0078
+MPI-ESM1-2-HR,historical,DJF,23.5,0.0122
+MPI-ESM1-2-HR,historical,DJF,24.0,0.0055
+MPI-ESM1-2-HR,historical,DJF,24.5,0.0089
+MPI-ESM1-2-HR,historical,DJF,25.0,0.0044
+MPI-ESM1-2-HR,historical,DJF,25.5,0.0044
+MPI-ESM1-2-HR,historical,DJF,26.0,0.0011
+MPI-ESM1-2-HR,historical,DJF,26.5,0.0
+MPI-ESM1-2-HR,historical,DJF,27.0,0.0011
+MPI-ESM1-2-HR,historical,DJF,27.5,0.0033
+MPI-ESM1-2-HR,historical,DJF,28.0,0.0
+MPI-ESM1-2-HR,historical,DJF,28.5,0.0011
+MPI-ESM1-2-HR,historical,DJF,29.0,0.0
+MPI-ESM1-2-HR,historical,DJF,29.5,0.0
+MPI-ESM1-2-HR,historical,DJF,30.0,0.0
+MPI-ESM1-2-HR,historical,DJF,30.5,0.0
+MPI-ESM1-2-HR,historical,DJF,31.0,0.0
+MPI-ESM1-2-HR,historical,DJF,31.5,0.0
+MPI-ESM1-2-HR,historical,DJF,32.0,0.0
+MPI-ESM1-2-HR,historical,DJF,32.5,0.0
+MPI-ESM1-2-HR,historical,DJF,33.0,0.0
+MPI-ESM1-2-HR,historical,DJF,33.5,0.0
+MPI-ESM1-2-HR,historical,DJF,34.0,0.0
+MPI-ESM1-2-HR,historical,DJF,34.5,0.0
+MPI-ESM1-2-HR,historical,DJF,35.0,0.0
+MPI-ESM1-2-HR,historical,DJF,35.5,0.0
+MPI-ESM1-2-HR,historical,DJF,36.0,0.0
+MPI-ESM1-2-HR,historical,DJF,36.5,0.0
+MPI-ESM1-2-HR,historical,DJF,37.0,0.0
+MPI-ESM1-2-HR,historical,DJF,37.5,0.0
+MPI-ESM1-2-HR,historical,DJF,38.0,0.0
+MPI-ESM1-2-HR,historical,DJF,38.5,0.0
+MPI-ESM1-2-HR,historical,DJF,39.0,0.0
+MPI-ESM1-2-HR,historical,DJF,39.5,0.0
+MPI-ESM1-2-HR,historical,DJF,40.0,0.0
+MPI-ESM1-2-HR,historical,DJF,40.5,0.0
+MPI-ESM1-2-HR,historical,DJF,41.0,0.0
+MPI-ESM1-2-HR,historical,DJF,41.5,0.0
+MPI-ESM1-2-HR,historical,DJF,42.0,0.0
+MPI-ESM1-2-HR,historical,DJF,42.5,0.0
+MPI-ESM1-2-HR,historical,DJF,43.0,0.0
+MPI-ESM1-2-HR,historical,DJF,43.5,0.0
+MPI-ESM1-2-HR,historical,DJF,44.0,0.0
+MPI-ESM1-2-HR,historical,DJF,44.5,0.0
+MPI-ESM1-2-HR,historical,MAM,0.0,0.0
+MPI-ESM1-2-HR,historical,MAM,0.5,0.0
+MPI-ESM1-2-HR,historical,MAM,1.0,0.0011
+MPI-ESM1-2-HR,historical,MAM,1.5,0.0087
+MPI-ESM1-2-HR,historical,MAM,2.0,0.0109
+MPI-ESM1-2-HR,historical,MAM,2.5,0.0217
+MPI-ESM1-2-HR,historical,MAM,3.0,0.0272
+MPI-ESM1-2-HR,historical,MAM,3.5,0.0304
+MPI-ESM1-2-HR,historical,MAM,4.0,0.0467
+MPI-ESM1-2-HR,historical,MAM,4.5,0.05
+MPI-ESM1-2-HR,historical,MAM,5.0,0.0793
+MPI-ESM1-2-HR,historical,MAM,5.5,0.0685
+MPI-ESM1-2-HR,historical,MAM,6.0,0.0924
+MPI-ESM1-2-HR,historical,MAM,6.5,0.0815
+MPI-ESM1-2-HR,historical,MAM,7.0,0.0848
+MPI-ESM1-2-HR,historical,MAM,7.5,0.1011
+MPI-ESM1-2-HR,historical,MAM,8.0,0.088
+MPI-ESM1-2-HR,historical,MAM,8.5,0.088
+MPI-ESM1-2-HR,historical,MAM,9.0,0.0989
+MPI-ESM1-2-HR,historical,MAM,9.5,0.0967
+MPI-ESM1-2-HR,historical,MAM,10.0,0.0913
+MPI-ESM1-2-HR,historical,MAM,10.5,0.0924
+MPI-ESM1-2-HR,historical,MAM,11.0,0.0815
+MPI-ESM1-2-HR,historical,MAM,11.5,0.0739
+MPI-ESM1-2-HR,historical,MAM,12.0,0.088
+MPI-ESM1-2-HR,historical,MAM,12.5,0.0565
+MPI-ESM1-2-HR,historical,MAM,13.0,0.0522
+MPI-ESM1-2-HR,historical,MAM,13.5,0.0641
+MPI-ESM1-2-HR,historical,MAM,14.0,0.05
+MPI-ESM1-2-HR,historical,MAM,14.5,0.0543
+MPI-ESM1-2-HR,historical,MAM,15.0,0.0272
+MPI-ESM1-2-HR,historical,MAM,15.5,0.038
+MPI-ESM1-2-HR,historical,MAM,16.0,0.0315
+MPI-ESM1-2-HR,historical,MAM,16.5,0.0261
+MPI-ESM1-2-HR,historical,MAM,17.0,0.0163
+MPI-ESM1-2-HR,historical,MAM,17.5,0.0152
+MPI-ESM1-2-HR,historical,MAM,18.0,0.012
+MPI-ESM1-2-HR,historical,MAM,18.5,0.013
+MPI-ESM1-2-HR,historical,MAM,19.0,0.0109
+MPI-ESM1-2-HR,historical,MAM,19.5,0.0054
+MPI-ESM1-2-HR,historical,MAM,20.0,0.0043
+MPI-ESM1-2-HR,historical,MAM,20.5,0.0022
+MPI-ESM1-2-HR,historical,MAM,21.0,0.0043
+MPI-ESM1-2-HR,historical,MAM,21.5,0.0043
+MPI-ESM1-2-HR,historical,MAM,22.0,0.0033
+MPI-ESM1-2-HR,historical,MAM,22.5,0.0022
+MPI-ESM1-2-HR,historical,MAM,23.0,0.0022
+MPI-ESM1-2-HR,historical,MAM,23.5,0.0011
+MPI-ESM1-2-HR,historical,MAM,24.0,0.0
+MPI-ESM1-2-HR,historical,MAM,24.5,0.0
+MPI-ESM1-2-HR,historical,MAM,25.0,0.0
+MPI-ESM1-2-HR,historical,MAM,25.5,0.0
+MPI-ESM1-2-HR,historical,MAM,26.0,0.0
+MPI-ESM1-2-HR,historical,MAM,26.5,0.0
+MPI-ESM1-2-HR,historical,MAM,27.0,0.0
+MPI-ESM1-2-HR,historical,MAM,27.5,0.0
+MPI-ESM1-2-HR,historical,MAM,28.0,0.0
+MPI-ESM1-2-HR,historical,MAM,28.5,0.0
+MPI-ESM1-2-HR,historical,MAM,29.0,0.0
+MPI-ESM1-2-HR,historical,MAM,29.5,0.0
+MPI-ESM1-2-HR,historical,MAM,30.0,0.0
+MPI-ESM1-2-HR,historical,MAM,30.5,0.0
+MPI-ESM1-2-HR,historical,MAM,31.0,0.0
+MPI-ESM1-2-HR,historical,MAM,31.5,0.0
+MPI-ESM1-2-HR,historical,MAM,32.0,0.0
+MPI-ESM1-2-HR,historical,MAM,32.5,0.0
+MPI-ESM1-2-HR,historical,MAM,33.0,0.0
+MPI-ESM1-2-HR,historical,MAM,33.5,0.0
+MPI-ESM1-2-HR,historical,MAM,34.0,0.0
+MPI-ESM1-2-HR,historical,MAM,34.5,0.0
+MPI-ESM1-2-HR,historical,MAM,35.0,0.0
+MPI-ESM1-2-HR,historical,MAM,35.5,0.0
+MPI-ESM1-2-HR,historical,MAM,36.0,0.0
+MPI-ESM1-2-HR,historical,MAM,36.5,0.0
+MPI-ESM1-2-HR,historical,MAM,37.0,0.0
+MPI-ESM1-2-HR,historical,MAM,37.5,0.0
+MPI-ESM1-2-HR,historical,MAM,38.0,0.0
+MPI-ESM1-2-HR,historical,MAM,38.5,0.0
+MPI-ESM1-2-HR,historical,MAM,39.0,0.0
+MPI-ESM1-2-HR,historical,MAM,39.5,0.0
+MPI-ESM1-2-HR,historical,MAM,40.0,0.0
+MPI-ESM1-2-HR,historical,MAM,40.5,0.0
+MPI-ESM1-2-HR,historical,MAM,41.0,0.0
+MPI-ESM1-2-HR,historical,MAM,41.5,0.0
+MPI-ESM1-2-HR,historical,MAM,42.0,0.0
+MPI-ESM1-2-HR,historical,MAM,42.5,0.0
+MPI-ESM1-2-HR,historical,MAM,43.0,0.0
+MPI-ESM1-2-HR,historical,MAM,43.5,0.0
+MPI-ESM1-2-HR,historical,MAM,44.0,0.0
+MPI-ESM1-2-HR,historical,MAM,44.5,0.0
+MPI-ESM1-2-HR,historical,JJA,0.0,0.0
+MPI-ESM1-2-HR,historical,JJA,0.5,0.0
+MPI-ESM1-2-HR,historical,JJA,1.0,0.0011
+MPI-ESM1-2-HR,historical,JJA,1.5,0.013
+MPI-ESM1-2-HR,historical,JJA,2.0,0.0413
+MPI-ESM1-2-HR,historical,JJA,2.5,0.0413
+MPI-ESM1-2-HR,historical,JJA,3.0,0.0565
+MPI-ESM1-2-HR,historical,JJA,3.5,0.075
+MPI-ESM1-2-HR,historical,JJA,4.0,0.0848
+MPI-ESM1-2-HR,historical,JJA,4.5,0.0859
+MPI-ESM1-2-HR,historical,JJA,5.0,0.125
+MPI-ESM1-2-HR,historical,JJA,5.5,0.1174
+MPI-ESM1-2-HR,historical,JJA,6.0,0.1087
+MPI-ESM1-2-HR,historical,JJA,6.5,0.1272
+MPI-ESM1-2-HR,historical,JJA,7.0,0.1196
+MPI-ESM1-2-HR,historical,JJA,7.5,0.1152
+MPI-ESM1-2-HR,historical,JJA,8.0,0.0924
+MPI-ESM1-2-HR,historical,JJA,8.5,0.1043
+MPI-ESM1-2-HR,historical,JJA,9.0,0.0815
+MPI-ESM1-2-HR,historical,JJA,9.5,0.0859
+MPI-ESM1-2-HR,historical,JJA,10.0,0.0717
+MPI-ESM1-2-HR,historical,JJA,10.5,0.0696
+MPI-ESM1-2-HR,historical,JJA,11.0,0.0674
+MPI-ESM1-2-HR,historical,JJA,11.5,0.0533
+MPI-ESM1-2-HR,historical,JJA,12.0,0.0457
+MPI-ESM1-2-HR,historical,JJA,12.5,0.0424
+MPI-ESM1-2-HR,historical,JJA,13.0,0.038
+MPI-ESM1-2-HR,historical,JJA,13.5,0.0315
+MPI-ESM1-2-HR,historical,JJA,14.0,0.0228
+MPI-ESM1-2-HR,historical,JJA,14.5,0.013
+MPI-ESM1-2-HR,historical,JJA,15.0,0.013
+MPI-ESM1-2-HR,historical,JJA,15.5,0.012
+MPI-ESM1-2-HR,historical,JJA,16.0,0.0109
+MPI-ESM1-2-HR,historical,JJA,16.5,0.0065
+MPI-ESM1-2-HR,historical,JJA,17.0,0.0043
+MPI-ESM1-2-HR,historical,JJA,17.5,0.0033
+MPI-ESM1-2-HR,historical,JJA,18.0,0.0054
+MPI-ESM1-2-HR,historical,JJA,18.5,0.0022
+MPI-ESM1-2-HR,historical,JJA,19.0,0.0011
+MPI-ESM1-2-HR,historical,JJA,19.5,0.0043
+MPI-ESM1-2-HR,historical,JJA,20.0,0.0022
+MPI-ESM1-2-HR,historical,JJA,20.5,0.0022
+MPI-ESM1-2-HR,historical,JJA,21.0,0.0
+MPI-ESM1-2-HR,historical,JJA,21.5,0.0
+MPI-ESM1-2-HR,historical,JJA,22.0,0.0
+MPI-ESM1-2-HR,historical,JJA,22.5,0.0
+MPI-ESM1-2-HR,historical,JJA,23.0,0.0
+MPI-ESM1-2-HR,historical,JJA,23.5,0.0
+MPI-ESM1-2-HR,historical,JJA,24.0,0.0
+MPI-ESM1-2-HR,historical,JJA,24.5,0.0011
+MPI-ESM1-2-HR,historical,JJA,25.0,0.0
+MPI-ESM1-2-HR,historical,JJA,25.5,0.0
+MPI-ESM1-2-HR,historical,JJA,26.0,0.0
+MPI-ESM1-2-HR,historical,JJA,26.5,0.0
+MPI-ESM1-2-HR,historical,JJA,27.0,0.0
+MPI-ESM1-2-HR,historical,JJA,27.5,0.0
+MPI-ESM1-2-HR,historical,JJA,28.0,0.0
+MPI-ESM1-2-HR,historical,JJA,28.5,0.0
+MPI-ESM1-2-HR,historical,JJA,29.0,0.0
+MPI-ESM1-2-HR,historical,JJA,29.5,0.0
+MPI-ESM1-2-HR,historical,JJA,30.0,0.0
+MPI-ESM1-2-HR,historical,JJA,30.5,0.0
+MPI-ESM1-2-HR,historical,JJA,31.0,0.0
+MPI-ESM1-2-HR,historical,JJA,31.5,0.0
+MPI-ESM1-2-HR,historical,JJA,32.0,0.0
+MPI-ESM1-2-HR,historical,JJA,32.5,0.0
+MPI-ESM1-2-HR,historical,JJA,33.0,0.0
+MPI-ESM1-2-HR,historical,JJA,33.5,0.0
+MPI-ESM1-2-HR,historical,JJA,34.0,0.0
+MPI-ESM1-2-HR,historical,JJA,34.5,0.0
+MPI-ESM1-2-HR,historical,JJA,35.0,0.0
+MPI-ESM1-2-HR,historical,JJA,35.5,0.0
+MPI-ESM1-2-HR,historical,JJA,36.0,0.0
+MPI-ESM1-2-HR,historical,JJA,36.5,0.0
+MPI-ESM1-2-HR,historical,JJA,37.0,0.0
+MPI-ESM1-2-HR,historical,JJA,37.5,0.0
+MPI-ESM1-2-HR,historical,JJA,38.0,0.0
+MPI-ESM1-2-HR,historical,JJA,38.5,0.0
+MPI-ESM1-2-HR,historical,JJA,39.0,0.0
+MPI-ESM1-2-HR,historical,JJA,39.5,0.0
+MPI-ESM1-2-HR,historical,JJA,40.0,0.0
+MPI-ESM1-2-HR,historical,JJA,40.5,0.0
+MPI-ESM1-2-HR,historical,JJA,41.0,0.0
+MPI-ESM1-2-HR,historical,JJA,41.5,0.0
+MPI-ESM1-2-HR,historical,JJA,42.0,0.0
+MPI-ESM1-2-HR,historical,JJA,42.5,0.0
+MPI-ESM1-2-HR,historical,JJA,43.0,0.0
+MPI-ESM1-2-HR,historical,JJA,43.5,0.0
+MPI-ESM1-2-HR,historical,JJA,44.0,0.0
+MPI-ESM1-2-HR,historical,JJA,44.5,0.0
+MPI-ESM1-2-HR,historical,SON,0.0,0.0
+MPI-ESM1-2-HR,historical,SON,0.5,0.0011
+MPI-ESM1-2-HR,historical,SON,1.0,0.0011
+MPI-ESM1-2-HR,historical,SON,1.5,0.0022
+MPI-ESM1-2-HR,historical,SON,2.0,0.0099
+MPI-ESM1-2-HR,historical,SON,2.5,0.0143
+MPI-ESM1-2-HR,historical,SON,3.0,0.0165
+MPI-ESM1-2-HR,historical,SON,3.5,0.022
+MPI-ESM1-2-HR,historical,SON,4.0,0.0297
+MPI-ESM1-2-HR,historical,SON,4.5,0.0352
+MPI-ESM1-2-HR,historical,SON,5.0,0.0484
+MPI-ESM1-2-HR,historical,SON,5.5,0.0352
+MPI-ESM1-2-HR,historical,SON,6.0,0.0473
+MPI-ESM1-2-HR,historical,SON,6.5,0.0637
+MPI-ESM1-2-HR,historical,SON,7.0,0.0604
+MPI-ESM1-2-HR,historical,SON,7.5,0.0813
+MPI-ESM1-2-HR,historical,SON,8.0,0.0747
+MPI-ESM1-2-HR,historical,SON,8.5,0.0868
+MPI-ESM1-2-HR,historical,SON,9.0,0.0824
+MPI-ESM1-2-HR,historical,SON,9.5,0.0758
+MPI-ESM1-2-HR,historical,SON,10.0,0.0615
+MPI-ESM1-2-HR,historical,SON,10.5,0.0659
+MPI-ESM1-2-HR,historical,SON,11.0,0.0989
+MPI-ESM1-2-HR,historical,SON,11.5,0.0824
+MPI-ESM1-2-HR,historical,SON,12.0,0.078
+MPI-ESM1-2-HR,historical,SON,12.5,0.0714
+MPI-ESM1-2-HR,historical,SON,13.0,0.0791
+MPI-ESM1-2-HR,historical,SON,13.5,0.0714
+MPI-ESM1-2-HR,historical,SON,14.0,0.0626
+MPI-ESM1-2-HR,historical,SON,14.5,0.0736
+MPI-ESM1-2-HR,historical,SON,15.0,0.0615
+MPI-ESM1-2-HR,historical,SON,15.5,0.0648
+MPI-ESM1-2-HR,historical,SON,16.0,0.0527
+MPI-ESM1-2-HR,historical,SON,16.5,0.0462
+MPI-ESM1-2-HR,historical,SON,17.0,0.0286
+MPI-ESM1-2-HR,historical,SON,17.5,0.0352
+MPI-ESM1-2-HR,historical,SON,18.0,0.0363
+MPI-ESM1-2-HR,historical,SON,18.5,0.022
+MPI-ESM1-2-HR,historical,SON,19.0,0.0209
+MPI-ESM1-2-HR,historical,SON,19.5,0.0187
+MPI-ESM1-2-HR,historical,SON,20.0,0.0143
+MPI-ESM1-2-HR,historical,SON,20.5,0.0154
+MPI-ESM1-2-HR,historical,SON,21.0,0.011
+MPI-ESM1-2-HR,historical,SON,21.5,0.0132
+MPI-ESM1-2-HR,historical,SON,22.0,0.0055
+MPI-ESM1-2-HR,historical,SON,22.5,0.0044
+MPI-ESM1-2-HR,historical,SON,23.0,0.0055
+MPI-ESM1-2-HR,historical,SON,23.5,0.0022
+MPI-ESM1-2-HR,historical,SON,24.0,0.0022
+MPI-ESM1-2-HR,historical,SON,24.5,0.0022
+MPI-ESM1-2-HR,historical,SON,25.0,0.0022
+MPI-ESM1-2-HR,historical,SON,25.5,0.0011
+MPI-ESM1-2-HR,historical,SON,26.0,0.0011
+MPI-ESM1-2-HR,historical,SON,26.5,0.0
+MPI-ESM1-2-HR,historical,SON,27.0,0.0
+MPI-ESM1-2-HR,historical,SON,27.5,0.0
+MPI-ESM1-2-HR,historical,SON,28.0,0.0
+MPI-ESM1-2-HR,historical,SON,28.5,0.0
+MPI-ESM1-2-HR,historical,SON,29.0,0.0
+MPI-ESM1-2-HR,historical,SON,29.5,0.0
+MPI-ESM1-2-HR,historical,SON,30.0,0.0
+MPI-ESM1-2-HR,historical,SON,30.5,0.0
+MPI-ESM1-2-HR,historical,SON,31.0,0.0
+MPI-ESM1-2-HR,historical,SON,31.5,0.0
+MPI-ESM1-2-HR,historical,SON,32.0,0.0
+MPI-ESM1-2-HR,historical,SON,32.5,0.0
+MPI-ESM1-2-HR,historical,SON,33.0,0.0
+MPI-ESM1-2-HR,historical,SON,33.5,0.0
+MPI-ESM1-2-HR,historical,SON,34.0,0.0
+MPI-ESM1-2-HR,historical,SON,34.5,0.0
+MPI-ESM1-2-HR,historical,SON,35.0,0.0
+MPI-ESM1-2-HR,historical,SON,35.5,0.0
+MPI-ESM1-2-HR,historical,SON,36.0,0.0
+MPI-ESM1-2-HR,historical,SON,36.5,0.0
+MPI-ESM1-2-HR,historical,SON,37.0,0.0
+MPI-ESM1-2-HR,historical,SON,37.5,0.0
+MPI-ESM1-2-HR,historical,SON,38.0,0.0
+MPI-ESM1-2-HR,historical,SON,38.5,0.0
+MPI-ESM1-2-HR,historical,SON,39.0,0.0
+MPI-ESM1-2-HR,historical,SON,39.5,0.0
+MPI-ESM1-2-HR,historical,SON,40.0,0.0
+MPI-ESM1-2-HR,historical,SON,40.5,0.0
+MPI-ESM1-2-HR,historical,SON,41.0,0.0
+MPI-ESM1-2-HR,historical,SON,41.5,0.0
+MPI-ESM1-2-HR,historical,SON,42.0,0.0
+MPI-ESM1-2-HR,historical,SON,42.5,0.0
+MPI-ESM1-2-HR,historical,SON,43.0,0.0
+MPI-ESM1-2-HR,historical,SON,43.5,0.0
+MPI-ESM1-2-HR,historical,SON,44.0,0.0
+MPI-ESM1-2-HR,historical,SON,44.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,0.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,0.5,0.0003
+MPI-ESM1-2-HR,ssp245,Annual,1.0,0.0011
+MPI-ESM1-2-HR,ssp245,Annual,1.5,0.006
+MPI-ESM1-2-HR,ssp245,Annual,2.0,0.009
+MPI-ESM1-2-HR,ssp245,Annual,2.5,0.0172
+MPI-ESM1-2-HR,ssp245,Annual,3.0,0.0252
+MPI-ESM1-2-HR,ssp245,Annual,3.5,0.0422
+MPI-ESM1-2-HR,ssp245,Annual,4.0,0.0496
+MPI-ESM1-2-HR,ssp245,Annual,4.5,0.0474
+MPI-ESM1-2-HR,ssp245,Annual,5.0,0.0668
+MPI-ESM1-2-HR,ssp245,Annual,5.5,0.0698
+MPI-ESM1-2-HR,ssp245,Annual,6.0,0.0772
+MPI-ESM1-2-HR,ssp245,Annual,6.5,0.0734
+MPI-ESM1-2-HR,ssp245,Annual,7.0,0.0835
+MPI-ESM1-2-HR,ssp245,Annual,7.5,0.0851
+MPI-ESM1-2-HR,ssp245,Annual,8.0,0.0728
+MPI-ESM1-2-HR,ssp245,Annual,8.5,0.0789
+MPI-ESM1-2-HR,ssp245,Annual,9.0,0.0676
+MPI-ESM1-2-HR,ssp245,Annual,9.5,0.0819
+MPI-ESM1-2-HR,ssp245,Annual,10.0,0.0734
+MPI-ESM1-2-HR,ssp245,Annual,10.5,0.0753
+MPI-ESM1-2-HR,ssp245,Annual,11.0,0.0663
+MPI-ESM1-2-HR,ssp245,Annual,11.5,0.0723
+MPI-ESM1-2-HR,ssp245,Annual,12.0,0.0591
+MPI-ESM1-2-HR,ssp245,Annual,12.5,0.0712
+MPI-ESM1-2-HR,ssp245,Annual,13.0,0.0545
+MPI-ESM1-2-HR,ssp245,Annual,13.5,0.0523
+MPI-ESM1-2-HR,ssp245,Annual,14.0,0.0578
+MPI-ESM1-2-HR,ssp245,Annual,14.5,0.0526
+MPI-ESM1-2-HR,ssp245,Annual,15.0,0.0531
+MPI-ESM1-2-HR,ssp245,Annual,15.5,0.052
+MPI-ESM1-2-HR,ssp245,Annual,16.0,0.0422
+MPI-ESM1-2-HR,ssp245,Annual,16.5,0.035
+MPI-ESM1-2-HR,ssp245,Annual,17.0,0.0326
+MPI-ESM1-2-HR,ssp245,Annual,17.5,0.0279
+MPI-ESM1-2-HR,ssp245,Annual,18.0,0.0271
+MPI-ESM1-2-HR,ssp245,Annual,18.5,0.0222
+MPI-ESM1-2-HR,ssp245,Annual,19.0,0.0175
+MPI-ESM1-2-HR,ssp245,Annual,19.5,0.0205
+MPI-ESM1-2-HR,ssp245,Annual,20.0,0.0162
+MPI-ESM1-2-HR,ssp245,Annual,20.5,0.014
+MPI-ESM1-2-HR,ssp245,Annual,21.0,0.0115
+MPI-ESM1-2-HR,ssp245,Annual,21.5,0.0068
+MPI-ESM1-2-HR,ssp245,Annual,22.0,0.0041
+MPI-ESM1-2-HR,ssp245,Annual,22.5,0.0057
+MPI-ESM1-2-HR,ssp245,Annual,23.0,0.0055
+MPI-ESM1-2-HR,ssp245,Annual,23.5,0.0038
+MPI-ESM1-2-HR,ssp245,Annual,24.0,0.0038
+MPI-ESM1-2-HR,ssp245,Annual,24.5,0.0027
+MPI-ESM1-2-HR,ssp245,Annual,25.0,0.0011
+MPI-ESM1-2-HR,ssp245,Annual,25.5,0.0014
+MPI-ESM1-2-HR,ssp245,Annual,26.0,0.0011
+MPI-ESM1-2-HR,ssp245,Annual,26.5,0.0003
+MPI-ESM1-2-HR,ssp245,Annual,27.0,0.0008
+MPI-ESM1-2-HR,ssp245,Annual,27.5,0.0011
+MPI-ESM1-2-HR,ssp245,Annual,28.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,28.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,29.0,0.0003
+MPI-ESM1-2-HR,ssp245,Annual,29.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,30.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,30.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,31.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,31.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,32.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,32.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,33.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,33.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,34.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,34.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,35.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,35.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,36.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,36.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,37.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,37.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,38.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,38.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,39.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,39.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,40.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,40.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,41.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,41.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,42.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,42.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,43.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,43.5,0.0
+MPI-ESM1-2-HR,ssp245,Annual,44.0,0.0
+MPI-ESM1-2-HR,ssp245,Annual,44.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,0.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,0.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,1.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,1.5,0.0022
+MPI-ESM1-2-HR,ssp245,DJF,2.0,0.0033
+MPI-ESM1-2-HR,ssp245,DJF,2.5,0.0022
+MPI-ESM1-2-HR,ssp245,DJF,3.0,0.0022
+MPI-ESM1-2-HR,ssp245,DJF,3.5,0.0199
+MPI-ESM1-2-HR,ssp245,DJF,4.0,0.0199
+MPI-ESM1-2-HR,ssp245,DJF,4.5,0.0177
+MPI-ESM1-2-HR,ssp245,DJF,5.0,0.0255
+MPI-ESM1-2-HR,ssp245,DJF,5.5,0.0255
+MPI-ESM1-2-HR,ssp245,DJF,6.0,0.0421
+MPI-ESM1-2-HR,ssp245,DJF,6.5,0.0399
+MPI-ESM1-2-HR,ssp245,DJF,7.0,0.0443
+MPI-ESM1-2-HR,ssp245,DJF,7.5,0.0454
+MPI-ESM1-2-HR,ssp245,DJF,8.0,0.0476
+MPI-ESM1-2-HR,ssp245,DJF,8.5,0.0554
+MPI-ESM1-2-HR,ssp245,DJF,9.0,0.0476
+MPI-ESM1-2-HR,ssp245,DJF,9.5,0.0643
+MPI-ESM1-2-HR,ssp245,DJF,10.0,0.0476
+MPI-ESM1-2-HR,ssp245,DJF,10.5,0.0632
+MPI-ESM1-2-HR,ssp245,DJF,11.0,0.0632
+MPI-ESM1-2-HR,ssp245,DJF,11.5,0.0842
+MPI-ESM1-2-HR,ssp245,DJF,12.0,0.0598
+MPI-ESM1-2-HR,ssp245,DJF,12.5,0.092
+MPI-ESM1-2-HR,ssp245,DJF,13.0,0.0687
+MPI-ESM1-2-HR,ssp245,DJF,13.5,0.072
+MPI-ESM1-2-HR,ssp245,DJF,14.0,0.092
+MPI-ESM1-2-HR,ssp245,DJF,14.5,0.082
+MPI-ESM1-2-HR,ssp245,DJF,15.0,0.0753
+MPI-ESM1-2-HR,ssp245,DJF,15.5,0.082
+MPI-ESM1-2-HR,ssp245,DJF,16.0,0.0776
+MPI-ESM1-2-HR,ssp245,DJF,16.5,0.0521
+MPI-ESM1-2-HR,ssp245,DJF,17.0,0.062
+MPI-ESM1-2-HR,ssp245,DJF,17.5,0.0521
+MPI-ESM1-2-HR,ssp245,DJF,18.0,0.0609
+MPI-ESM1-2-HR,ssp245,DJF,18.5,0.0388
+MPI-ESM1-2-HR,ssp245,DJF,19.0,0.0332
+MPI-ESM1-2-HR,ssp245,DJF,19.5,0.0488
+MPI-ESM1-2-HR,ssp245,DJF,20.0,0.0399
+MPI-ESM1-2-HR,ssp245,DJF,20.5,0.0355
+MPI-ESM1-2-HR,ssp245,DJF,21.0,0.0266
+MPI-ESM1-2-HR,ssp245,DJF,21.5,0.0122
+MPI-ESM1-2-HR,ssp245,DJF,22.0,0.01
+MPI-ESM1-2-HR,ssp245,DJF,22.5,0.0166
+MPI-ESM1-2-HR,ssp245,DJF,23.0,0.0144
+MPI-ESM1-2-HR,ssp245,DJF,23.5,0.0089
+MPI-ESM1-2-HR,ssp245,DJF,24.0,0.01
+MPI-ESM1-2-HR,ssp245,DJF,24.5,0.0033
+MPI-ESM1-2-HR,ssp245,DJF,25.0,0.0011
+MPI-ESM1-2-HR,ssp245,DJF,25.5,0.0033
+MPI-ESM1-2-HR,ssp245,DJF,26.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,26.5,0.0011
+MPI-ESM1-2-HR,ssp245,DJF,27.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,27.5,0.0033
+MPI-ESM1-2-HR,ssp245,DJF,28.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,28.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,29.0,0.0011
+MPI-ESM1-2-HR,ssp245,DJF,29.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,30.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,30.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,31.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,31.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,32.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,32.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,33.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,33.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,34.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,34.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,35.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,35.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,36.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,36.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,37.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,37.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,38.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,38.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,39.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,39.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,40.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,40.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,41.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,41.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,42.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,42.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,43.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,43.5,0.0
+MPI-ESM1-2-HR,ssp245,DJF,44.0,0.0
+MPI-ESM1-2-HR,ssp245,DJF,44.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,0.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,0.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,1.0,0.0011
+MPI-ESM1-2-HR,ssp245,MAM,1.5,0.0065
+MPI-ESM1-2-HR,ssp245,MAM,2.0,0.0054
+MPI-ESM1-2-HR,ssp245,MAM,2.5,0.0228
+MPI-ESM1-2-HR,ssp245,MAM,3.0,0.025
+MPI-ESM1-2-HR,ssp245,MAM,3.5,0.0391
+MPI-ESM1-2-HR,ssp245,MAM,4.0,0.0554
+MPI-ESM1-2-HR,ssp245,MAM,4.5,0.0576
+MPI-ESM1-2-HR,ssp245,MAM,5.0,0.0793
+MPI-ESM1-2-HR,ssp245,MAM,5.5,0.0772
+MPI-ESM1-2-HR,ssp245,MAM,6.0,0.0804
+MPI-ESM1-2-HR,ssp245,MAM,6.5,0.0696
+MPI-ESM1-2-HR,ssp245,MAM,7.0,0.0804
+MPI-ESM1-2-HR,ssp245,MAM,7.5,0.0957
+MPI-ESM1-2-HR,ssp245,MAM,8.0,0.0772
+MPI-ESM1-2-HR,ssp245,MAM,8.5,0.0989
+MPI-ESM1-2-HR,ssp245,MAM,9.0,0.087
+MPI-ESM1-2-HR,ssp245,MAM,9.5,0.1
+MPI-ESM1-2-HR,ssp245,MAM,10.0,0.0913
+MPI-ESM1-2-HR,ssp245,MAM,10.5,0.087
+MPI-ESM1-2-HR,ssp245,MAM,11.0,0.0717
+MPI-ESM1-2-HR,ssp245,MAM,11.5,0.062
+MPI-ESM1-2-HR,ssp245,MAM,12.0,0.0641
+MPI-ESM1-2-HR,ssp245,MAM,12.5,0.0717
+MPI-ESM1-2-HR,ssp245,MAM,13.0,0.062
+MPI-ESM1-2-HR,ssp245,MAM,13.5,0.063
+MPI-ESM1-2-HR,ssp245,MAM,14.0,0.0609
+MPI-ESM1-2-HR,ssp245,MAM,14.5,0.038
+MPI-ESM1-2-HR,ssp245,MAM,15.0,0.0565
+MPI-ESM1-2-HR,ssp245,MAM,15.5,0.0511
+MPI-ESM1-2-HR,ssp245,MAM,16.0,0.0359
+MPI-ESM1-2-HR,ssp245,MAM,16.5,0.0207
+MPI-ESM1-2-HR,ssp245,MAM,17.0,0.025
+MPI-ESM1-2-HR,ssp245,MAM,17.5,0.0163
+MPI-ESM1-2-HR,ssp245,MAM,18.0,0.0152
+MPI-ESM1-2-HR,ssp245,MAM,18.5,0.012
+MPI-ESM1-2-HR,ssp245,MAM,19.0,0.0065
+MPI-ESM1-2-HR,ssp245,MAM,19.5,0.0076
+MPI-ESM1-2-HR,ssp245,MAM,20.0,0.0043
+MPI-ESM1-2-HR,ssp245,MAM,20.5,0.0011
+MPI-ESM1-2-HR,ssp245,MAM,21.0,0.0054
+MPI-ESM1-2-HR,ssp245,MAM,21.5,0.0022
+MPI-ESM1-2-HR,ssp245,MAM,22.0,0.0033
+MPI-ESM1-2-HR,ssp245,MAM,22.5,0.0033
+MPI-ESM1-2-HR,ssp245,MAM,23.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,23.5,0.0022
+MPI-ESM1-2-HR,ssp245,MAM,24.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,24.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,25.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,25.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,26.0,0.0011
+MPI-ESM1-2-HR,ssp245,MAM,26.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,27.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,27.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,28.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,28.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,29.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,29.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,30.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,30.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,31.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,31.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,32.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,32.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,33.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,33.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,34.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,34.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,35.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,35.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,36.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,36.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,37.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,37.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,38.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,38.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,39.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,39.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,40.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,40.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,41.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,41.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,42.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,42.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,43.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,43.5,0.0
+MPI-ESM1-2-HR,ssp245,MAM,44.0,0.0
+MPI-ESM1-2-HR,ssp245,MAM,44.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,0.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,0.5,0.0011
+MPI-ESM1-2-HR,ssp245,JJA,1.0,0.0033
+MPI-ESM1-2-HR,ssp245,JJA,1.5,0.0141
+MPI-ESM1-2-HR,ssp245,JJA,2.0,0.0207
+MPI-ESM1-2-HR,ssp245,JJA,2.5,0.0326
+MPI-ESM1-2-HR,ssp245,JJA,3.0,0.0565
+MPI-ESM1-2-HR,ssp245,JJA,3.5,0.0848
+MPI-ESM1-2-HR,ssp245,JJA,4.0,0.0848
+MPI-ESM1-2-HR,ssp245,JJA,4.5,0.0924
+MPI-ESM1-2-HR,ssp245,JJA,5.0,0.113
+MPI-ESM1-2-HR,ssp245,JJA,5.5,0.125
+MPI-ESM1-2-HR,ssp245,JJA,6.0,0.1293
+MPI-ESM1-2-HR,ssp245,JJA,6.5,0.125
+MPI-ESM1-2-HR,ssp245,JJA,7.0,0.1478
+MPI-ESM1-2-HR,ssp245,JJA,7.5,0.1283
+MPI-ESM1-2-HR,ssp245,JJA,8.0,0.1054
+MPI-ESM1-2-HR,ssp245,JJA,8.5,0.0848
+MPI-ESM1-2-HR,ssp245,JJA,9.0,0.0717
+MPI-ESM1-2-HR,ssp245,JJA,9.5,0.0859
+MPI-ESM1-2-HR,ssp245,JJA,10.0,0.0772
+MPI-ESM1-2-HR,ssp245,JJA,10.5,0.0685
+MPI-ESM1-2-HR,ssp245,JJA,11.0,0.0674
+MPI-ESM1-2-HR,ssp245,JJA,11.5,0.0576
+MPI-ESM1-2-HR,ssp245,JJA,12.0,0.0435
+MPI-ESM1-2-HR,ssp245,JJA,12.5,0.0413
+MPI-ESM1-2-HR,ssp245,JJA,13.0,0.0293
+MPI-ESM1-2-HR,ssp245,JJA,13.5,0.0185
+MPI-ESM1-2-HR,ssp245,JJA,14.0,0.012
+MPI-ESM1-2-HR,ssp245,JJA,14.5,0.013
+MPI-ESM1-2-HR,ssp245,JJA,15.0,0.0185
+MPI-ESM1-2-HR,ssp245,JJA,15.5,0.0109
+MPI-ESM1-2-HR,ssp245,JJA,16.0,0.0098
+MPI-ESM1-2-HR,ssp245,JJA,16.5,0.0087
+MPI-ESM1-2-HR,ssp245,JJA,17.0,0.0022
+MPI-ESM1-2-HR,ssp245,JJA,17.5,0.0033
+MPI-ESM1-2-HR,ssp245,JJA,18.0,0.0033
+MPI-ESM1-2-HR,ssp245,JJA,18.5,0.0022
+MPI-ESM1-2-HR,ssp245,JJA,19.0,0.0022
+MPI-ESM1-2-HR,ssp245,JJA,19.5,0.0022
+MPI-ESM1-2-HR,ssp245,JJA,20.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,20.5,0.0011
+MPI-ESM1-2-HR,ssp245,JJA,21.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,21.5,0.0011
+MPI-ESM1-2-HR,ssp245,JJA,22.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,22.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,23.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,23.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,24.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,24.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,25.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,25.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,26.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,26.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,27.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,27.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,28.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,28.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,29.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,29.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,30.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,30.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,31.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,31.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,32.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,32.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,33.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,33.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,34.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,34.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,35.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,35.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,36.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,36.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,37.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,37.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,38.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,38.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,39.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,39.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,40.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,40.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,41.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,41.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,42.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,42.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,43.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,43.5,0.0
+MPI-ESM1-2-HR,ssp245,JJA,44.0,0.0
+MPI-ESM1-2-HR,ssp245,JJA,44.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,0.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,0.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,1.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,1.5,0.0011
+MPI-ESM1-2-HR,ssp245,SON,2.0,0.0066
+MPI-ESM1-2-HR,ssp245,SON,2.5,0.011
+MPI-ESM1-2-HR,ssp245,SON,3.0,0.0165
+MPI-ESM1-2-HR,ssp245,SON,3.5,0.0242
+MPI-ESM1-2-HR,ssp245,SON,4.0,0.0374
+MPI-ESM1-2-HR,ssp245,SON,4.5,0.0209
+MPI-ESM1-2-HR,ssp245,SON,5.0,0.0484
+MPI-ESM1-2-HR,ssp245,SON,5.5,0.0505
+MPI-ESM1-2-HR,ssp245,SON,6.0,0.056
+MPI-ESM1-2-HR,ssp245,SON,6.5,0.0582
+MPI-ESM1-2-HR,ssp245,SON,7.0,0.0604
+MPI-ESM1-2-HR,ssp245,SON,7.5,0.0703
+MPI-ESM1-2-HR,ssp245,SON,8.0,0.0604
+MPI-ESM1-2-HR,ssp245,SON,8.5,0.0758
+MPI-ESM1-2-HR,ssp245,SON,9.0,0.0637
+MPI-ESM1-2-HR,ssp245,SON,9.5,0.0769
+MPI-ESM1-2-HR,ssp245,SON,10.0,0.0769
+MPI-ESM1-2-HR,ssp245,SON,10.5,0.0824
+MPI-ESM1-2-HR,ssp245,SON,11.0,0.0626
+MPI-ESM1-2-HR,ssp245,SON,11.5,0.0857
+MPI-ESM1-2-HR,ssp245,SON,12.0,0.0692
+MPI-ESM1-2-HR,ssp245,SON,12.5,0.0802
+MPI-ESM1-2-HR,ssp245,SON,13.0,0.0582
+MPI-ESM1-2-HR,ssp245,SON,13.5,0.056
+MPI-ESM1-2-HR,ssp245,SON,14.0,0.067
+MPI-ESM1-2-HR,ssp245,SON,14.5,0.078
+MPI-ESM1-2-HR,ssp245,SON,15.0,0.0626
+MPI-ESM1-2-HR,ssp245,SON,15.5,0.0648
+MPI-ESM1-2-HR,ssp245,SON,16.0,0.0462
+MPI-ESM1-2-HR,ssp245,SON,16.5,0.0593
+MPI-ESM1-2-HR,ssp245,SON,17.0,0.0418
+MPI-ESM1-2-HR,ssp245,SON,17.5,0.0407
+MPI-ESM1-2-HR,ssp245,SON,18.0,0.0297
+MPI-ESM1-2-HR,ssp245,SON,18.5,0.0363
+MPI-ESM1-2-HR,ssp245,SON,19.0,0.0286
+MPI-ESM1-2-HR,ssp245,SON,19.5,0.0242
+MPI-ESM1-2-HR,ssp245,SON,20.0,0.0209
+MPI-ESM1-2-HR,ssp245,SON,20.5,0.0187
+MPI-ESM1-2-HR,ssp245,SON,21.0,0.0143
+MPI-ESM1-2-HR,ssp245,SON,21.5,0.0121
+MPI-ESM1-2-HR,ssp245,SON,22.0,0.0033
+MPI-ESM1-2-HR,ssp245,SON,22.5,0.0033
+MPI-ESM1-2-HR,ssp245,SON,23.0,0.0077
+MPI-ESM1-2-HR,ssp245,SON,23.5,0.0044
+MPI-ESM1-2-HR,ssp245,SON,24.0,0.0055
+MPI-ESM1-2-HR,ssp245,SON,24.5,0.0077
+MPI-ESM1-2-HR,ssp245,SON,25.0,0.0033
+MPI-ESM1-2-HR,ssp245,SON,25.5,0.0022
+MPI-ESM1-2-HR,ssp245,SON,26.0,0.0033
+MPI-ESM1-2-HR,ssp245,SON,26.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,27.0,0.0033
+MPI-ESM1-2-HR,ssp245,SON,27.5,0.0011
+MPI-ESM1-2-HR,ssp245,SON,28.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,28.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,29.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,29.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,30.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,30.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,31.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,31.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,32.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,32.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,33.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,33.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,34.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,34.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,35.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,35.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,36.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,36.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,37.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,37.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,38.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,38.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,39.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,39.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,40.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,40.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,41.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,41.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,42.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,42.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,43.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,43.5,0.0
+MPI-ESM1-2-HR,ssp245,SON,44.0,0.0
+MPI-ESM1-2-HR,ssp245,SON,44.5,0.0
+IPSL-CM6A-LR,historical,Annual,0.0,0.0
+IPSL-CM6A-LR,historical,Annual,0.5,0.0003
+IPSL-CM6A-LR,historical,Annual,1.0,0.0022
+IPSL-CM6A-LR,historical,Annual,1.5,0.006
+IPSL-CM6A-LR,historical,Annual,2.0,0.0142
+IPSL-CM6A-LR,historical,Annual,2.5,0.0156
+IPSL-CM6A-LR,historical,Annual,3.0,0.0318
+IPSL-CM6A-LR,historical,Annual,3.5,0.0405
+IPSL-CM6A-LR,historical,Annual,4.0,0.049
+IPSL-CM6A-LR,historical,Annual,4.5,0.0575
+IPSL-CM6A-LR,historical,Annual,5.0,0.0646
+IPSL-CM6A-LR,historical,Annual,5.5,0.0706
+IPSL-CM6A-LR,historical,Annual,6.0,0.0769
+IPSL-CM6A-LR,historical,Annual,6.5,0.0802
+IPSL-CM6A-LR,historical,Annual,7.0,0.0898
+IPSL-CM6A-LR,historical,Annual,7.5,0.0912
+IPSL-CM6A-LR,historical,Annual,8.0,0.089
+IPSL-CM6A-LR,historical,Annual,8.5,0.0873
+IPSL-CM6A-LR,historical,Annual,9.0,0.0895
+IPSL-CM6A-LR,historical,Annual,9.5,0.0909
+IPSL-CM6A-LR,historical,Annual,10.0,0.0887
+IPSL-CM6A-LR,historical,Annual,10.5,0.0813
+IPSL-CM6A-LR,historical,Annual,11.0,0.0772
+IPSL-CM6A-LR,historical,Annual,11.5,0.0854
+IPSL-CM6A-LR,historical,Annual,12.0,0.0695
+IPSL-CM6A-LR,historical,Annual,12.5,0.069
+IPSL-CM6A-LR,historical,Annual,13.0,0.0665
+IPSL-CM6A-LR,historical,Annual,13.5,0.0548
+IPSL-CM6A-LR,historical,Annual,14.0,0.0528
+IPSL-CM6A-LR,historical,Annual,14.5,0.043
+IPSL-CM6A-LR,historical,Annual,15.0,0.0375
+IPSL-CM6A-LR,historical,Annual,15.5,0.0411
+IPSL-CM6A-LR,historical,Annual,16.0,0.0339
+IPSL-CM6A-LR,historical,Annual,16.5,0.0255
+IPSL-CM6A-LR,historical,Annual,17.0,0.0235
+IPSL-CM6A-LR,historical,Annual,17.5,0.0225
+IPSL-CM6A-LR,historical,Annual,18.0,0.0145
+IPSL-CM6A-LR,historical,Annual,18.5,0.0131
+IPSL-CM6A-LR,historical,Annual,19.0,0.0115
+IPSL-CM6A-LR,historical,Annual,19.5,0.0066
+IPSL-CM6A-LR,historical,Annual,20.0,0.0068
+IPSL-CM6A-LR,historical,Annual,20.5,0.0063
+IPSL-CM6A-LR,historical,Annual,21.0,0.0044
+IPSL-CM6A-LR,historical,Annual,21.5,0.0033
+IPSL-CM6A-LR,historical,Annual,22.0,0.0033
+IPSL-CM6A-LR,historical,Annual,22.5,0.0022
+IPSL-CM6A-LR,historical,Annual,23.0,0.0016
+IPSL-CM6A-LR,historical,Annual,23.5,0.0025
+IPSL-CM6A-LR,historical,Annual,24.0,0.0014
+IPSL-CM6A-LR,historical,Annual,24.5,0.0008
+IPSL-CM6A-LR,historical,Annual,25.0,0.0011
+IPSL-CM6A-LR,historical,Annual,25.5,0.0003
+IPSL-CM6A-LR,historical,Annual,26.0,0.0008
+IPSL-CM6A-LR,historical,Annual,26.5,0.0
+IPSL-CM6A-LR,historical,Annual,27.0,0.0
+IPSL-CM6A-LR,historical,Annual,27.5,0.0
+IPSL-CM6A-LR,historical,Annual,28.0,0.0
+IPSL-CM6A-LR,historical,Annual,28.5,0.0
+IPSL-CM6A-LR,historical,Annual,29.0,0.0
+IPSL-CM6A-LR,historical,Annual,29.5,0.0
+IPSL-CM6A-LR,historical,Annual,30.0,0.0
+IPSL-CM6A-LR,historical,Annual,30.5,0.0
+IPSL-CM6A-LR,historical,Annual,31.0,0.0
+IPSL-CM6A-LR,historical,Annual,31.5,0.0
+IPSL-CM6A-LR,historical,Annual,32.0,0.0
+IPSL-CM6A-LR,historical,Annual,32.5,0.0
+IPSL-CM6A-LR,historical,Annual,33.0,0.0
+IPSL-CM6A-LR,historical,Annual,33.5,0.0
+IPSL-CM6A-LR,historical,Annual,34.0,0.0
+IPSL-CM6A-LR,historical,Annual,34.5,0.0
+IPSL-CM6A-LR,historical,Annual,35.0,0.0
+IPSL-CM6A-LR,historical,Annual,35.5,0.0
+IPSL-CM6A-LR,historical,Annual,36.0,0.0
+IPSL-CM6A-LR,historical,Annual,36.5,0.0
+IPSL-CM6A-LR,historical,Annual,37.0,0.0
+IPSL-CM6A-LR,historical,Annual,37.5,0.0
+IPSL-CM6A-LR,historical,Annual,38.0,0.0
+IPSL-CM6A-LR,historical,Annual,38.5,0.0
+IPSL-CM6A-LR,historical,Annual,39.0,0.0
+IPSL-CM6A-LR,historical,Annual,39.5,0.0
+IPSL-CM6A-LR,historical,Annual,40.0,0.0
+IPSL-CM6A-LR,historical,Annual,40.5,0.0
+IPSL-CM6A-LR,historical,Annual,41.0,0.0
+IPSL-CM6A-LR,historical,Annual,41.5,0.0
+IPSL-CM6A-LR,historical,Annual,42.0,0.0
+IPSL-CM6A-LR,historical,Annual,42.5,0.0
+IPSL-CM6A-LR,historical,Annual,43.0,0.0
+IPSL-CM6A-LR,historical,Annual,43.5,0.0
+IPSL-CM6A-LR,historical,Annual,44.0,0.0
+IPSL-CM6A-LR,historical,Annual,44.5,0.0
+IPSL-CM6A-LR,historical,DJF,0.0,0.0
+IPSL-CM6A-LR,historical,DJF,0.5,0.0
+IPSL-CM6A-LR,historical,DJF,1.0,0.0
+IPSL-CM6A-LR,historical,DJF,1.5,0.0011
+IPSL-CM6A-LR,historical,DJF,2.0,0.0089
+IPSL-CM6A-LR,historical,DJF,2.5,0.0066
+IPSL-CM6A-LR,historical,DJF,3.0,0.0166
+IPSL-CM6A-LR,historical,DJF,3.5,0.0111
+IPSL-CM6A-LR,historical,DJF,4.0,0.0255
+IPSL-CM6A-LR,historical,DJF,4.5,0.0255
+IPSL-CM6A-LR,historical,DJF,5.0,0.0321
+IPSL-CM6A-LR,historical,DJF,5.5,0.0321
+IPSL-CM6A-LR,historical,DJF,6.0,0.0488
+IPSL-CM6A-LR,historical,DJF,6.5,0.0488
+IPSL-CM6A-LR,historical,DJF,7.0,0.0576
+IPSL-CM6A-LR,historical,DJF,7.5,0.0465
+IPSL-CM6A-LR,historical,DJF,8.0,0.051
+IPSL-CM6A-LR,historical,DJF,8.5,0.051
+IPSL-CM6A-LR,historical,DJF,9.0,0.0753
+IPSL-CM6A-LR,historical,DJF,9.5,0.0698
+IPSL-CM6A-LR,historical,DJF,10.0,0.0853
+IPSL-CM6A-LR,historical,DJF,10.5,0.0842
+IPSL-CM6A-LR,historical,DJF,11.0,0.0765
+IPSL-CM6A-LR,historical,DJF,11.5,0.0898
+IPSL-CM6A-LR,historical,DJF,12.0,0.0798
+IPSL-CM6A-LR,historical,DJF,12.5,0.092
+IPSL-CM6A-LR,historical,DJF,13.0,0.0964
+IPSL-CM6A-LR,historical,DJF,13.5,0.0864
+IPSL-CM6A-LR,historical,DJF,14.0,0.0842
+IPSL-CM6A-LR,historical,DJF,14.5,0.0687
+IPSL-CM6A-LR,historical,DJF,15.0,0.0632
+IPSL-CM6A-LR,historical,DJF,15.5,0.082
+IPSL-CM6A-LR,historical,DJF,16.0,0.0632
+IPSL-CM6A-LR,historical,DJF,16.5,0.0399
+IPSL-CM6A-LR,historical,DJF,17.0,0.0499
+IPSL-CM6A-LR,historical,DJF,17.5,0.0521
+IPSL-CM6A-LR,historical,DJF,18.0,0.0288
+IPSL-CM6A-LR,historical,DJF,18.5,0.0321
+IPSL-CM6A-LR,historical,DJF,19.0,0.0255
+IPSL-CM6A-LR,historical,DJF,19.5,0.0199
+IPSL-CM6A-LR,historical,DJF,20.0,0.0177
+IPSL-CM6A-LR,historical,DJF,20.5,0.0111
+IPSL-CM6A-LR,historical,DJF,21.0,0.0111
+IPSL-CM6A-LR,historical,DJF,21.5,0.0078
+IPSL-CM6A-LR,historical,DJF,22.0,0.01
+IPSL-CM6A-LR,historical,DJF,22.5,0.0055
+IPSL-CM6A-LR,historical,DJF,23.0,0.0055
+IPSL-CM6A-LR,historical,DJF,23.5,0.0066
+IPSL-CM6A-LR,historical,DJF,24.0,0.0044
+IPSL-CM6A-LR,historical,DJF,24.5,0.0033
+IPSL-CM6A-LR,historical,DJF,25.0,0.0044
+IPSL-CM6A-LR,historical,DJF,25.5,0.0011
+IPSL-CM6A-LR,historical,DJF,26.0,0.0033
+IPSL-CM6A-LR,historical,DJF,26.5,0.0
+IPSL-CM6A-LR,historical,DJF,27.0,0.0
+IPSL-CM6A-LR,historical,DJF,27.5,0.0
+IPSL-CM6A-LR,historical,DJF,28.0,0.0
+IPSL-CM6A-LR,historical,DJF,28.5,0.0
+IPSL-CM6A-LR,historical,DJF,29.0,0.0
+IPSL-CM6A-LR,historical,DJF,29.5,0.0
+IPSL-CM6A-LR,historical,DJF,30.0,0.0
+IPSL-CM6A-LR,historical,DJF,30.5,0.0
+IPSL-CM6A-LR,historical,DJF,31.0,0.0
+IPSL-CM6A-LR,historical,DJF,31.5,0.0
+IPSL-CM6A-LR,historical,DJF,32.0,0.0
+IPSL-CM6A-LR,historical,DJF,32.5,0.0
+IPSL-CM6A-LR,historical,DJF,33.0,0.0
+IPSL-CM6A-LR,historical,DJF,33.5,0.0
+IPSL-CM6A-LR,historical,DJF,34.0,0.0
+IPSL-CM6A-LR,historical,DJF,34.5,0.0
+IPSL-CM6A-LR,historical,DJF,35.0,0.0
+IPSL-CM6A-LR,historical,DJF,35.5,0.0
+IPSL-CM6A-LR,historical,DJF,36.0,0.0
+IPSL-CM6A-LR,historical,DJF,36.5,0.0
+IPSL-CM6A-LR,historical,DJF,37.0,0.0
+IPSL-CM6A-LR,historical,DJF,37.5,0.0
+IPSL-CM6A-LR,historical,DJF,38.0,0.0
+IPSL-CM6A-LR,historical,DJF,38.5,0.0
+IPSL-CM6A-LR,historical,DJF,39.0,0.0
+IPSL-CM6A-LR,historical,DJF,39.5,0.0
+IPSL-CM6A-LR,historical,DJF,40.0,0.0
+IPSL-CM6A-LR,historical,DJF,40.5,0.0
+IPSL-CM6A-LR,historical,DJF,41.0,0.0
+IPSL-CM6A-LR,historical,DJF,41.5,0.0
+IPSL-CM6A-LR,historical,DJF,42.0,0.0
+IPSL-CM6A-LR,historical,DJF,42.5,0.0
+IPSL-CM6A-LR,historical,DJF,43.0,0.0
+IPSL-CM6A-LR,historical,DJF,43.5,0.0
+IPSL-CM6A-LR,historical,DJF,44.0,0.0
+IPSL-CM6A-LR,historical,DJF,44.5,0.0
+IPSL-CM6A-LR,historical,MAM,0.0,0.0
+IPSL-CM6A-LR,historical,MAM,0.5,0.0
+IPSL-CM6A-LR,historical,MAM,1.0,0.0011
+IPSL-CM6A-LR,historical,MAM,1.5,0.0043
+IPSL-CM6A-LR,historical,MAM,2.0,0.0141
+IPSL-CM6A-LR,historical,MAM,2.5,0.0141
+IPSL-CM6A-LR,historical,MAM,3.0,0.0402
+IPSL-CM6A-LR,historical,MAM,3.5,0.0413
+IPSL-CM6A-LR,historical,MAM,4.0,0.0489
+IPSL-CM6A-LR,historical,MAM,4.5,0.0652
+IPSL-CM6A-LR,historical,MAM,5.0,0.0674
+IPSL-CM6A-LR,historical,MAM,5.5,0.0837
+IPSL-CM6A-LR,historical,MAM,6.0,0.0837
+IPSL-CM6A-LR,historical,MAM,6.5,0.0696
+IPSL-CM6A-LR,historical,MAM,7.0,0.0978
+IPSL-CM6A-LR,historical,MAM,7.5,0.1054
+IPSL-CM6A-LR,historical,MAM,8.0,0.0967
+IPSL-CM6A-LR,historical,MAM,8.5,0.1076
+IPSL-CM6A-LR,historical,MAM,9.0,0.0967
+IPSL-CM6A-LR,historical,MAM,9.5,0.0957
+IPSL-CM6A-LR,historical,MAM,10.0,0.1109
+IPSL-CM6A-LR,historical,MAM,10.5,0.0848
+IPSL-CM6A-LR,historical,MAM,11.0,0.0728
+IPSL-CM6A-LR,historical,MAM,11.5,0.0946
+IPSL-CM6A-LR,historical,MAM,12.0,0.0772
+IPSL-CM6A-LR,historical,MAM,12.5,0.063
+IPSL-CM6A-LR,historical,MAM,13.0,0.0674
+IPSL-CM6A-LR,historical,MAM,13.5,0.0467
+IPSL-CM6A-LR,historical,MAM,14.0,0.0576
+IPSL-CM6A-LR,historical,MAM,14.5,0.0304
+IPSL-CM6A-LR,historical,MAM,15.0,0.0283
+IPSL-CM6A-LR,historical,MAM,15.5,0.0283
+IPSL-CM6A-LR,historical,MAM,16.0,0.0217
+IPSL-CM6A-LR,historical,MAM,16.5,0.0174
+IPSL-CM6A-LR,historical,MAM,17.0,0.0087
+IPSL-CM6A-LR,historical,MAM,17.5,0.013
+IPSL-CM6A-LR,historical,MAM,18.0,0.0065
+IPSL-CM6A-LR,historical,MAM,18.5,0.0065
+IPSL-CM6A-LR,historical,MAM,19.0,0.0109
+IPSL-CM6A-LR,historical,MAM,19.5,0.0011
+IPSL-CM6A-LR,historical,MAM,20.0,0.0043
+IPSL-CM6A-LR,historical,MAM,20.5,0.0054
+IPSL-CM6A-LR,historical,MAM,21.0,0.0022
+IPSL-CM6A-LR,historical,MAM,21.5,0.0043
+IPSL-CM6A-LR,historical,MAM,22.0,0.0011
+IPSL-CM6A-LR,historical,MAM,22.5,0.0011
+IPSL-CM6A-LR,historical,MAM,23.0,0.0
+IPSL-CM6A-LR,historical,MAM,23.5,0.0
+IPSL-CM6A-LR,historical,MAM,24.0,0.0
+IPSL-CM6A-LR,historical,MAM,24.5,0.0
+IPSL-CM6A-LR,historical,MAM,25.0,0.0
+IPSL-CM6A-LR,historical,MAM,25.5,0.0
+IPSL-CM6A-LR,historical,MAM,26.0,0.0
+IPSL-CM6A-LR,historical,MAM,26.5,0.0
+IPSL-CM6A-LR,historical,MAM,27.0,0.0
+IPSL-CM6A-LR,historical,MAM,27.5,0.0
+IPSL-CM6A-LR,historical,MAM,28.0,0.0
+IPSL-CM6A-LR,historical,MAM,28.5,0.0
+IPSL-CM6A-LR,historical,MAM,29.0,0.0
+IPSL-CM6A-LR,historical,MAM,29.5,0.0
+IPSL-CM6A-LR,historical,MAM,30.0,0.0
+IPSL-CM6A-LR,historical,MAM,30.5,0.0
+IPSL-CM6A-LR,historical,MAM,31.0,0.0
+IPSL-CM6A-LR,historical,MAM,31.5,0.0
+IPSL-CM6A-LR,historical,MAM,32.0,0.0
+IPSL-CM6A-LR,historical,MAM,32.5,0.0
+IPSL-CM6A-LR,historical,MAM,33.0,0.0
+IPSL-CM6A-LR,historical,MAM,33.5,0.0
+IPSL-CM6A-LR,historical,MAM,34.0,0.0
+IPSL-CM6A-LR,historical,MAM,34.5,0.0
+IPSL-CM6A-LR,historical,MAM,35.0,0.0
+IPSL-CM6A-LR,historical,MAM,35.5,0.0
+IPSL-CM6A-LR,historical,MAM,36.0,0.0
+IPSL-CM6A-LR,historical,MAM,36.5,0.0
+IPSL-CM6A-LR,historical,MAM,37.0,0.0
+IPSL-CM6A-LR,historical,MAM,37.5,0.0
+IPSL-CM6A-LR,historical,MAM,38.0,0.0
+IPSL-CM6A-LR,historical,MAM,38.5,0.0
+IPSL-CM6A-LR,historical,MAM,39.0,0.0
+IPSL-CM6A-LR,historical,MAM,39.5,0.0
+IPSL-CM6A-LR,historical,MAM,40.0,0.0
+IPSL-CM6A-LR,historical,MAM,40.5,0.0
+IPSL-CM6A-LR,historical,MAM,41.0,0.0
+IPSL-CM6A-LR,historical,MAM,41.5,0.0
+IPSL-CM6A-LR,historical,MAM,42.0,0.0
+IPSL-CM6A-LR,historical,MAM,42.5,0.0
+IPSL-CM6A-LR,historical,MAM,43.0,0.0
+IPSL-CM6A-LR,historical,MAM,43.5,0.0
+IPSL-CM6A-LR,historical,MAM,44.0,0.0
+IPSL-CM6A-LR,historical,MAM,44.5,0.0
+IPSL-CM6A-LR,historical,JJA,0.0,0.0
+IPSL-CM6A-LR,historical,JJA,0.5,0.0011
+IPSL-CM6A-LR,historical,JJA,1.0,0.0065
+IPSL-CM6A-LR,historical,JJA,1.5,0.013
+IPSL-CM6A-LR,historical,JJA,2.0,0.025
+IPSL-CM6A-LR,historical,JJA,2.5,0.0348
+IPSL-CM6A-LR,historical,JJA,3.0,0.0543
+IPSL-CM6A-LR,historical,JJA,3.5,0.0804
+IPSL-CM6A-LR,historical,JJA,4.0,0.0815
+IPSL-CM6A-LR,historical,JJA,4.5,0.1022
+IPSL-CM6A-LR,historical,JJA,5.0,0.1065
+IPSL-CM6A-LR,historical,JJA,5.5,0.1043
+IPSL-CM6A-LR,historical,JJA,6.0,0.1196
+IPSL-CM6A-LR,historical,JJA,6.5,0.1326
+IPSL-CM6A-LR,historical,JJA,7.0,0.1337
+IPSL-CM6A-LR,historical,JJA,7.5,0.1283
+IPSL-CM6A-LR,historical,JJA,8.0,0.125
+IPSL-CM6A-LR,historical,JJA,8.5,0.1054
+IPSL-CM6A-LR,historical,JJA,9.0,0.1022
+IPSL-CM6A-LR,historical,JJA,9.5,0.1065
+IPSL-CM6A-LR,historical,JJA,10.0,0.0641
+IPSL-CM6A-LR,historical,JJA,10.5,0.0739
+IPSL-CM6A-LR,historical,JJA,11.0,0.0543
+IPSL-CM6A-LR,historical,JJA,11.5,0.0674
+IPSL-CM6A-LR,historical,JJA,12.0,0.05
+IPSL-CM6A-LR,historical,JJA,12.5,0.0424
+IPSL-CM6A-LR,historical,JJA,13.0,0.0239
+IPSL-CM6A-LR,historical,JJA,13.5,0.0141
+IPSL-CM6A-LR,historical,JJA,14.0,0.013
+IPSL-CM6A-LR,historical,JJA,14.5,0.0076
+IPSL-CM6A-LR,historical,JJA,15.0,0.0054
+IPSL-CM6A-LR,historical,JJA,15.5,0.0033
+IPSL-CM6A-LR,historical,JJA,16.0,0.0098
+IPSL-CM6A-LR,historical,JJA,16.5,0.0043
+IPSL-CM6A-LR,historical,JJA,17.0,0.0022
+IPSL-CM6A-LR,historical,JJA,17.5,0.0
+IPSL-CM6A-LR,historical,JJA,18.0,0.0011
+IPSL-CM6A-LR,historical,JJA,18.5,0.0
+IPSL-CM6A-LR,historical,JJA,19.0,0.0
+IPSL-CM6A-LR,historical,JJA,19.5,0.0
+IPSL-CM6A-LR,historical,JJA,20.0,0.0
+IPSL-CM6A-LR,historical,JJA,20.5,0.0
+IPSL-CM6A-LR,historical,JJA,21.0,0.0
+IPSL-CM6A-LR,historical,JJA,21.5,0.0
+IPSL-CM6A-LR,historical,JJA,22.0,0.0
+IPSL-CM6A-LR,historical,JJA,22.5,0.0
+IPSL-CM6A-LR,historical,JJA,23.0,0.0
+IPSL-CM6A-LR,historical,JJA,23.5,0.0
+IPSL-CM6A-LR,historical,JJA,24.0,0.0
+IPSL-CM6A-LR,historical,JJA,24.5,0.0
+IPSL-CM6A-LR,historical,JJA,25.0,0.0
+IPSL-CM6A-LR,historical,JJA,25.5,0.0
+IPSL-CM6A-LR,historical,JJA,26.0,0.0
+IPSL-CM6A-LR,historical,JJA,26.5,0.0
+IPSL-CM6A-LR,historical,JJA,27.0,0.0
+IPSL-CM6A-LR,historical,JJA,27.5,0.0
+IPSL-CM6A-LR,historical,JJA,28.0,0.0
+IPSL-CM6A-LR,historical,JJA,28.5,0.0
+IPSL-CM6A-LR,historical,JJA,29.0,0.0
+IPSL-CM6A-LR,historical,JJA,29.5,0.0
+IPSL-CM6A-LR,historical,JJA,30.0,0.0
+IPSL-CM6A-LR,historical,JJA,30.5,0.0
+IPSL-CM6A-LR,historical,JJA,31.0,0.0
+IPSL-CM6A-LR,historical,JJA,31.5,0.0
+IPSL-CM6A-LR,historical,JJA,32.0,0.0
+IPSL-CM6A-LR,historical,JJA,32.5,0.0
+IPSL-CM6A-LR,historical,JJA,33.0,0.0
+IPSL-CM6A-LR,historical,JJA,33.5,0.0
+IPSL-CM6A-LR,historical,JJA,34.0,0.0
+IPSL-CM6A-LR,historical,JJA,34.5,0.0
+IPSL-CM6A-LR,historical,JJA,35.0,0.0
+IPSL-CM6A-LR,historical,JJA,35.5,0.0
+IPSL-CM6A-LR,historical,JJA,36.0,0.0
+IPSL-CM6A-LR,historical,JJA,36.5,0.0
+IPSL-CM6A-LR,historical,JJA,37.0,0.0
+IPSL-CM6A-LR,historical,JJA,37.5,0.0
+IPSL-CM6A-LR,historical,JJA,38.0,0.0
+IPSL-CM6A-LR,historical,JJA,38.5,0.0
+IPSL-CM6A-LR,historical,JJA,39.0,0.0
+IPSL-CM6A-LR,historical,JJA,39.5,0.0
+IPSL-CM6A-LR,historical,JJA,40.0,0.0
+IPSL-CM6A-LR,historical,JJA,40.5,0.0
+IPSL-CM6A-LR,historical,JJA,41.0,0.0
+IPSL-CM6A-LR,historical,JJA,41.5,0.0
+IPSL-CM6A-LR,historical,JJA,42.0,0.0
+IPSL-CM6A-LR,historical,JJA,42.5,0.0
+IPSL-CM6A-LR,historical,JJA,43.0,0.0
+IPSL-CM6A-LR,historical,JJA,43.5,0.0
+IPSL-CM6A-LR,historical,JJA,44.0,0.0
+IPSL-CM6A-LR,historical,JJA,44.5,0.0
+IPSL-CM6A-LR,historical,SON,0.0,0.0
+IPSL-CM6A-LR,historical,SON,0.5,0.0
+IPSL-CM6A-LR,historical,SON,1.0,0.0011
+IPSL-CM6A-LR,historical,SON,1.5,0.0055
+IPSL-CM6A-LR,historical,SON,2.0,0.0088
+IPSL-CM6A-LR,historical,SON,2.5,0.0066
+IPSL-CM6A-LR,historical,SON,3.0,0.0154
+IPSL-CM6A-LR,historical,SON,3.5,0.0286
+IPSL-CM6A-LR,historical,SON,4.0,0.0396
+IPSL-CM6A-LR,historical,SON,4.5,0.0363
+IPSL-CM6A-LR,historical,SON,5.0,0.0516
+IPSL-CM6A-LR,historical,SON,5.5,0.0615
+IPSL-CM6A-LR,historical,SON,6.0,0.0549
+IPSL-CM6A-LR,historical,SON,6.5,0.0692
+IPSL-CM6A-LR,historical,SON,7.0,0.0692
+IPSL-CM6A-LR,historical,SON,7.5,0.0835
+IPSL-CM6A-LR,historical,SON,8.0,0.0824
+IPSL-CM6A-LR,historical,SON,8.5,0.0846
+IPSL-CM6A-LR,historical,SON,9.0,0.0835
+IPSL-CM6A-LR,historical,SON,9.5,0.0912
+IPSL-CM6A-LR,historical,SON,10.0,0.0945
+IPSL-CM6A-LR,historical,SON,10.5,0.0824
+IPSL-CM6A-LR,historical,SON,11.0,0.1055
+IPSL-CM6A-LR,historical,SON,11.5,0.0901
+IPSL-CM6A-LR,historical,SON,12.0,0.0714
+IPSL-CM6A-LR,historical,SON,12.5,0.0791
+IPSL-CM6A-LR,historical,SON,13.0,0.0791
+IPSL-CM6A-LR,historical,SON,13.5,0.0725
+IPSL-CM6A-LR,historical,SON,14.0,0.0571
+IPSL-CM6A-LR,historical,SON,14.5,0.0659
+IPSL-CM6A-LR,historical,SON,15.0,0.0538
+IPSL-CM6A-LR,historical,SON,15.5,0.0516
+IPSL-CM6A-LR,historical,SON,16.0,0.0418
+IPSL-CM6A-LR,historical,SON,16.5,0.0407
+IPSL-CM6A-LR,historical,SON,17.0,0.0341
+IPSL-CM6A-LR,historical,SON,17.5,0.0253
+IPSL-CM6A-LR,historical,SON,18.0,0.022
+IPSL-CM6A-LR,historical,SON,18.5,0.0143
+IPSL-CM6A-LR,historical,SON,19.0,0.0099
+IPSL-CM6A-LR,historical,SON,19.5,0.0055
+IPSL-CM6A-LR,historical,SON,20.0,0.0055
+IPSL-CM6A-LR,historical,SON,20.5,0.0088
+IPSL-CM6A-LR,historical,SON,21.0,0.0044
+IPSL-CM6A-LR,historical,SON,21.5,0.0011
+IPSL-CM6A-LR,historical,SON,22.0,0.0022
+IPSL-CM6A-LR,historical,SON,22.5,0.0022
+IPSL-CM6A-LR,historical,SON,23.0,0.0011
+IPSL-CM6A-LR,historical,SON,23.5,0.0033
+IPSL-CM6A-LR,historical,SON,24.0,0.0011
+IPSL-CM6A-LR,historical,SON,24.5,0.0
+IPSL-CM6A-LR,historical,SON,25.0,0.0
+IPSL-CM6A-LR,historical,SON,25.5,0.0
+IPSL-CM6A-LR,historical,SON,26.0,0.0
+IPSL-CM6A-LR,historical,SON,26.5,0.0
+IPSL-CM6A-LR,historical,SON,27.0,0.0
+IPSL-CM6A-LR,historical,SON,27.5,0.0
+IPSL-CM6A-LR,historical,SON,28.0,0.0
+IPSL-CM6A-LR,historical,SON,28.5,0.0
+IPSL-CM6A-LR,historical,SON,29.0,0.0
+IPSL-CM6A-LR,historical,SON,29.5,0.0
+IPSL-CM6A-LR,historical,SON,30.0,0.0
+IPSL-CM6A-LR,historical,SON,30.5,0.0
+IPSL-CM6A-LR,historical,SON,31.0,0.0
+IPSL-CM6A-LR,historical,SON,31.5,0.0
+IPSL-CM6A-LR,historical,SON,32.0,0.0
+IPSL-CM6A-LR,historical,SON,32.5,0.0
+IPSL-CM6A-LR,historical,SON,33.0,0.0
+IPSL-CM6A-LR,historical,SON,33.5,0.0
+IPSL-CM6A-LR,historical,SON,34.0,0.0
+IPSL-CM6A-LR,historical,SON,34.5,0.0
+IPSL-CM6A-LR,historical,SON,35.0,0.0
+IPSL-CM6A-LR,historical,SON,35.5,0.0
+IPSL-CM6A-LR,historical,SON,36.0,0.0
+IPSL-CM6A-LR,historical,SON,36.5,0.0
+IPSL-CM6A-LR,historical,SON,37.0,0.0
+IPSL-CM6A-LR,historical,SON,37.5,0.0
+IPSL-CM6A-LR,historical,SON,38.0,0.0
+IPSL-CM6A-LR,historical,SON,38.5,0.0
+IPSL-CM6A-LR,historical,SON,39.0,0.0
+IPSL-CM6A-LR,historical,SON,39.5,0.0
+IPSL-CM6A-LR,historical,SON,40.0,0.0
+IPSL-CM6A-LR,historical,SON,40.5,0.0
+IPSL-CM6A-LR,historical,SON,41.0,0.0
+IPSL-CM6A-LR,historical,SON,41.5,0.0
+IPSL-CM6A-LR,historical,SON,42.0,0.0
+IPSL-CM6A-LR,historical,SON,42.5,0.0
+IPSL-CM6A-LR,historical,SON,43.0,0.0
+IPSL-CM6A-LR,historical,SON,43.5,0.0
+IPSL-CM6A-LR,historical,SON,44.0,0.0
+IPSL-CM6A-LR,historical,SON,44.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,0.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,0.5,0.0005
+IPSL-CM6A-LR,ssp245,Annual,1.0,0.0019
+IPSL-CM6A-LR,ssp245,Annual,1.5,0.0074
+IPSL-CM6A-LR,ssp245,Annual,2.0,0.012
+IPSL-CM6A-LR,ssp245,Annual,2.5,0.0172
+IPSL-CM6A-LR,ssp245,Annual,3.0,0.0255
+IPSL-CM6A-LR,ssp245,Annual,3.5,0.0435
+IPSL-CM6A-LR,ssp245,Annual,4.0,0.0457
+IPSL-CM6A-LR,ssp245,Annual,4.5,0.0515
+IPSL-CM6A-LR,ssp245,Annual,5.0,0.0635
+IPSL-CM6A-LR,ssp245,Annual,5.5,0.0739
+IPSL-CM6A-LR,ssp245,Annual,6.0,0.0799
+IPSL-CM6A-LR,ssp245,Annual,6.5,0.0843
+IPSL-CM6A-LR,ssp245,Annual,7.0,0.0821
+IPSL-CM6A-LR,ssp245,Annual,7.5,0.0901
+IPSL-CM6A-LR,ssp245,Annual,8.0,0.0945
+IPSL-CM6A-LR,ssp245,Annual,8.5,0.0893
+IPSL-CM6A-LR,ssp245,Annual,9.0,0.0945
+IPSL-CM6A-LR,ssp245,Annual,9.5,0.0824
+IPSL-CM6A-LR,ssp245,Annual,10.0,0.0819
+IPSL-CM6A-LR,ssp245,Annual,10.5,0.0838
+IPSL-CM6A-LR,ssp245,Annual,11.0,0.0745
+IPSL-CM6A-LR,ssp245,Annual,11.5,0.0726
+IPSL-CM6A-LR,ssp245,Annual,12.0,0.0698
+IPSL-CM6A-LR,ssp245,Annual,12.5,0.063
+IPSL-CM6A-LR,ssp245,Annual,13.0,0.066
+IPSL-CM6A-LR,ssp245,Annual,13.5,0.0583
+IPSL-CM6A-LR,ssp245,Annual,14.0,0.0539
+IPSL-CM6A-LR,ssp245,Annual,14.5,0.046
+IPSL-CM6A-LR,ssp245,Annual,15.0,0.0422
+IPSL-CM6A-LR,ssp245,Annual,15.5,0.0402
+IPSL-CM6A-LR,ssp245,Annual,16.0,0.0318
+IPSL-CM6A-LR,ssp245,Annual,16.5,0.029
+IPSL-CM6A-LR,ssp245,Annual,17.0,0.0266
+IPSL-CM6A-LR,ssp245,Annual,17.5,0.0216
+IPSL-CM6A-LR,ssp245,Annual,18.0,0.0183
+IPSL-CM6A-LR,ssp245,Annual,18.5,0.0145
+IPSL-CM6A-LR,ssp245,Annual,19.0,0.0115
+IPSL-CM6A-LR,ssp245,Annual,19.5,0.0137
+IPSL-CM6A-LR,ssp245,Annual,20.0,0.0071
+IPSL-CM6A-LR,ssp245,Annual,20.5,0.0085
+IPSL-CM6A-LR,ssp245,Annual,21.0,0.0063
+IPSL-CM6A-LR,ssp245,Annual,21.5,0.0049
+IPSL-CM6A-LR,ssp245,Annual,22.0,0.003
+IPSL-CM6A-LR,ssp245,Annual,22.5,0.0022
+IPSL-CM6A-LR,ssp245,Annual,23.0,0.0019
+IPSL-CM6A-LR,ssp245,Annual,23.5,0.0027
+IPSL-CM6A-LR,ssp245,Annual,24.0,0.0011
+IPSL-CM6A-LR,ssp245,Annual,24.5,0.0008
+IPSL-CM6A-LR,ssp245,Annual,25.0,0.0008
+IPSL-CM6A-LR,ssp245,Annual,25.5,0.0003
+IPSL-CM6A-LR,ssp245,Annual,26.0,0.0003
+IPSL-CM6A-LR,ssp245,Annual,26.5,0.0003
+IPSL-CM6A-LR,ssp245,Annual,27.0,0.0003
+IPSL-CM6A-LR,ssp245,Annual,27.5,0.0003
+IPSL-CM6A-LR,ssp245,Annual,28.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,28.5,0.0003
+IPSL-CM6A-LR,ssp245,Annual,29.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,29.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,30.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,30.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,31.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,31.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,32.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,32.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,33.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,33.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,34.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,34.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,35.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,35.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,36.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,36.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,37.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,37.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,38.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,38.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,39.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,39.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,40.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,40.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,41.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,41.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,42.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,42.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,43.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,43.5,0.0
+IPSL-CM6A-LR,ssp245,Annual,44.0,0.0
+IPSL-CM6A-LR,ssp245,Annual,44.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,0.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,0.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,1.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,1.5,0.0011
+IPSL-CM6A-LR,ssp245,DJF,2.0,0.0044
+IPSL-CM6A-LR,ssp245,DJF,2.5,0.0011
+IPSL-CM6A-LR,ssp245,DJF,3.0,0.01
+IPSL-CM6A-LR,ssp245,DJF,3.5,0.0111
+IPSL-CM6A-LR,ssp245,DJF,4.0,0.0122
+IPSL-CM6A-LR,ssp245,DJF,4.5,0.0122
+IPSL-CM6A-LR,ssp245,DJF,5.0,0.0211
+IPSL-CM6A-LR,ssp245,DJF,5.5,0.0355
+IPSL-CM6A-LR,ssp245,DJF,6.0,0.041
+IPSL-CM6A-LR,ssp245,DJF,6.5,0.0388
+IPSL-CM6A-LR,ssp245,DJF,7.0,0.0532
+IPSL-CM6A-LR,ssp245,DJF,7.5,0.0587
+IPSL-CM6A-LR,ssp245,DJF,8.0,0.072
+IPSL-CM6A-LR,ssp245,DJF,8.5,0.062
+IPSL-CM6A-LR,ssp245,DJF,9.0,0.0765
+IPSL-CM6A-LR,ssp245,DJF,9.5,0.082
+IPSL-CM6A-LR,ssp245,DJF,10.0,0.072
+IPSL-CM6A-LR,ssp245,DJF,10.5,0.0787
+IPSL-CM6A-LR,ssp245,DJF,11.0,0.0831
+IPSL-CM6A-LR,ssp245,DJF,11.5,0.0831
+IPSL-CM6A-LR,ssp245,DJF,12.0,0.0886
+IPSL-CM6A-LR,ssp245,DJF,12.5,0.082
+IPSL-CM6A-LR,ssp245,DJF,13.0,0.0909
+IPSL-CM6A-LR,ssp245,DJF,13.5,0.0698
+IPSL-CM6A-LR,ssp245,DJF,14.0,0.0831
+IPSL-CM6A-LR,ssp245,DJF,14.5,0.0798
+IPSL-CM6A-LR,ssp245,DJF,15.0,0.0731
+IPSL-CM6A-LR,ssp245,DJF,15.5,0.0687
+IPSL-CM6A-LR,ssp245,DJF,16.0,0.0554
+IPSL-CM6A-LR,ssp245,DJF,16.5,0.0543
+IPSL-CM6A-LR,ssp245,DJF,17.0,0.0554
+IPSL-CM6A-LR,ssp245,DJF,17.5,0.0488
+IPSL-CM6A-LR,ssp245,DJF,18.0,0.0388
+IPSL-CM6A-LR,ssp245,DJF,18.5,0.0366
+IPSL-CM6A-LR,ssp245,DJF,19.0,0.0343
+IPSL-CM6A-LR,ssp245,DJF,19.5,0.0321
+IPSL-CM6A-LR,ssp245,DJF,20.0,0.0155
+IPSL-CM6A-LR,ssp245,DJF,20.5,0.0177
+IPSL-CM6A-LR,ssp245,DJF,21.0,0.0133
+IPSL-CM6A-LR,ssp245,DJF,21.5,0.0133
+IPSL-CM6A-LR,ssp245,DJF,22.0,0.0055
+IPSL-CM6A-LR,ssp245,DJF,22.5,0.0066
+IPSL-CM6A-LR,ssp245,DJF,23.0,0.0055
+IPSL-CM6A-LR,ssp245,DJF,23.5,0.0089
+IPSL-CM6A-LR,ssp245,DJF,24.0,0.0033
+IPSL-CM6A-LR,ssp245,DJF,24.5,0.0022
+IPSL-CM6A-LR,ssp245,DJF,25.0,0.0011
+IPSL-CM6A-LR,ssp245,DJF,25.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,26.0,0.0011
+IPSL-CM6A-LR,ssp245,DJF,26.5,0.0011
+IPSL-CM6A-LR,ssp245,DJF,27.0,0.0011
+IPSL-CM6A-LR,ssp245,DJF,27.5,0.0011
+IPSL-CM6A-LR,ssp245,DJF,28.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,28.5,0.0011
+IPSL-CM6A-LR,ssp245,DJF,29.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,29.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,30.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,30.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,31.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,31.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,32.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,32.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,33.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,33.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,34.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,34.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,35.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,35.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,36.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,36.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,37.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,37.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,38.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,38.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,39.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,39.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,40.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,40.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,41.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,41.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,42.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,42.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,43.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,43.5,0.0
+IPSL-CM6A-LR,ssp245,DJF,44.0,0.0
+IPSL-CM6A-LR,ssp245,DJF,44.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,0.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,0.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,1.0,0.0011
+IPSL-CM6A-LR,ssp245,MAM,1.5,0.0065
+IPSL-CM6A-LR,ssp245,MAM,2.0,0.012
+IPSL-CM6A-LR,ssp245,MAM,2.5,0.013
+IPSL-CM6A-LR,ssp245,MAM,3.0,0.0228
+IPSL-CM6A-LR,ssp245,MAM,3.5,0.0391
+IPSL-CM6A-LR,ssp245,MAM,4.0,0.0446
+IPSL-CM6A-LR,ssp245,MAM,4.5,0.0457
+IPSL-CM6A-LR,ssp245,MAM,5.0,0.0837
+IPSL-CM6A-LR,ssp245,MAM,5.5,0.0717
+IPSL-CM6A-LR,ssp245,MAM,6.0,0.0826
+IPSL-CM6A-LR,ssp245,MAM,6.5,0.1065
+IPSL-CM6A-LR,ssp245,MAM,7.0,0.0924
+IPSL-CM6A-LR,ssp245,MAM,7.5,0.112
+IPSL-CM6A-LR,ssp245,MAM,8.0,0.1054
+IPSL-CM6A-LR,ssp245,MAM,8.5,0.0967
+IPSL-CM6A-LR,ssp245,MAM,9.0,0.1011
+IPSL-CM6A-LR,ssp245,MAM,9.5,0.0848
+IPSL-CM6A-LR,ssp245,MAM,10.0,0.0967
+IPSL-CM6A-LR,ssp245,MAM,10.5,0.0957
+IPSL-CM6A-LR,ssp245,MAM,11.0,0.087
+IPSL-CM6A-LR,ssp245,MAM,11.5,0.0761
+IPSL-CM6A-LR,ssp245,MAM,12.0,0.0728
+IPSL-CM6A-LR,ssp245,MAM,12.5,0.0543
+IPSL-CM6A-LR,ssp245,MAM,13.0,0.063
+IPSL-CM6A-LR,ssp245,MAM,13.5,0.0576
+IPSL-CM6A-LR,ssp245,MAM,14.0,0.0522
+IPSL-CM6A-LR,ssp245,MAM,14.5,0.0359
+IPSL-CM6A-LR,ssp245,MAM,15.0,0.0337
+IPSL-CM6A-LR,ssp245,MAM,15.5,0.0261
+IPSL-CM6A-LR,ssp245,MAM,16.0,0.0293
+IPSL-CM6A-LR,ssp245,MAM,16.5,0.0228
+IPSL-CM6A-LR,ssp245,MAM,17.0,0.0174
+IPSL-CM6A-LR,ssp245,MAM,17.5,0.0109
+IPSL-CM6A-LR,ssp245,MAM,18.0,0.0087
+IPSL-CM6A-LR,ssp245,MAM,18.5,0.0065
+IPSL-CM6A-LR,ssp245,MAM,19.0,0.0011
+IPSL-CM6A-LR,ssp245,MAM,19.5,0.012
+IPSL-CM6A-LR,ssp245,MAM,20.0,0.0065
+IPSL-CM6A-LR,ssp245,MAM,20.5,0.0033
+IPSL-CM6A-LR,ssp245,MAM,21.0,0.0022
+IPSL-CM6A-LR,ssp245,MAM,21.5,0.0011
+IPSL-CM6A-LR,ssp245,MAM,22.0,0.0033
+IPSL-CM6A-LR,ssp245,MAM,22.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,23.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,23.5,0.0011
+IPSL-CM6A-LR,ssp245,MAM,24.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,24.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,25.0,0.0011
+IPSL-CM6A-LR,ssp245,MAM,25.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,26.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,26.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,27.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,27.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,28.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,28.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,29.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,29.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,30.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,30.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,31.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,31.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,32.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,32.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,33.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,33.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,34.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,34.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,35.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,35.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,36.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,36.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,37.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,37.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,38.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,38.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,39.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,39.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,40.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,40.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,41.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,41.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,42.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,42.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,43.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,43.5,0.0
+IPSL-CM6A-LR,ssp245,MAM,44.0,0.0
+IPSL-CM6A-LR,ssp245,MAM,44.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,0.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,0.5,0.0011
+IPSL-CM6A-LR,ssp245,JJA,1.0,0.0043
+IPSL-CM6A-LR,ssp245,JJA,1.5,0.0163
+IPSL-CM6A-LR,ssp245,JJA,2.0,0.0228
+IPSL-CM6A-LR,ssp245,JJA,2.5,0.038
+IPSL-CM6A-LR,ssp245,JJA,3.0,0.0489
+IPSL-CM6A-LR,ssp245,JJA,3.5,0.0891
+IPSL-CM6A-LR,ssp245,JJA,4.0,0.0804
+IPSL-CM6A-LR,ssp245,JJA,4.5,0.1076
+IPSL-CM6A-LR,ssp245,JJA,5.0,0.1207
+IPSL-CM6A-LR,ssp245,JJA,5.5,0.1391
+IPSL-CM6A-LR,ssp245,JJA,6.0,0.1391
+IPSL-CM6A-LR,ssp245,JJA,6.5,0.1174
+IPSL-CM6A-LR,ssp245,JJA,7.0,0.1163
+IPSL-CM6A-LR,ssp245,JJA,7.5,0.1174
+IPSL-CM6A-LR,ssp245,JJA,8.0,0.1261
+IPSL-CM6A-LR,ssp245,JJA,8.5,0.113
+IPSL-CM6A-LR,ssp245,JJA,9.0,0.1109
+IPSL-CM6A-LR,ssp245,JJA,9.5,0.0804
+IPSL-CM6A-LR,ssp245,JJA,10.0,0.0793
+IPSL-CM6A-LR,ssp245,JJA,10.5,0.0783
+IPSL-CM6A-LR,ssp245,JJA,11.0,0.0424
+IPSL-CM6A-LR,ssp245,JJA,11.5,0.0446
+IPSL-CM6A-LR,ssp245,JJA,12.0,0.0402
+IPSL-CM6A-LR,ssp245,JJA,12.5,0.0359
+IPSL-CM6A-LR,ssp245,JJA,13.0,0.0217
+IPSL-CM6A-LR,ssp245,JJA,13.5,0.0261
+IPSL-CM6A-LR,ssp245,JJA,14.0,0.0109
+IPSL-CM6A-LR,ssp245,JJA,14.5,0.0098
+IPSL-CM6A-LR,ssp245,JJA,15.0,0.0087
+IPSL-CM6A-LR,ssp245,JJA,15.5,0.0054
+IPSL-CM6A-LR,ssp245,JJA,16.0,0.0022
+IPSL-CM6A-LR,ssp245,JJA,16.5,0.0022
+IPSL-CM6A-LR,ssp245,JJA,17.0,0.0011
+IPSL-CM6A-LR,ssp245,JJA,17.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,18.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,18.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,19.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,19.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,20.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,20.5,0.0011
+IPSL-CM6A-LR,ssp245,JJA,21.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,21.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,22.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,22.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,23.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,23.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,24.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,24.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,25.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,25.5,0.0011
+IPSL-CM6A-LR,ssp245,JJA,26.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,26.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,27.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,27.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,28.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,28.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,29.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,29.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,30.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,30.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,31.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,31.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,32.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,32.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,33.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,33.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,34.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,34.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,35.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,35.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,36.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,36.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,37.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,37.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,38.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,38.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,39.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,39.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,40.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,40.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,41.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,41.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,42.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,42.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,43.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,43.5,0.0
+IPSL-CM6A-LR,ssp245,JJA,44.0,0.0
+IPSL-CM6A-LR,ssp245,JJA,44.5,0.0
+IPSL-CM6A-LR,ssp245,SON,0.0,0.0
+IPSL-CM6A-LR,ssp245,SON,0.5,0.0011
+IPSL-CM6A-LR,ssp245,SON,1.0,0.0022
+IPSL-CM6A-LR,ssp245,SON,1.5,0.0055
+IPSL-CM6A-LR,ssp245,SON,2.0,0.0088
+IPSL-CM6A-LR,ssp245,SON,2.5,0.0165
+IPSL-CM6A-LR,ssp245,SON,3.0,0.0198
+IPSL-CM6A-LR,ssp245,SON,3.5,0.0341
+IPSL-CM6A-LR,ssp245,SON,4.0,0.0451
+IPSL-CM6A-LR,ssp245,SON,4.5,0.0396
+IPSL-CM6A-LR,ssp245,SON,5.0,0.0275
+IPSL-CM6A-LR,ssp245,SON,5.5,0.0484
+IPSL-CM6A-LR,ssp245,SON,6.0,0.056
+IPSL-CM6A-LR,ssp245,SON,6.5,0.0736
+IPSL-CM6A-LR,ssp245,SON,7.0,0.0659
+IPSL-CM6A-LR,ssp245,SON,7.5,0.0714
+IPSL-CM6A-LR,ssp245,SON,8.0,0.0736
+IPSL-CM6A-LR,ssp245,SON,8.5,0.0846
+IPSL-CM6A-LR,ssp245,SON,9.0,0.089
+IPSL-CM6A-LR,ssp245,SON,9.5,0.0824
+IPSL-CM6A-LR,ssp245,SON,10.0,0.0791
+IPSL-CM6A-LR,ssp245,SON,10.5,0.0824
+IPSL-CM6A-LR,ssp245,SON,11.0,0.0857
+IPSL-CM6A-LR,ssp245,SON,11.5,0.0868
+IPSL-CM6A-LR,ssp245,SON,12.0,0.078
+IPSL-CM6A-LR,ssp245,SON,12.5,0.0802
+IPSL-CM6A-LR,ssp245,SON,13.0,0.089
+IPSL-CM6A-LR,ssp245,SON,13.5,0.0802
+IPSL-CM6A-LR,ssp245,SON,14.0,0.0703
+IPSL-CM6A-LR,ssp245,SON,14.5,0.0593
+IPSL-CM6A-LR,ssp245,SON,15.0,0.0538
+IPSL-CM6A-LR,ssp245,SON,15.5,0.0615
+IPSL-CM6A-LR,ssp245,SON,16.0,0.0407
+IPSL-CM6A-LR,ssp245,SON,16.5,0.0374
+IPSL-CM6A-LR,ssp245,SON,17.0,0.033
+IPSL-CM6A-LR,ssp245,SON,17.5,0.0275
+IPSL-CM6A-LR,ssp245,SON,18.0,0.0264
+IPSL-CM6A-LR,ssp245,SON,18.5,0.0154
+IPSL-CM6A-LR,ssp245,SON,19.0,0.011
+IPSL-CM6A-LR,ssp245,SON,19.5,0.011
+IPSL-CM6A-LR,ssp245,SON,20.0,0.0066
+IPSL-CM6A-LR,ssp245,SON,20.5,0.0121
+IPSL-CM6A-LR,ssp245,SON,21.0,0.0099
+IPSL-CM6A-LR,ssp245,SON,21.5,0.0055
+IPSL-CM6A-LR,ssp245,SON,22.0,0.0033
+IPSL-CM6A-LR,ssp245,SON,22.5,0.0022
+IPSL-CM6A-LR,ssp245,SON,23.0,0.0022
+IPSL-CM6A-LR,ssp245,SON,23.5,0.0011
+IPSL-CM6A-LR,ssp245,SON,24.0,0.0011
+IPSL-CM6A-LR,ssp245,SON,24.5,0.0011
+IPSL-CM6A-LR,ssp245,SON,25.0,0.0011
+IPSL-CM6A-LR,ssp245,SON,25.5,0.0
+IPSL-CM6A-LR,ssp245,SON,26.0,0.0
+IPSL-CM6A-LR,ssp245,SON,26.5,0.0
+IPSL-CM6A-LR,ssp245,SON,27.0,0.0
+IPSL-CM6A-LR,ssp245,SON,27.5,0.0
+IPSL-CM6A-LR,ssp245,SON,28.0,0.0
+IPSL-CM6A-LR,ssp245,SON,28.5,0.0
+IPSL-CM6A-LR,ssp245,SON,29.0,0.0
+IPSL-CM6A-LR,ssp245,SON,29.5,0.0
+IPSL-CM6A-LR,ssp245,SON,30.0,0.0
+IPSL-CM6A-LR,ssp245,SON,30.5,0.0
+IPSL-CM6A-LR,ssp245,SON,31.0,0.0
+IPSL-CM6A-LR,ssp245,SON,31.5,0.0
+IPSL-CM6A-LR,ssp245,SON,32.0,0.0
+IPSL-CM6A-LR,ssp245,SON,32.5,0.0
+IPSL-CM6A-LR,ssp245,SON,33.0,0.0
+IPSL-CM6A-LR,ssp245,SON,33.5,0.0
+IPSL-CM6A-LR,ssp245,SON,34.0,0.0
+IPSL-CM6A-LR,ssp245,SON,34.5,0.0
+IPSL-CM6A-LR,ssp245,SON,35.0,0.0
+IPSL-CM6A-LR,ssp245,SON,35.5,0.0
+IPSL-CM6A-LR,ssp245,SON,36.0,0.0
+IPSL-CM6A-LR,ssp245,SON,36.5,0.0
+IPSL-CM6A-LR,ssp245,SON,37.0,0.0
+IPSL-CM6A-LR,ssp245,SON,37.5,0.0
+IPSL-CM6A-LR,ssp245,SON,38.0,0.0
+IPSL-CM6A-LR,ssp245,SON,38.5,0.0
+IPSL-CM6A-LR,ssp245,SON,39.0,0.0
+IPSL-CM6A-LR,ssp245,SON,39.5,0.0
+IPSL-CM6A-LR,ssp245,SON,40.0,0.0
+IPSL-CM6A-LR,ssp245,SON,40.5,0.0
+IPSL-CM6A-LR,ssp245,SON,41.0,0.0
+IPSL-CM6A-LR,ssp245,SON,41.5,0.0
+IPSL-CM6A-LR,ssp245,SON,42.0,0.0
+IPSL-CM6A-LR,ssp245,SON,42.5,0.0
+IPSL-CM6A-LR,ssp245,SON,43.0,0.0
+IPSL-CM6A-LR,ssp245,SON,43.5,0.0
+IPSL-CM6A-LR,ssp245,SON,44.0,0.0
+IPSL-CM6A-LR,ssp245,SON,44.5,0.0
