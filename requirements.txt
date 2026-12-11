@@ -15,6 +15,10 @@ gcsfs>=2024.2
 # ERA5 access: Copernicus Climate Data Store API (version >= 0.7.2 required by the new CDS)
 cdsapi>=0.7.2
 
+# Interactive dashboard (app.py)
+streamlit>=1.50
+plotly>=6.0
+
 # Notebooks and tests
 jupyterlab>=4.0
 pytest>=8.0
