@@ -8,7 +8,9 @@ How well do three CMIP6 climate models reproduce North Sea wind, compared with t
 - **There is no robust future change.** One model projects a weaker wind (−2.5 %), the two others no change.
 - At Dogger Bank, a speed error of 5 to 7 % becomes an error of 26 to 32 % in wind power density. Raw model wind should not feed an energy estimate.
 
-![Change maps](figures/03_change_maps_annual.png)
+![Maps of the projected change in annual mean wind speed for the three models and their mean](figures/03_change_maps_annual.png)
+
+*Projected change in annual mean 10 m wind, 2041–2060 minus 1995–2014. Blue is weaker wind, red is stronger. EC-Earth3 weakens everywhere, while the two others mix both signs. Dots mark where the models disagree on the sign.*
 
 ## Run it
 
@@ -76,11 +78,17 @@ ERA5 is a reanalysis: a model constrained by observations. It is a strong refere
 | MPI-ESM1-2-HR | −0.21 | 0.74 | 0.80 | 0.36 |
 | IPSL-CM6A-LR | −0.54 | 0.77 | 0.77 | 0.41 |
 
-![Bias maps](figures/01_bias_maps_annual.png)
+![Maps of ERA5 mean wind speed and the bias of each model](figures/01_bias_maps_annual.png)
+
+*ERA5 annual mean wind (left), then each model minus ERA5. Red means the model is too windy, blue not windy enough.*
 
 - **Coastal errors dominate.** Coarse cells mix land and sea, which slows the wind.
-- **The seasonal cycle has the right timing** (correlation 0.96 to 0.98) but too much contrast: 4.1 to 4.6 m/s between the windiest and calmest months, against 3.5 m/s in ERA5.
+- **The seasonal cycle has the right timing** (correlation 0.96 to 0.98) but too much contrast: 4.1 to 4.6 m/s between the windiest and calmest months, against 3.5 m/s in ERA5 (figure below).
 - **Month-by-month anomalies are not correlated with ERA5, as expected.** Climate models do not follow the weather of individual years.
+
+![Seasonal cycle of wind speed in ERA5 and the three models](figures/02_seasonal_cycle.png)
+
+*Mean 10 m wind over the North Sea for each calendar month, 1995–2014. EC-Earth3 is too windy in winter; MPI-ESM1-2-HR and IPSL-CM6A-LR are too calm from May to August.*
 
 ### Future change, regional annual mean
 
@@ -91,6 +99,10 @@ ERA5 is a reanalysis: a model constrained by observations. It is a strong refere
 | IPSL-CM6A-LR | +0.01 | +0.1 | −0.16 to +0.18 |
 
 The ensemble mean is −0.06 m/s, with an inter-model standard deviation of 0.12 m/s. The decrease comes from one model and is not a consensus. Summer is the only season where the three models agree on the sign (−0.06 to −0.14 m/s), and none of those changes is significant.
+
+![Regional wind change by season with 95 % intervals](figures/04_change_by_season.png)
+
+*Regional change by season (DJF is winter, JJA is summer). An interval that crosses zero means the change cannot be told apart from year-to-year variability. Only EC-Earth3 stands out, in the annual mean and in winter.*
 
 ### Wind resource at Dogger Bank
 
@@ -113,9 +125,15 @@ Daily wind, extrapolated to 100 m, for ERA5 and the models:
 | MPI-ESM1-2-HR | 2.45 | 12.1 | 1223 | +26 % | +4.0 % | −56 to +152 | 37 → 36 |
 | IPSL-CM6A-LR | 2.57 | 11.4 | 983 | +2 % | +5.1 % | −26 to +126 | 40 → 38 |
 
-![Weibull](figures/05_weibull_dogger_bank.png)
+![Weibull distributions at Dogger Bank](figures/05_weibull_dogger_bank.png)
+
+*Left: ERA5 wind at 100 m; daily averaging narrows the distribution. Right: daily wind extrapolated to 100 m; EC-Earth3 and MPI-ESM1-2-HR have too many strong-wind days, which explains their high power density.*
 
 Power density grows with the cube of speed, so small differences in wind are amplified. The models disagree on the sign of the change here too.
+
+![Change in mean speed, power density and low-wind days at Dogger Bank](figures/06_resource_change_dogger_bank.png)
+
+*Change at Dogger Bank by 2041–2060, with 95 % intervals. Only the EC-Earth3 decreases in speed and power density exclude zero. No change in low-wind days is significant.*
 
 ## Conclusion
 
