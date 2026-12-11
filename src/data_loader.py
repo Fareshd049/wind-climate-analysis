@@ -27,9 +27,14 @@ def _require_file(path: Path) -> None:
 
 def standardize_era5(ds: xr.Dataset) -> xr.Dataset:
     """Rename ERA5 coordinates, drop CDS bookkeeping, sort lat/lon."""
-    ds = ds.rename({k: v for k, v in _ERA5_RENAMES.items() if k in ds.dims or k in ds.coords})
+    ds = ds.rename({k: v for k, v in _ERA5_RENAMES.items() if k in ds.variables or k in ds.dims})
     ds = ds.drop_vars([v for v in _ERA5_DROP if v in ds.variables])
-    ds = normalize_longitude(ds).sortby("lat")
+    # Gridded files: lat/lon are dimensions to normalise and sort.
+    # Point time series: lat/lon are single values, nothing to sort.
+    if "lon" in ds.dims:
+        ds = normalize_longitude(ds)
+    if "lat" in ds.dims:
+        ds = ds.sortby("lat")
     return ds
 
 
@@ -46,23 +51,24 @@ def open_era5_land_sea_mask(path: Path = config.ERA5_LSM_FILE) -> xr.DataArray:
     return lsm.squeeze(drop=True) if "time" in lsm.dims else lsm
 
 
-def open_era5_hourly_point(directory: Path = config.ERA5_HOURLY_DIR) -> xr.Dataset:
-    """ERA5 hourly u/v at 10 m and 100 m at the Dogger Bank point, all years.
-
-    Files are concatenated along time without dask (data are tiny: one point).
-    """
-    files = sorted(Path(directory).glob("*.nc"))
-    if not files:
-        raise FileNotFoundError(f"No hourly ERA5 files in {directory}. Run scripts/download_era5.py hourly.")
-    datasets = [standardize_era5(xr.open_dataset(f)) for f in files]
-    ds = xr.concat(datasets, dim="time").sortby("time")
-    # One grid point: drop the length-1 lat/lon dimensions but keep their values.
+def open_era5_hourly_point(path: Path = config.ERA5_HOURLY_FILE) -> xr.Dataset:
+    """ERA5 hourly u/v at 10 m and 100 m at the Dogger Bank point, 1995-2014."""
+    _require_file(path)
+    ds = standardize_era5(xr.open_dataset(path)).sortby("time")
+    # One grid point: remove any length-1 lat/lon dimension, keep the values.
     return ds.squeeze(drop=False)
 
 
 def open_cmip6(model: str, experiment: str) -> xr.Dataset:
     """North Sea subset of CMIP6 sfcWind for one model and experiment."""
     path = config.cmip6_file_path(model, experiment)
+    _require_file(path)
+    return xr.open_dataset(path)
+
+
+def open_cmip6_daily(model: str, experiment: str) -> xr.Dataset:
+    """Daily sfcWind of one model at the grid cell nearest to Dogger Bank."""
+    path = config.cmip6_daily_path(model, experiment)
     _require_file(path)
     return xr.open_dataset(path)
 

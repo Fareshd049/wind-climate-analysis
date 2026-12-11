@@ -1,0 +1,4 @@
+source,cycle_corr,cycle_rmse,cycle_amplitude,cycle_amplitude_ref,interannual_std,interannual_std_ref,anomaly_corr
+EC-Earth3,0.9837,0.4138,4.1348,3.5116,0.1967,0.2203,0.0089
+MPI-ESM1-2-HR,0.9811,0.4256,4.5548,3.5116,0.2568,0.2203,0.028
+IPSL-CM6A-LR,0.9567,0.6722,4.1571,3.5116,0.1644,0.2203,-0.0366

@@ -3,11 +3,11 @@
 Three small products:
   monthly : monthly means of 10 m wind speed (si10) and u10/v10, North Sea, 1995-2014
   mask    : land-sea mask over the same area (used to keep ocean cells only)
-  hourly  : hourly u/v at 10 m and 100 m at the Dogger Bank grid point, 1995-2014
-            (one request per year, to stay below the CDS request-size limit)
+  hourly  : hourly u/v at 10 m and 100 m at the Dogger Bank grid point, 1995-2014,
+            from the point time-series dataset (whole period in one request)
 
-Requirements: a CDS account, the ERA5 licence accepted on the CDS website, and
-your API key in ~/.cdsapirc (see data/README.md).
+Requirements: a CDS account, the licences of the datasets accepted on the CDS
+website, and your API key in ~/.cdsapirc (see data/README.md).
 
 Usage (from the project root):
     python scripts/download_era5.py monthly mask hourly
@@ -16,14 +16,13 @@ Usage (from the project root):
 
 import argparse
 import sys
+import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # make 'src' importable
 from src import config  # noqa: E402
 
 MONTHS = [f"{m:02d}" for m in range(1, 13)]
-DAYS = [f"{d:02d}" for d in range(1, 32)]  # the CDS ignores non-existent dates
-HOURS = [f"{h:02d}:00" for h in range(24)]
 HIST_YEARS = [str(y) for y in range(config.HIST_PERIOD[0], config.HIST_PERIOD[1] + 1)]
 
 
@@ -61,17 +60,19 @@ def mask_request() -> tuple:
     }
 
 
-def hourly_request(year: str) -> tuple:
+def hourly_request() -> tuple:
+    # Point time-series dataset: data stored per location, so a 20-year hourly
+    # series at one point is a cheap single request (CDS cost 4 / limit 760),
+    # whereas the gridded dataset must read whole global fields for every hour.
+    # The location snaps to the 0.25 deg ERA5 grid; 54.75N, 2.0E is a grid point.
     p = config.DOGGER_BANK
-    # North = South and West = East: the CDS returns the single nearest grid point.
-    return "reanalysis-era5-single-levels", {
-        "product_type": ["reanalysis"],
+    start, end = config.HIST_PERIOD
+    return "reanalysis-era5-single-levels-timeseries", {
         "variable": ["10m_u_component_of_wind", "10m_v_component_of_wind",
                      "100m_u_component_of_wind", "100m_v_component_of_wind"],
-        "year": [year], "month": MONTHS, "day": DAYS, "time": HOURS,
-        "area": [p["lat"], p["lon"], p["lat"], p["lon"]],
+        "location": {"longitude": p["lon"], "latitude": p["lat"]},
+        "date": [f"{start}-01-01/{end}-12-31"],
         "data_format": "netcdf",
-        "download_format": "unarchived",
     }
 
 
@@ -83,10 +84,21 @@ def build_jobs(products: list) -> list:
     if "mask" in products:
         jobs.append((*mask_request(), config.ERA5_LSM_FILE))
     if "hourly" in products:
-        for year in HIST_YEARS:
-            out = config.ERA5_HOURLY_DIR / f"era5_hourly_wind_doggerbank_{year}.nc"
-            jobs.append((*hourly_request(year), out))
+        jobs.append((*hourly_request(), config.ERA5_HOURLY_FILE))
     return jobs
+
+
+def unzip_if_needed(path: Path) -> None:
+    """Some CDS products arrive as a zip even when NetCDF is asked: extract it."""
+    if not zipfile.is_zipfile(path):
+        return
+    with zipfile.ZipFile(path) as archive:
+        nc_members = [m for m in archive.namelist() if m.endswith(".nc")]
+        if len(nc_members) != 1:
+            raise ValueError(f"{path.name}: expected one .nc in the zip, found {archive.namelist()}")
+        data = archive.read(nc_members[0])
+    path.write_bytes(data)
+    print(f"[unzip] {path.name} extracted from zip archive")
 
 
 def get_client():
@@ -120,7 +132,12 @@ def main() -> None:
             continue
         out_path.parent.mkdir(parents=True, exist_ok=True)
         print(f"[request] {dataset} -> {out_path.name} (may wait in the CDS queue)")
-        client.retrieve(dataset, request).download(str(out_path))
+        # Download to a temporary name first: an interrupted download never
+        # leaves a truncated file that would later be skipped as "existing".
+        tmp_path = out_path.with_suffix(".part")
+        client.retrieve(dataset, request).download(str(tmp_path))
+        unzip_if_needed(tmp_path)
+        tmp_path.replace(out_path)
         print(f"[ok] {out_path.name}")
 
 

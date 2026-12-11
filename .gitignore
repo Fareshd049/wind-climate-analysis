@@ -2,6 +2,8 @@
 data/raw/
 data/processed/
 *.nc
+!results/*.nc
+*.part
 *.zarr/
 
 # Credentials: the CDS key lives in ~/.cdsapirc, never in the repository

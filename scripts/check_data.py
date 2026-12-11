@@ -46,11 +46,15 @@ def main() -> None:
         checks.append((f"CMIP6 {model} {experiment}",
                        lambda m=model, e=experiment: data_loader.open_cmip6(m, e),
                        [config.VARIABLE], (end - start + 1) * 12))
+    for model, experiment in config.CMIP6_DATASETS:
+        checks.append((f"CMIP6 daily {model} {experiment} (Dogger Bank)",
+                       lambda m=model, e=experiment: data_loader.open_cmip6_daily(m, e),
+                       [config.VARIABLE], 7305))  # days in 20 years with 5 leap years
     checks.append(("ERA5 monthly", data_loader.open_era5_monthly, ["si10", "u10", "v10"], N_HIST_MONTHS))
     checks.append(("ERA5 hourly Dogger Bank", data_loader.open_era5_hourly_point,
                    ["u10", "v10", "u100", "v100"], None))
 
-    for name, opener, variables, n_months in checks:
+    for name, opener, variables, n_steps in checks:
         try:
             ds = opener()
         except FileNotFoundError as err:
@@ -59,12 +63,15 @@ def main() -> None:
             continue
         summary = data_loader.describe(ds, name)
         problems = check_wind_vars(summary, variables)
-        if n_months is not None and ds.sizes["time"] != n_months:
-            problems.append(f"{ds.sizes['time']} time steps, expected {n_months}")
+        if n_steps is not None and ds.sizes["time"] != n_steps:
+            problems.append(f"{ds.sizes['time']} time steps, expected {n_steps}")
         if name.startswith("ERA5 hourly"):
             years = config.HIST_PERIOD[1] - config.HIST_PERIOD[0] + 1
-            if ds.sizes["time"] < years * 8760:
-                problems.append(f"only {ds.sizes['time']} hours, expected >= {years * 8760}")
+            n_hours = int((ds.time[-1] - ds.time[0]) / 3.6e12) + 1  # ns -> hours
+            if ds.sizes["time"] < years * 8760 or ds.sizes["time"] != n_hours:
+                problems.append(f"{ds.sizes['time']} hours: series incomplete or with gaps")
+            if "lat" in ds.variables and "lon" in ds.variables:
+                summary["grid_point"] = (float(ds["lat"]), float(ds["lon"]))
         report(summary, problems)
         n_problems += len(problems)
 
